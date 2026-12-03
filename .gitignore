@@ -20,3 +20,6 @@ venv/
 # Supabase CLI 로컬 상태
 supabase/.branches/
 supabase/.temp/
+
+# 빌드 산출물 (APK 등)
+dist/
