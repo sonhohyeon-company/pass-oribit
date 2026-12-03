@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/format.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/prose.dart';
 import '../../data/db/database.dart';
 import '../../data/models.dart';
 import '../../domain/models.dart';
@@ -47,8 +48,6 @@ class ChoiceTile extends StatelessWidget {
   final ChoiceVisual visual;
   final VoidCallback? onTap;
 
-  static const _circled = ['①', '②', '③', '④', '⑤'];
-
   @override
   Widget build(BuildContext context) {
     final c = context.colors;
@@ -73,9 +72,6 @@ class ChoiceTile extends StatelessWidget {
         visual == ChoiceVisual.selected ||
         visual == ChoiceVisual.correct ||
         visual == ChoiceVisual.wrong;
-    final label = idx >= 1 && idx <= _circled.length
-        ? _circled[idx - 1]
-        : '$idx';
 
     return Semantics(
       button: onTap != null,
@@ -102,20 +98,31 @@ class ChoiceTile extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Padding(
-                    padding: const EdgeInsets.only(top: 1),
+                  Container(
+                    width: 24,
+                    height: 24,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: emphasized ? border : null,
+                      border: Border.all(
+                        color: emphasized ? border : c.textTertiary,
+                        width: 1.2,
+                      ),
+                    ),
                     child: Text(
-                      label,
-                      style: context.text.bodyLarge!.copyWith(
-                        color: emphasized ? border : c.textSecondary,
+                      '$idx',
+                      textScaler: TextScaler.noScaling,
+                      style: context.text.labelMedium!.copyWith(
+                        color: emphasized ? c.surface : c.textSecondary,
                         fontWeight: FontWeight.w600,
-                        height: 1.5,
+                        height: 1,
                       ),
                     ),
                   ),
-                  const SizedBox(width: 10),
+                  const SizedBox(width: 12),
                   Expanded(
-                    child: Text(
+                    child: Prose(
                       body,
                       style: context.text.bodyLarge!.copyWith(
                         color: fg,
@@ -165,7 +172,7 @@ class QuestionBody extends StatelessWidget {
       children: [
         QuestionMeta(question: question),
         const SizedBox(height: AppSpace.lg),
-        Text(
+        Prose(
           question.question.stem,
           style: context.text.bodyLarge!.copyWith(
             fontSize: 17,
@@ -229,7 +236,7 @@ class ExplanationCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: AppSpace.md),
-          Text(
+          Prose(
             explanation?.body ?? '아직 등록된 해설이 없어요.',
             style: context.text.bodyMedium!.copyWith(
               height: 1.65,
@@ -304,7 +311,7 @@ class ResultBanner extends StatelessWidget {
           children: [
             Text(title, style: context.text.titleMedium!.copyWith(color: fg)),
             const SizedBox(height: 4),
-            Text(
+            Prose(
               message,
               style: context.text.bodySmall!.copyWith(color: c.textPrimary),
             ),

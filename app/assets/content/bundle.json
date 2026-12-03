@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "content_version": "sample-89ae6db0f027",
- "content_hash": "89ae6db0f027445c33349724779f9365972f890b2248d394f412c4bbf4d831d7",
+ "content_version": "sample-678aafa1ef91",
+ "content_hash": "678aafa1ef911034ec07335caf5feb09270fd32093728b14936c562d8010fbca",
  "contains_sample": true,
  "exam_types": [
   {
@@ -23,7 +23,7 @@
    "exam_type_id": "dec1b414-96d7-5672-82bb-4bb8afde0fba",
    "code": "national-9-general-admin-2025",
    "valid_from_year": 2025,
-   "valid_to_year": null,
+   "valid_to_year": 2026,
    "total_minutes": 110,
    "choices_per_question": 4,
    "structure": [
@@ -58,8 +58,46 @@
      "kind": "major"
     }
    ],
-   "source_url": null,
-   "source_note": "공식 자료 확인 전 임시값",
+   "source_url": "https://www.law.go.kr/법령/공무원임용시험령",
+   "source_note": "2025년부터 국어·영어가 직무 중심으로 바뀌면서 시험시간이 110분이 됐어요. 공식 공고문과 직접 대조하기 전의 정보이니 응시 전 공고를 확인해 주세요.",
+   "verified": false
+  },
+  {
+   "id": "552804e6-5b1f-58ff-8253-aa90ef44ec22",
+   "exam_type_id": "dec1b414-96d7-5672-82bb-4bb8afde0fba",
+   "code": "national-9-general-admin-2027",
+   "valid_from_year": 2027,
+   "valid_to_year": null,
+   "total_minutes": 110,
+   "choices_per_question": 4,
+   "structure": [
+    {
+     "subject_code": "korean",
+     "subject_name": "국어",
+     "question_count": 25,
+     "kind": "common"
+    },
+    {
+     "subject_code": "english",
+     "subject_name": "영어",
+     "question_count": 25,
+     "kind": "common"
+    },
+    {
+     "subject_code": "admin-law",
+     "subject_name": "행정법총론",
+     "question_count": 25,
+     "kind": "major"
+    },
+    {
+     "subject_code": "public-admin",
+     "subject_name": "행정학개론",
+     "question_count": 25,
+     "kind": "major"
+    }
+   ],
+   "source_url": "https://www.law.go.kr/법령/공무원임용시험령",
+   "source_note": "2027년부터 한국사는 한국사능력검정시험(3급 이상)으로 대체되고, 나머지 4과목이 각 25문항으로 늘어요. 공무원임용시험령 개정(2025년 6월 공포, 2027년 1월 시행) 내용을 정리한 것으로, 공식 공고문과 직접 대조하기 전이에요.",
    "verified": false
   },
   {
@@ -67,7 +105,7 @@
    "exam_type_id": "f53a6b72-010d-593e-9b9a-bd434f524b61",
    "code": "local-9-general-admin-2025",
    "valid_from_year": 2025,
-   "valid_to_year": null,
+   "valid_to_year": 2026,
    "total_minutes": 110,
    "choices_per_question": 4,
    "structure": [
@@ -102,12 +140,69 @@
      "kind": "major"
     }
    ],
-   "source_url": null,
-   "source_note": "공식 자료 확인 전 임시값",
+   "source_url": "https://www.law.go.kr/법령/공무원임용시험령",
+   "source_note": "2025년부터 국어·영어가 직무 중심으로 바뀌면서 시험시간이 110분이 됐어요. 공식 공고문과 직접 대조하기 전의 정보이니 응시 전 공고를 확인해 주세요.",
+   "verified": false
+  },
+  {
+   "id": "a3bcdc3b-a36d-5b94-8181-969ad1c89caf",
+   "exam_type_id": "f53a6b72-010d-593e-9b9a-bd434f524b61",
+   "code": "local-9-general-admin-2027",
+   "valid_from_year": 2027,
+   "valid_to_year": null,
+   "total_minutes": 110,
+   "choices_per_question": 4,
+   "structure": [
+    {
+     "subject_code": "korean",
+     "subject_name": "국어",
+     "question_count": 25,
+     "kind": "common"
+    },
+    {
+     "subject_code": "english",
+     "subject_name": "영어",
+     "question_count": 25,
+     "kind": "common"
+    },
+    {
+     "subject_code": "admin-law",
+     "subject_name": "행정법총론",
+     "question_count": 25,
+     "kind": "major"
+    },
+    {
+     "subject_code": "public-admin",
+     "subject_name": "행정학개론",
+     "question_count": 25,
+     "kind": "major"
+    }
+   ],
+   "source_url": "https://www.law.go.kr/법령/공무원임용시험령",
+   "source_note": "2027년부터 한국사는 한국사능력검정시험(3급 이상)으로 대체되고, 나머지 4과목이 각 25문항으로 늘어요. 공무원임용시험령 개정(2025년 6월 공포, 2027년 1월 시행) 내용을 정리한 것으로, 공식 공고문과 직접 대조하기 전이에요.",
    "verified": false
   }
  ],
- "exam_sessions": [],
+ "exam_sessions": [
+  {
+   "id": "1eaff8b2-80d2-533f-85ce-46920f42de77",
+   "exam_type_id": "dec1b414-96d7-5672-82bb-4bb8afde0fba",
+   "year": 2027,
+   "name": "2027년 국가직 9급 필기시험",
+   "written_exam_date": "2027-03-27",
+   "date_status": "tentative",
+   "source_url": "https://www.gosi.kr"
+  },
+  {
+   "id": "fa5d1f48-0c65-5450-a6cf-b36a5cab55ea",
+   "exam_type_id": "f53a6b72-010d-593e-9b9a-bd434f524b61",
+   "year": 2027,
+   "name": "2027년 지방직 9급 필기시험",
+   "written_exam_date": null,
+   "date_status": "unknown",
+   "source_url": null
+  }
+ ],
  "subjects": [
   {
    "id": "1c0fe0ad-6ae2-5fb4-b475-496c4022b8b4",

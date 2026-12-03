@@ -1,0 +1,5 @@
+# 화면 캡처는 기본 테스트 실행에서 제외한다.
+#   flutter test --run-skipped --tags screenshots --update-goldens test/screenshots
+tags:
+  screenshots:
+    skip: "화면 캡처 생성용. --run-skipped --tags screenshots --update-goldens 로 실행"

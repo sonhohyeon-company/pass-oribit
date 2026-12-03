@@ -27,7 +27,8 @@ class HomeTab extends ConsumerWidget {
 
     return TabScaffold(
       title: '홈',
-      titleWidget: const Align(
+      titleWidget: const FittedBox(
+        fit: BoxFit.scaleDown,
         alignment: Alignment.centerLeft,
         child: OrbitWordmark(),
       ),

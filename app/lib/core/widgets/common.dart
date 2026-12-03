@@ -4,8 +4,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_theme.dart';
+import 'prose.dart';
 
 /// 본문을 화면 가운데에 두고 태블릿에서 너무 넓어지지 않게 한다.
+///
+/// 높이는 내용만큼만 차지한다(하단 바·바텀시트 안에서 화면 전체로 늘어나지 않도록).
 class PageBody extends StatelessWidget {
   const PageBody({super.key, required this.child, this.padding});
 
@@ -16,6 +19,7 @@ class PageBody extends StatelessWidget {
   Widget build(BuildContext context) {
     return Align(
       alignment: Alignment.topCenter,
+      heightFactor: 1,
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: AppSpace.maxContentWidth),
         child: Padding(
@@ -58,7 +62,7 @@ class TabScaffold extends StatelessWidget {
                       titleWidget ??
                       Text(title, style: context.text.headlineSmall),
                 ),
-                ?trailing,
+                if (trailing != null) Flexible(child: trailing!),
               ],
             ),
           ),
@@ -221,7 +225,7 @@ class NoticeBox extends StatelessWidget {
           Icon(icon, size: 17, color: fg),
           const SizedBox(width: AppSpace.sm),
           Expanded(
-            child: Text(
+            child: Prose(
               message,
               style: context.text.bodySmall!.copyWith(color: fg, height: 1.45),
             ),
@@ -516,7 +520,7 @@ class EmptyState extends StatelessWidget {
           ),
           if (message != null) ...[
             const SizedBox(height: 6),
-            Text(
+            Prose(
               message!,
               style: context.text.bodySmall,
               textAlign: TextAlign.center,
@@ -650,7 +654,7 @@ class ChoiceCard extends StatelessWidget {
                   ),
                   if (subtitle != null) ...[
                     const SizedBox(height: 2),
-                    Text(subtitle!, style: context.text.bodySmall),
+                    Prose(subtitle!, style: context.text.bodySmall),
                   ],
                 ],
               ),

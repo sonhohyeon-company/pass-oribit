@@ -35,6 +35,7 @@ class TestEnv {
     bool withGoal = true,
     int dailyMinutes = 30,
     StudyLevel level = StudyLevel.basic,
+    Map<String, dynamic>? bundle,
   }) async {
     // 테스트마다 별도의 인메모리 DB를 쓰므로 다중 인스턴스 경고는 끈다.
     driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
@@ -42,9 +43,9 @@ class TestEnv {
       AppDatabase(NativeDatabase.memory()),
       FixedClock(DateTime(2026, 12, 3, 10)),
     );
-    await ContentImporter(
-      env.db,
-    ).importBundle(buildTestBundle(questionsPerChapter: questionsPerChapter));
+    await ContentImporter(env.db).importBundle(
+      bundle ?? buildTestBundle(questionsPerChapter: questionsPerChapter),
+    );
     if (withGoal) {
       await env.goals.save(
         StudyGoal(

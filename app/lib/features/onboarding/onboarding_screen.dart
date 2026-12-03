@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
 import '../../core/widgets/orbit_logo.dart';
+import '../../core/widgets/prose.dart';
 import '../../providers.dart';
 import '../auth/auth_screen.dart';
 import 'goal_fields.dart';
@@ -324,7 +325,7 @@ class _Point extends StatelessWidget {
               children: [
                 Text(title, style: context.text.titleSmall),
                 const SizedBox(height: 2),
-                Text(message, style: context.text.bodySmall),
+                Prose(message, style: context.text.bodySmall),
               ],
             ),
           ),
@@ -352,7 +353,7 @@ class _StepBody extends StatelessWidget {
       children: [
         Text(title, style: context.text.headlineSmall),
         const SizedBox(height: AppSpace.sm),
-        Text(message, style: context.text.bodyMedium),
+        Prose(message, style: context.text.bodyMedium),
         const SizedBox(height: AppSpace.xxl),
         child,
       ],

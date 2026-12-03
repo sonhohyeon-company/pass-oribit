@@ -5,6 +5,7 @@ import '../../core/clock.dart';
 import '../../core/format.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/prose.dart';
 import '../../data/db/database.dart';
 import '../../data/models.dart';
 import '../../domain/exam_config.dart';
@@ -497,7 +498,7 @@ class PlanPreviewCard extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: AppSpace.lg),
-              Text(
+              Prose(
                 '복습할 문제가 생기면 복습을 먼저 배정하고, 남는 시간에 새 문제를 풀어요. '
                 '분량은 매일 학습 기록에 맞춰 다시 계산해요.',
                 style: context.text.bodySmall,
@@ -548,14 +549,22 @@ class ExamVersionCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: AppSpace.md),
+          Wrap(
+            spacing: AppSpace.sm,
+            runSpacing: AppSpace.sm,
+            children: [
+              for (final s in version.structure)
+                Pill('${s.subjectName} ${s.questionCount}문항'),
+            ],
+          ),
+          const SizedBox(height: AppSpace.md),
           Text(
-            '${version.structure.map((s) => '${s.subjectName} ${s.questionCount}').join(' · ')}\n'
             '총 ${version.totalQuestions}문항 · ${version.totalMinutes}분',
             style: context.text.bodyMedium,
           ),
           if (version.sourceNote case final String note) ...[
             const SizedBox(height: AppSpace.sm),
-            Text(note, style: context.text.labelSmall),
+            Prose(note, style: context.text.bodySmall!.copyWith(height: 1.5)),
           ],
         ],
       ),
