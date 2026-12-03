@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_theme.dart';
+import '../../providers.dart';
 import '../analytics/analytics_tab.dart';
 import '../home/home_tab.dart';
 import '../mypage/mypage_tab.dart';
@@ -50,6 +51,9 @@ class _MainShellState extends ConsumerState<MainShell> {
     final tab = ref.watch(shellTabProvider);
     _visited.add(tab);
     final c = context.colors;
+    // 동기화 컨트롤러를 앱이 떠 있는 동안 살려 둔다. 그래야 마이페이지를 열지 않아도
+    // 앱을 켰을 때(이미 로그인된 경우)와 로그인 직후에 자동으로 동기화된다.
+    ref.listen(syncControllerProvider, (_, _) {});
 
     return Scaffold(
       body: IndexedStack(

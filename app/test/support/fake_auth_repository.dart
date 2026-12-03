@@ -25,6 +25,13 @@ class FakeAuthRepository implements AuthRepository {
   void addAccount(String email, String password, {required String id}) =>
       _accounts[email] = (id: id, password: password);
 
+  /// 앱을 켜기 전에 이미 로그인돼 있던 상태를 만든다(저장된 세션 복원).
+  void restoreSession(String email) {
+    final account = _accounts[email]!;
+    _user = AuthUser(id: account.id, email: email);
+    onUser?.call(_user);
+  }
+
   @override
   bool get isConfigured => true;
 

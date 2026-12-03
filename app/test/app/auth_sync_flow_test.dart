@@ -183,6 +183,34 @@ void main() {
     expect(find.text(keepAll('비밀번호 재설정 메일을 보냈어요.')), findsOneWidget);
   });
 
+  testWidgets('로그인된 상태로 앱을 켜면 다른 기기의 기록을 자동으로 받아 온다', (tester) async {
+    auth.addAccount('learner@example.test', 'correct-horse', id: 'user-a');
+
+    // 같은 계정으로 다른 기기에서 두 문제를 풀어 두었다.
+    final other = await TestEnv.create(idPrefix: 'other');
+    addTearDown(other.dispose);
+    await other.solve('sub-law-q01');
+    await other.solve('sub-law-q02', correct: false);
+    remote.signedInAs = 'user-a';
+    await SyncService(
+      db: other.db,
+      remote: remote,
+      clock: other.clock,
+    ).sync('user-a');
+
+    auth.restoreSession('learner@example.test');
+    final env = await pump(tester);
+
+    // 마이페이지를 열지 않아도 홈에 바로 반영된다.
+    expect((await env.stats.homeSummary()).totalAttempts, 2);
+    expect(await env.study.reviewItem('sub-law-q01'), isNotNull);
+    expect(find.byKey(const Key('today-card')), findsOneWidget);
+    expect(
+      (await env.plans.today()).reviewDone + (await env.plans.today()).newDone,
+      2,
+    );
+  });
+
   testWidgets('문제를 풀고 세션을 끝내면 자동으로 동기화된다', (tester) async {
     auth.addAccount('learner@example.test', 'correct-horse', id: 'user-a');
     await pump(tester);

@@ -9,10 +9,14 @@ import 'package:pass_orbit/providers.dart';
 import 'test_bundle.dart';
 import 'test_env.dart';
 
-/// 휴대폰 크기(360×780 dp)로 화면을 맞춘다.
-void usePhoneScreen(WidgetTester tester, {double pixelRatio = 3}) {
+/// 휴대폰 크기(360×780 dp)로 화면을 맞춘다. [size] 를 주면 그 크기(dp)로 맞춘다.
+void usePhoneScreen(
+  WidgetTester tester, {
+  double pixelRatio = 3,
+  Size size = const Size(360, 780),
+}) {
   tester.view.devicePixelRatio = pixelRatio;
-  tester.view.physicalSize = Size(360 * pixelRatio, 780 * pixelRatio);
+  tester.view.physicalSize = size * pixelRatio;
   addTearDown(tester.view.reset);
 }
 
@@ -27,8 +31,9 @@ Future<TestEnv> pumpApp(
   UiSettings uiSettings = const UiSettings(themeMode: ThemeMode.light),
   TestEnv? env,
   Map<String, dynamic>? bundle,
+  Size screen = const Size(360, 780),
 }) async {
-  usePhoneScreen(tester);
+  usePhoneScreen(tester, size: screen);
   final e =
       env ??
       await TestEnv.create(
