@@ -121,13 +121,19 @@ void main() {
     test('확신도별 정오답 분포와 평균 풀이 시간', () async {
       await env.solve('sub-law-q01', elapsedMs: 20000);
       await env.solve('sub-law-q02', correct: false, elapsedMs: 40000);
-      await env.solve('sub-law-q03', confidence: Confidence.guess, elapsedMs: 60000);
+      await env.solve(
+        'sub-law-q03',
+        confidence: Confidence.guess,
+        elapsedMs: 60000,
+      );
 
       final breakdown = await env.stats.confidenceBreakdown();
       expect(breakdown.length, 4);
       final sure = breakdown.firstWhere((b) => b.confidence == Confidence.sure);
       expect((sure.correct, sure.wrong, sure.total), (1, 1, 2));
-      final guess = breakdown.firstWhere((b) => b.confidence == Confidence.guess);
+      final guess = breakdown.firstWhere(
+        (b) => b.confidence == Confidence.guess,
+      );
       expect((guess.correct, guess.wrong), (1, 0));
       expect(
         breakdown.firstWhere((b) => b.confidence == Confidence.noIdea).total,

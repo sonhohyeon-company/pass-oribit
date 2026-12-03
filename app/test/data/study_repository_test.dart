@@ -40,15 +40,16 @@ void main() {
       expect(version.totalQuestions, 100);
       expect(version.targetMsPerQuestion, 66000);
       expect(
-        (await env.content.examSessions('exam-national')).single.writtenExamDate,
+        (await env.content.examSessions('exam-national'))
+            .single
+            .writtenExamDate,
         '2027-03-27',
       );
     });
 
     test('같은 버전은 다시 가져오지 않는다', () async {
-      final result = await ContentImporter(
-        env.db,
-      ).importBundle(buildTestBundle());
+      final result = await ContentImporter(env.db)
+          .importBundle(buildTestBundle());
       expect(result.imported, isFalse);
     });
 
@@ -260,7 +261,12 @@ void main() {
         ];
         for (final (id, correct, confidence, ms, gapDays) in script) {
           e.clock.advance(Duration(days: gapDays));
-          await e.solve(id, correct: correct, confidence: confidence, elapsedMs: ms);
+          await e.solve(
+            id,
+            correct: correct,
+            confidence: confidence,
+            elapsedMs: ms,
+          );
         }
         final items = await e.db.select(e.db.reviewItems).get();
         final logs = await e.db.select(e.db.reviewLogs).get();

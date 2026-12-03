@@ -12,10 +12,7 @@ import '../models.dart';
 /// 같은 입력이면 항상 같은 결과가 나온다.
 class Fsrs {
   /// [parameters] 는 FSRS-6 형식의 가중치 21개여야 한다.
-  const Fsrs({
-    this.parameters = defaultParameters,
-    this.maximumInterval = 365,
-  });
+  const Fsrs({this.parameters = defaultParameters, this.maximumInterval = 365});
 
   /// FSRS-6 기본 파라미터 (py-fsrs 6.3.4 `DEFAULT_PARAMETERS`).
   static const List<double> defaultParameters = [
@@ -49,7 +46,11 @@ class Fsrs {
   );
 
   /// 기존 상태 [state] 에서 [elapsedDays] 일 뒤 [rating] 으로 복습했을 때의 다음 상태.
-  MemoryState next(MemoryState state, Rating rating, {required int elapsedDays}) {
+  MemoryState next(
+    MemoryState state,
+    Rating rating, {
+    required int elapsedDays,
+  }) {
     final double stability;
     if (elapsedDays < 1) {
       stability = _shortTermStability(state.stability, rating);
@@ -71,7 +72,10 @@ class Fsrs {
   }
 
   /// 기억 확률이 [desiredRetention] 까지 떨어지는 데 걸리는 일수(최소 1일).
-  int nextInterval({required double stability, required double desiredRetention}) {
+  int nextInterval({
+    required double stability,
+    required double desiredRetention,
+  }) {
     assert(desiredRetention > 0 && desiredRetention < 1);
     final raw =
         (stability / _factor) * (math.pow(desiredRetention, 1 / _decay) - 1);

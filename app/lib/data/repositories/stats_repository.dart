@@ -244,7 +244,9 @@ class StatsRepository {
           variables: [...vars, Variable<int>(today), Variable<int>(today + 7)],
         )
         .get();
-    final byDay = {for (final r in upcoming) r.read<int>('d'): r.read<int>('n')};
+    final byDay = {
+      for (final r in upcoming) r.read<int>('d'): r.read<int>('n'),
+    };
     final bookmarks = await _db
         .customSelect(
           'SELECT COUNT(*) AS c FROM bookmarks b '

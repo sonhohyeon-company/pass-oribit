@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "passorbit-pipeline"
+version = "0.1.0"
+description = "PASS ORBIT content pipeline: ingest, normalize, dedupe, validate, classify, review, export"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []  # the core is standard-library only
+
+[project.optional-dependencies]
+pdf = ["pypdf"]   # only for `import-pdf` (PDF text extraction)
+dev = ["pytest"]
+
+[project.scripts]
+passorbit-pipeline = "passorbit_pipeline.cli:main"
+
+[tool.setuptools]
+packages = ["passorbit_pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

@@ -1,0 +1,69 @@
+{
+ "exam_types": [
+  {"code": "national-9-general-admin", "name": "국가직 9급 · 일반행정", "sort_order": 1},
+  {"code": "local-9-general-admin", "name": "지방직 9급 · 일반행정", "sort_order": 2}
+ ],
+ "exam_versions": [
+  {
+   "code": "national-9-general-admin-2025",
+   "exam_type_code": "national-9-general-admin",
+   "valid_from_year": 2025,
+   "valid_to_year": null,
+   "total_minutes": 110,
+   "choices_per_question": 4,
+   "structure": [
+    {"subject_code": "korean", "subject_name": "국어", "question_count": 20, "kind": "common"},
+    {"subject_code": "english", "subject_name": "영어", "question_count": 20, "kind": "common"},
+    {"subject_code": "korean-history", "subject_name": "한국사", "question_count": 20, "kind": "common"},
+    {"subject_code": "admin-law", "subject_name": "행정법총론", "question_count": 20, "kind": "major"},
+    {"subject_code": "public-admin", "subject_name": "행정학개론", "question_count": 20, "kind": "major"}
+   ],
+   "source_url": null,
+   "source_note": "공식 자료 확인 전 임시값",
+   "verified": false
+  },
+  {
+   "code": "local-9-general-admin-2025",
+   "exam_type_code": "local-9-general-admin",
+   "valid_from_year": 2025,
+   "valid_to_year": null,
+   "total_minutes": 110,
+   "choices_per_question": 4,
+   "structure": [
+    {"subject_code": "korean", "subject_name": "국어", "question_count": 20, "kind": "common"},
+    {"subject_code": "english", "subject_name": "영어", "question_count": 20, "kind": "common"},
+    {"subject_code": "korean-history", "subject_name": "한국사", "question_count": 20, "kind": "common"},
+    {"subject_code": "admin-law", "subject_name": "행정법총론", "question_count": 20, "kind": "major"},
+    {"subject_code": "public-admin", "subject_name": "행정학개론", "question_count": 20, "kind": "major"}
+   ],
+   "source_url": null,
+   "source_note": "공식 자료 확인 전 임시값",
+   "verified": false
+  }
+ ],
+ "exam_sessions": [],
+ "subjects": [
+  {"code": "admin-law", "name": "행정법총론", "sort_order": 1, "is_active": true},
+  {"code": "public-admin", "name": "행정학개론", "sort_order": 2, "is_active": true},
+  {"code": "korean", "name": "국어", "sort_order": 3, "is_active": false},
+  {"code": "english", "name": "영어", "sort_order": 4, "is_active": false},
+  {"code": "korean-history", "name": "한국사", "sort_order": 5, "is_active": false}
+ ],
+ "chapters": [
+  {"subject_code": "admin-law", "code": "general", "name": "행정법 통론", "sort_order": 1},
+  {"subject_code": "admin-law", "code": "legislation", "name": "행정입법", "sort_order": 2},
+  {"subject_code": "admin-law", "code": "admin-act", "name": "행정행위", "sort_order": 3},
+  {"subject_code": "admin-law", "code": "other-actions", "name": "그 밖의 행정작용", "sort_order": 4},
+  {"subject_code": "admin-law", "code": "procedure-info", "name": "행정절차·정보공개", "sort_order": 5},
+  {"subject_code": "admin-law", "code": "enforcement", "name": "행정의 실효성 확보수단", "sort_order": 6},
+  {"subject_code": "admin-law", "code": "compensation", "name": "행정상 손해전보", "sort_order": 7},
+  {"subject_code": "admin-law", "code": "litigation", "name": "행정쟁송", "sort_order": 8},
+  {"subject_code": "public-admin", "code": "foundations", "name": "행정학 총론", "sort_order": 1},
+  {"subject_code": "public-admin", "code": "policy", "name": "정책론", "sort_order": 2},
+  {"subject_code": "public-admin", "code": "organization", "name": "조직론", "sort_order": 3},
+  {"subject_code": "public-admin", "code": "personnel", "name": "인사행정론", "sort_order": 4},
+  {"subject_code": "public-admin", "code": "finance", "name": "재무행정론", "sort_order": 5},
+  {"subject_code": "public-admin", "code": "reform-control", "name": "행정환류·통제·개혁", "sort_order": 6},
+  {"subject_code": "public-admin", "code": "local", "name": "지방행정론", "sort_order": 7}
+ ]
+}

@@ -8,11 +8,9 @@ import 'package:pass_orbit/domain/srs/fsrs.dart';
 /// Dart FSRS 구현이 공식 참조 구현(py-fsrs)과 같은 값을 내는지 검증한다.
 /// 기준 벡터는 `tool/gen_fsrs_vectors.py` 로 생성한다.
 void main() {
-  final fixture =
-      jsonDecode(
-            File('test/fixtures/fsrs_reference_vectors.json').readAsStringSync(),
-          )
-          as Map<String, dynamic>;
+  final fixture = jsonDecode(
+    File('test/fixtures/fsrs_reference_vectors.json').readAsStringSync(),
+  ) as Map<String, dynamic>;
   final cases = (fixture['cases'] as List).cast<Map<String, dynamic>>();
 
   test('기준 벡터가 충분히 들어 있다', () {

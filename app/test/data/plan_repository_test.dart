@@ -179,7 +179,12 @@ void main() {
     });
 
     test('요금제 복습 상한이 있으면 그 이상 배정하지 않는다', () async {
-      for (final id in ['sub-law-q01', 'sub-law-q02', 'sub-law-q03', 'sub-law-q04']) {
+      for (final id in [
+        'sub-law-q01',
+        'sub-law-q02',
+        'sub-law-q03',
+        'sub-law-q04',
+      ]) {
         await env.solve(id, correct: false);
       }
       env.clock.advance(const Duration(days: 1));
@@ -193,7 +198,10 @@ void main() {
       expect(plan.dueTotal, 4);
       expect(plan.reviewTarget, 2);
       expect(plan.deferredReviews, 2);
-      expect((await limited.todayQueue()).take(2), ['sub-law-q01', 'sub-law-q02']);
+      expect((await limited.todayQueue()).take(2), [
+        'sub-law-q01',
+        'sub-law-q02',
+      ]);
     });
   });
 
@@ -222,9 +230,8 @@ void main() {
 
     test('과목·단원·출처로 거른다', () async {
       expect(
-        (await env.plans.practiceQueue(
-          const PracticeFilter(subjectIds: both),
-        )).length,
+        (await env.plans.practiceQueue(const PracticeFilter(subjectIds: both)))
+            .length,
         20,
       );
       final law = await env.plans.practiceQueue(

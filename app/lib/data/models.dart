@@ -261,7 +261,8 @@ class SubjectStats {
       totalQuestions == 0 ? 0 : attemptedQuestions / totalQuestions;
 
   /// 정답률: 맞힌 풀이 / 전체 풀이. 풀이가 없으면 null.
-  double? get accuracy => attemptCount == 0 ? null : correctCount / attemptCount;
+  double? get accuracy =>
+      attemptCount == 0 ? null : correctCount / attemptCount;
 }
 
 /// 단원별 학습 통계.
@@ -289,7 +290,8 @@ class ChapterStats {
   double get coverage =>
       totalQuestions == 0 ? 0 : attemptedQuestions / totalQuestions;
 
-  double? get accuracy => attemptCount == 0 ? null : correctCount / attemptCount;
+  double? get accuracy =>
+      attemptCount == 0 ? null : correctCount / attemptCount;
 }
 
 /// 하루 학습량.
@@ -379,7 +381,8 @@ class QuestionListItem {
   final bool isBookmarked;
 
   /// 가장 최근 풀이에서 확실히 알고 맞혔는지.
-  bool get isResolved => lastCorrect == true && lastConfidence == Confidence.sure;
+  bool get isResolved =>
+      lastCorrect == true && lastConfidence == Confidence.sure;
 }
 
 /// 복습 탭 요약.

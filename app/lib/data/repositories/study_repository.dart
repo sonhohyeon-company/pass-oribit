@@ -104,7 +104,11 @@ class StudyRepository {
       }
       if (selectedIdx != null &&
           (selectedIdx < 1 || selectedIdx > question.choiceCount)) {
-        throw ArgumentError.value(selectedIdx, 'selectedIdx', '선지 번호가 범위를 벗어났습니다.');
+        throw ArgumentError.value(
+          selectedIdx,
+          'selectedIdx',
+          '선지 번호가 범위를 벗어났습니다.',
+        );
       }
 
       final now = _clock.now();
@@ -115,7 +119,8 @@ class StudyRepository {
           ? null
           : examDay - StudyCalendar.epochDay(now);
       final elapsed = elapsedMs.clamp(0, maxElapsedMs);
-      final isCorrect = selectedIdx != null && selectedIdx == question.answerIdx;
+      final isCorrect =
+          selectedIdx != null && selectedIdx == question.answerIdx;
 
       final existing =
           await (_db.select(_db.reviewItems)..where(

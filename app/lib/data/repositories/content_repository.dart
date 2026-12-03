@@ -36,8 +36,9 @@ class ContentRepository {
 
   final AppDatabase _db;
 
-  Future<List<ExamType>> examTypes() =>
-      (_db.select(_db.examTypes)..orderBy([(t) => OrderingTerm(expression: t.sortOrder)])).get();
+  Future<List<ExamType>> examTypes() => (_db.select(
+    _db.examTypes,
+  )..orderBy([(t) => OrderingTerm(expression: t.sortOrder)])).get();
 
   Future<List<ExamVersionConfig>> examVersions() async {
     final rows = await _db.select(_db.examVersions).get();

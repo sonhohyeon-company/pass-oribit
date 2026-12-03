@@ -9,12 +9,13 @@ class ExamSubjectSpec {
     required this.kind,
   });
 
-  factory ExamSubjectSpec.fromJson(Map<String, dynamic> json) => ExamSubjectSpec(
-    subjectCode: json['subject_code'] as String,
-    subjectName: json['subject_name'] as String,
-    questionCount: json['question_count'] as int,
-    kind: json['kind'] as String,
-  );
+  factory ExamSubjectSpec.fromJson(Map<String, dynamic> json) =>
+      ExamSubjectSpec(
+        subjectCode: json['subject_code'] as String,
+        subjectName: json['subject_name'] as String,
+        questionCount: json['question_count'] as int,
+        kind: json['kind'] as String,
+      );
 
   final String subjectCode;
   final String subjectName;

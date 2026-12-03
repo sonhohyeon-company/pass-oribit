@@ -228,7 +228,9 @@ class PlanRepository {
           'ORDER BY attempted_at DESC LIMIT 200',
         )
         .get();
-    if (rows.length < minAttemptsForPace) return level.defaultSecondsPerQuestion;
+    if (rows.length < minAttemptsForPace) {
+      return level.defaultSecondsPerQuestion;
+    }
     final values = [for (final r in rows) r.read<int>('ms')]..sort();
     final median = values[values.length ~/ 2];
     return (median * explanationOverhead / 1000).round().clamp(40, 180);

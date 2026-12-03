@@ -86,8 +86,10 @@ enum PlanIntensity {
   const PlanIntensity(this.code);
   final String code;
 
-  static PlanIntensity fromCode(String? code) =>
-      values.firstWhere((i) => i.code == code, orElse: () => PlanIntensity.normal);
+  static PlanIntensity fromCode(String? code) => values.firstWhere(
+    (i) => i.code == code,
+    orElse: () => PlanIntensity.normal,
+  );
 }
 
 /// 한 번의 풀이가 기억 관점에서 어떤 결과였는지.
@@ -107,7 +109,10 @@ enum AttemptOutcome {
   /// 그 밖의 오답
   wrong;
 
-  static AttemptOutcome of({required bool correct, required Confidence confidence}) {
+  static AttemptOutcome of({
+    required bool correct,
+    required Confidence confidence,
+  }) {
     if (correct) {
       return switch (confidence) {
         Confidence.sure => AttemptOutcome.solid,

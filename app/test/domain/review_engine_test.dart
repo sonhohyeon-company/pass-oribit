@@ -104,10 +104,9 @@ void main() {
         AttemptOutcome.of(correct: false, confidence: Confidence.guess),
         AttemptOutcome.wrong,
       );
-      expect(
-        AttemptOutcome.values.where((o) => o.countsAsLearned),
-        [AttemptOutcome.solid],
-      );
+      expect(AttemptOutcome.values.where((o) => o.countsAsLearned), [
+        AttemptOutcome.solid,
+      ]);
     });
   });
 

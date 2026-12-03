@@ -62,7 +62,9 @@ void main() {
     test('하루 분량은 학습 가능 시간을 넘지 않는다', () {
       for (final due in [0, 5, 40, 80, 81, 500]) {
         for (final minutes in [10, 30, 60, 120, 240]) {
-          final plan = planner.plan(_input(dueCount: due, dailyMinutes: minutes));
+          final plan = planner.plan(
+            _input(dueCount: due, dailyMinutes: minutes),
+          );
           expect(plan.total, lessThanOrEqualTo(plan.capacity));
           expect(plan.reviewTarget, lessThanOrEqualTo(due));
           expect(plan.newTarget, greaterThanOrEqualTo(0));
@@ -87,7 +89,9 @@ void main() {
     });
 
     test('아주 짧은 학습 시간에도 최소 분량은 유지한다', () {
-      final plan = planner.plan(_input(dailyMinutes: 5, secondsPerQuestion: 120));
+      final plan = planner.plan(
+        _input(dailyMinutes: 5, secondsPerQuestion: 120),
+      );
       expect(plan.capacity, 5);
     });
 
@@ -154,26 +158,31 @@ void main() {
   });
 
   group('ExamVersionConfig', () {
-    ExamVersionConfig version(String code, int from, int? to, int perSubject, int subjects) =>
-        ExamVersionConfig(
-          id: code,
-          examTypeId: 'national',
-          code: code,
-          validFromYear: from,
-          validToYear: to,
-          totalMinutes: 110,
-          choicesPerQuestion: 4,
-          verified: false,
-          structure: [
-            for (var i = 0; i < subjects; i++)
-              ExamSubjectSpec(
-                subjectCode: 's$i',
-                subjectName: 's$i',
-                questionCount: perSubject,
-                kind: 'major',
-              ),
-          ],
-        );
+    ExamVersionConfig version(
+      String code,
+      int from,
+      int? to,
+      int perSubject,
+      int subjects,
+    ) => ExamVersionConfig(
+      id: code,
+      examTypeId: 'national',
+      code: code,
+      validFromYear: from,
+      validToYear: to,
+      totalMinutes: 110,
+      choicesPerQuestion: 4,
+      verified: false,
+      structure: [
+        for (var i = 0; i < subjects; i++)
+          ExamSubjectSpec(
+            subjectCode: 's$i',
+            subjectName: 's$i',
+            questionCount: perSubject,
+            kind: 'major',
+          ),
+      ],
+    );
 
     final versions = [
       version('v2025', 2025, 2026, 20, 5),

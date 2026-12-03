@@ -35,7 +35,11 @@ Map<String, dynamic> buildTestBundle({
           'stem': '$code 테스트 문항 $number: 옳은 것은?',
           'choices': [
             for (var k = 1; k <= 4; k++)
-              {'id': '$id-c$k', 'idx': k, 'body': '선지 $k${k == answer ? ' (정답)' : ''}'},
+              {
+                'id': '$id-c$k',
+                'idx': k,
+                'body': '선지 $k${k == answer ? ' (정답)' : ''}',
+              },
           ],
           'answer_idx': answer,
           'explanation': {
@@ -59,8 +63,18 @@ Map<String, dynamic> buildTestBundle({
     'content_hash': 'hash-$version',
     'contains_sample': true,
     'exam_types': [
-      {'id': 'exam-national', 'code': 'national-9-general-admin', 'name': '국가직 9급 · 일반행정', 'sort_order': 1},
-      {'id': 'exam-local', 'code': 'local-9-general-admin', 'name': '지방직 9급 · 일반행정', 'sort_order': 2},
+      {
+        'id': 'exam-national',
+        'code': 'national-9-general-admin',
+        'name': '국가직 9급 · 일반행정',
+        'sort_order': 1,
+      },
+      {
+        'id': 'exam-local',
+        'code': 'local-9-general-admin',
+        'name': '지방직 9급 · 일반행정',
+        'sort_order': 2,
+      },
     ],
     'exam_versions': [
       {
@@ -73,7 +87,12 @@ Map<String, dynamic> buildTestBundle({
         'choices_per_question': 4,
         'structure': [
           for (final name in ['국어', '영어', '한국사', '행정법총론', '행정학개론'])
-            {'subject_code': name, 'subject_name': name, 'question_count': 20, 'kind': 'common'},
+            {
+              'subject_code': name,
+              'subject_name': name,
+              'question_count': 20,
+              'kind': 'common',
+            },
         ],
         'source_url': null,
         'source_note': '테스트',
@@ -93,8 +112,20 @@ Map<String, dynamic> buildTestBundle({
     ],
     'subjects': [
       for (final (id, code, name, sort) in subjects)
-        {'id': id, 'code': code, 'name': name, 'sort_order': sort, 'is_active': true},
-      {'id': 'sub-kor', 'code': 'korean', 'name': '국어', 'sort_order': 3, 'is_active': false},
+        {
+          'id': id,
+          'code': code,
+          'name': name,
+          'sort_order': sort,
+          'is_active': true,
+        },
+      {
+        'id': 'sub-kor',
+        'code': 'korean',
+        'name': '국어',
+        'sort_order': 3,
+        'is_active': false,
+      },
     ],
     'chapters': chapters,
     'sources': [
