@@ -1,0 +1,2214 @@
+{
+ "generator": "py-fsrs",
+ "version": "6.3.4",
+ "cases": [
+  {
+   "name": "all_good_on_schedule",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.9094932559773545,
+     "stability": 10.964332335820698,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 11
+    },
+    {
+     "gap_days": 11,
+     "rating": 3,
+     "retrievability_before": 0.8997767176252718,
+     "stability": 46.28021728755693,
+     "difficulty": 2.1043313908464483,
+     "scheduled_days": 46
+    },
+    {
+     "gap_days": 46,
+     "rating": 3,
+     "retrievability_before": 0.9004166937961716,
+     "stability": 162.86220163874916,
+     "difficulty": 2.0974554287524403,
+     "scheduled_days": 163
+    },
+    {
+     "gap_days": 160,
+     "rating": 3,
+     "retrievability_before": 0.9012134835790381,
+     "stability": 493.02574692484023,
+     "difficulty": 2.0905863426205262,
+     "scheduled_days": 365
+    }
+   ]
+  },
+  {
+   "name": "first_again_then_recover",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.7661957302284143,
+     "stability": 0.10088578982099844,
+     "difficulty": 8.806304468856837,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.6936817601938027,
+     "stability": 0.6832068408085884,
+     "difficulty": 8.792726533684817,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.8116667803915157,
+     "stability": 2.37309487216051,
+     "difficulty": 8.77916217644797,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 7,
+     "rating": 4,
+     "retrievability_before": 0.8109600224129792,
+     "stability": 11.398297571331362,
+     "difficulty": 8.356443436156297,
+     "scheduled_days": 11
+    }
+   ]
+  },
+  {
+   "name": "lapse_after_long_interval",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.9094932559773545,
+     "stability": 10.964332335820698,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 11
+    },
+    {
+     "gap_days": 11,
+     "rating": 3,
+     "retrievability_before": 0.8997767176252718,
+     "stability": 46.28021728755693,
+     "difficulty": 2.1043313908464483,
+     "scheduled_days": 46
+    },
+    {
+     "gap_days": 60,
+     "rating": 1,
+     "retrievability_before": 0.881195333488019,
+     "stability": 3.026979642511121,
+     "difficulty": 7.389975788014609,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9576602732218662,
+     "stability": 5.052187584615102,
+     "difficulty": 7.377814181523433,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 4,
+     "rating": 3,
+     "retrievability_before": 0.9152279298805501,
+     "stability": 11.394354632111915,
+     "difficulty": 7.365664736638748,
+     "scheduled_days": 11
+    }
+   ]
+  },
+  {
+   "name": "same_day_repeats",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 0.24668918777567272,
+     "difficulty": 6.402115069296838,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 0.2842063592758949,
+     "difficulty": 6.3909413235243795,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 3,
+     "rating": 2,
+     "retrievability_before": 0.6875906194647974,
+     "stability": 2.067716183446014,
+     "difficulty": 7.589367037717998,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 0.6998569258862504,
+     "difficulty": 9.192869706898888,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 1.2950888531021454,
+     "difficulty": 8.908392744512993,
+     "scheduled_days": 1
+    }
+   ]
+  },
+  {
+   "name": "hard_and_easy_mix",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9166697187203525,
+     "stability": 3.2494117658571677,
+     "difficulty": 6.7404595108297,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 3,
+     "rating": 4,
+     "retrievability_before": 0.9053921242774386,
+     "stability": 14.0836260797713,
+     "difficulty": 5.636501343232619,
+     "scheduled_days": 14
+    },
+    {
+     "gap_days": 20,
+     "rating": 2,
+     "retrievability_before": 0.8741581535407176,
+     "stability": 34.11486225051584,
+     "difficulty": 7.088534621897246,
+     "scheduled_days": 34
+    },
+    {
+     "gap_days": 25,
+     "rating": 4,
+     "retrievability_before": 0.9199055001798475,
+     "stability": 93.53436414425035,
+     "difficulty": 6.100886936118763,
+     "scheduled_days": 94
+    }
+   ]
+  },
+  {
+   "name": "final_stretch_retention",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9468474993825461,
+     "stability": 7.31530074407728,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 5,
+     "rating": 3,
+     "retrievability_before": 0.9239627943286961,
+     "stability": 26.253040600918983,
+     "difficulty": 2.1043313908464483,
+     "scheduled_days": 13
+    },
+    {
+     "gap_days": 20,
+     "rating": 1,
+     "retrievability_before": 0.9175809919738336,
+     "stability": 2.2474741686415283,
+     "difficulty": 7.389975788014609,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.945708941056967,
+     "stability": 4.2833812618118685,
+     "difficulty": 7.377814181523433,
+     "scheduled_days": 2
+    }
+   ]
+  },
+  {
+   "name": "approaching_retention",
+   "desired_retention": 0.92,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 10,
+     "rating": 3,
+     "retrievability_before": 0.8866572196242765,
+     "stability": 44.09694244251397,
+     "difficulty": 1.0,
+     "scheduled_days": 32
+    },
+    {
+     "gap_days": 30,
+     "rating": 2,
+     "retrievability_before": 0.9242290068458086,
+     "stability": 101.1499320499235,
+     "difficulty": 4.010608969296839,
+     "scheduled_days": 74
+    },
+    {
+     "gap_days": 30,
+     "rating": 3,
+     "retrievability_before": 0.9614077159861195,
+     "stability": 167.61065581705645,
+     "difficulty": 4.00182672962438,
+     "scheduled_days": 123
+    }
+   ]
+  },
+  {
+   "name": "overdue_reviews",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 30,
+     "rating": 3,
+     "retrievability_before": 0.6675263338730357,
+     "stability": 37.42063838925624,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 37
+    },
+    {
+     "gap_days": 200,
+     "rating": 2,
+     "retrievability_before": 0.7540268211821664,
+     "stability": 191.28336784386178,
+     "difficulty": 4.748284761594571,
+     "scheduled_days": 191
+    },
+    {
+     "gap_days": 400,
+     "rating": 3,
+     "retrievability_before": 0.8420154912509836,
+     "stability": 625.5498461903933,
+     "difficulty": 4.738764846129815,
+     "scheduled_days": 365
+    }
+   ]
+  },
+  {
+   "name": "random_00",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.6984830026911623,
+     "stability": 2.4329484753070623,
+     "difficulty": 6.402115069296838,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 2,
+     "rating": 1,
+     "retrievability_before": 0.9128893477907598,
+     "stability": 0.5852658216147589,
+     "difficulty": 8.802628058192235,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 13,
+     "rating": 3,
+     "retrievability_before": 0.6175586411440337,
+     "stability": 3.8388355988247387,
+     "difficulty": 8.789053799430881,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9655373459820367,
+     "stability": 0.7057419083313993,
+     "difficulty": 9.58719858760393,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.5500894096000879,
+     "stability": 6.247757054870939,
+     "difficulty": 9.43448796142382,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 8,
+     "rating": 2,
+     "retrievability_before": 0.8821370683454491,
+     "stability": 9.020339976684761,
+     "difficulty": 9.609815125228971,
+     "scheduled_days": 9
+    }
+   ]
+  },
+  {
+   "name": "random_01",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9829234388308534,
+     "stability": 13.485062611471017,
+     "difficulty": 1.0,
+     "scheduled_days": 7
+    },
+    {
+     "gap_days": 13,
+     "rating": 4,
+     "retrievability_before": 0.9024969368472759,
+     "stability": 99.40893326592261,
+     "difficulty": 1.0,
+     "scheduled_days": 50
+    },
+    {
+     "gap_days": 13,
+     "rating": 2,
+     "retrievability_before": 0.9815714033948189,
+     "stability": 126.10814785317966,
+     "difficulty": 4.010608969296839,
+     "scheduled_days": 64
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.9644819887683695,
+     "stability": 263.61198829064546,
+     "difficulty": 1.994461961754711,
+     "scheduled_days": 133
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 330.185167200399,
+     "difficulty": 1.0,
+     "scheduled_days": 166
+    },
+    {
+     "gap_days": 89,
+     "rating": 4,
+     "retrievability_before": 0.964489385037406,
+     "stability": 768.8743944283916,
+     "difficulty": 1.0,
+     "scheduled_days": 365
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 897.5487016167691,
+     "difficulty": 1.0,
+     "scheduled_days": 365
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 1037.1431786531093,
+     "difficulty": 1.0,
+     "scheduled_days": 365
+    }
+   ]
+  },
+  {
+   "name": "random_02",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 89,
+     "rating": 3,
+     "retrievability_before": 0.568791924755578,
+     "stability": 49.767949015135024,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 50
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.9940593585263634,
+     "stability": 56.87910384599765,
+     "difficulty": 2.1043313908464483,
+     "scheduled_days": 57
+    },
+    {
+     "gap_days": 2,
+     "rating": 4,
+     "retrievability_before": 0.9947877296325157,
+     "stability": 69.94677459167778,
+     "difficulty": 1.0,
+     "scheduled_days": 70
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 18.778444705903883,
+     "difficulty": 7.0269895692968385,
+     "scheduled_days": 19
+    },
+    {
+     "gap_days": 144,
+     "rating": 4,
+     "retrievability_before": 0.7186950239395768,
+     "stability": 158.67567041665723,
+     "difficulty": 6.018776394938751,
+     "scheduled_days": 159
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9990506873914586,
+     "stability": 3.719750852675673,
+     "difficulty": 8.676627242633721,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 55,
+     "rating": 3,
+     "retrievability_before": 0.6553465000036836,
+     "stability": 17.97258454066139,
+     "difficulty": 8.663178984687924,
+     "scheduled_days": 18
+    },
+    {
+     "gap_days": 89,
+     "rating": 1,
+     "retrievability_before": 0.7614672137199378,
+     "stability": 2.248206558456514,
+     "difficulty": 9.545824391946663,
+     "scheduled_days": 2
+    }
+   ]
+  },
+  {
+   "name": "random_03",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.9094932559773545,
+     "stability": 10.964332335820698,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 89,
+     "rating": 4,
+     "retrievability_before": 0.7131342872544647,
+     "stability": 215.271525905934,
+     "difficulty": 1.0,
+     "scheduled_days": 108
+    },
+    {
+     "gap_days": 21,
+     "rating": 1,
+     "retrievability_before": 0.9860151320400427,
+     "stability": 4.7216953946540015,
+     "difficulty": 7.0269895692968385,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 1.5136308169816282,
+     "difficulty": 9.008020057195637,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 8,
+     "rating": 4,
+     "retrievability_before": 0.7551167158622519,
+     "stability": 8.889305586999708,
+     "difficulty": 8.661774955872591,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 2.733442694181395,
+     "difficulty": 9.545362897222459,
+     "scheduled_days": 1
+    }
+   ]
+  },
+  {
+   "name": "random_04",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 21,
+     "rating": 4,
+     "retrievability_before": 0.49303523031256286,
+     "stability": 7.835098023941196,
+     "difficulty": 5.200020369516838,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 8,
+     "rating": 2,
+     "retrievability_before": 0.8985627012557875,
+     "stability": 18.440685294594342,
+     "difficulty": 6.798778211531335,
+     "scheduled_days": 9
+    },
+    {
+     "gap_days": 1,
+     "rating": 4,
+     "retrievability_before": 0.9920446824700255,
+     "stability": 22.128943430299056,
+     "difficulty": 5.714307436057288,
+     "scheduled_days": 11
+    },
+    {
+     "gap_days": 5,
+     "rating": 2,
+     "retrievability_before": 0.9696178497057532,
+     "stability": 28.812926962601985,
+     "difficulty": 7.140185932078187,
+     "scheduled_days": 15
+    },
+    {
+     "gap_days": 8,
+     "rating": 3,
+     "retrievability_before": 0.9635577608437387,
+     "stability": 40.9721267719175,
+     "difficulty": 7.128274115442947,
+     "scheduled_days": 21
+    },
+    {
+     "gap_days": 13,
+     "rating": 2,
+     "retrievability_before": 0.959097934757974,
+     "stability": 52.03198227817064,
+     "difficulty": 8.078842904701645,
+     "scheduled_days": 26
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 52.03198227817064,
+     "difficulty": 8.70987476351715,
+     "scheduled_days": 26
+    }
+   ]
+  },
+  {
+   "name": "random_05",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 34,
+     "rating": 3,
+     "retrievability_before": 0.6023376326934118,
+     "stability": 18.955525425067645,
+     "difficulty": 5.102286904192293,
+     "scheduled_days": 19
+    },
+    {
+     "gap_days": 55,
+     "rating": 2,
+     "retrievability_before": 0.8124892675370782,
+     "stability": 62.062899946093204,
+     "difficulty": 6.733898182869418,
+     "scheduled_days": 62
+    },
+    {
+     "gap_days": 2,
+     "rating": 2,
+     "retrievability_before": 0.9952153589571577,
+     "stability": 64.04907134940625,
+     "difficulty": 7.81703778274088,
+     "scheduled_days": 64
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9976604091448815,
+     "stability": 2.6213749113040015,
+     "difficulty": 9.267703532626841,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9521893794654429,
+     "stability": 0.563629175729436,
+     "difficulty": 9.744527500087258,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 21,
+     "rating": 2,
+     "retrievability_before": 0.5717911982731898,
+     "stability": 1.800200763917901,
+     "difficulty": 9.815633818836263,
+     "scheduled_days": 2
+    }
+   ]
+  },
+  {
+   "name": "random_06",
+   "desired_retention": 0.92,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 2,
+     "rating": 4,
+     "retrievability_before": 0.8673675017566826,
+     "stability": 11.18501209141202,
+     "difficulty": 3.4641142975548855,
+     "scheduled_days": 8
+    },
+    {
+     "gap_days": 55,
+     "rating": 4,
+     "retrievability_before": 0.7621516030755918,
+     "stability": 154.28588675444223,
+     "difficulty": 1.2653542373683004,
+     "scheduled_days": 113
+    },
+    {
+     "gap_days": 8,
+     "rating": 3,
+     "retrievability_before": 0.9923834675430081,
+     "stability": 179.93928356362917,
+     "difficulty": 1.2593172524277703,
+     "scheduled_days": 132
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9991625176168583,
+     "stability": 183.1391440195168,
+     "difficulty": 1.2532863044721807,
+     "scheduled_days": 134
+    },
+    {
+     "gap_days": 3,
+     "rating": 2,
+     "retrievability_before": 0.9975463837377012,
+     "stability": 188.86780974117136,
+     "difficulty": 4.178752221347261,
+     "scheduled_days": 138
+    },
+    {
+     "gap_days": 55,
+     "rating": 1,
+     "retrievability_before": 0.962014970785201,
+     "stability": 4.29922058041589,
+     "difficulty": 8.071823808938577,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 7.059998262647211,
+     "difficulty": 7.412745548193191,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 7.059998262647211,
+     "difficulty": 8.267688298130023,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 7.059998262647211,
+     "difficulty": 8.254648979128731,
+     "scheduled_days": 5
+    }
+   ]
+  },
+  {
+   "name": "random_07",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 8
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 8.2956,
+     "difficulty": 4.010608969296839,
+     "scheduled_days": 8
+    },
+    {
+     "gap_days": 21,
+     "rating": 1,
+     "retrievability_before": 0.8250030899176461,
+     "stability": 1.4487954167562986,
+     "difficulty": 8.016556265363716,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 13,
+     "rating": 3,
+     "retrievability_before": 0.7033573535643538,
+     "stability": 8.486270034184924,
+     "difficulty": 8.00376807839519,
+     "scheduled_days": 8
+    },
+    {
+     "gap_days": 8,
+     "rating": 4,
+     "retrievability_before": 0.904002428094017,
+     "stability": 25.706575170290904,
+     "difficulty": 7.321948763899248,
+     "scheduled_days": 26
+    },
+    {
+     "gap_days": 3,
+     "rating": 3,
+     "retrievability_before": 0.9834352643136528,
+     "stability": 30.45772452339167,
+     "difficulty": 7.309855184432187,
+     "scheduled_days": 30
+    },
+    {
+     "gap_days": 13,
+     "rating": 1,
+     "retrievability_before": 0.9475259186259821,
+     "stability": 2.112985360832574,
+     "difficulty": 9.100996061404443,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9429209173013524,
+     "stability": 0.49511757659974115,
+     "difficulty": 9.68973188790726,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 144,
+     "rating": 2,
+     "retrievability_before": 0.41802218688347054,
+     "stability": 2.1757395368526122,
+     "difficulty": 9.779257937995654,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9442570466347534,
+     "stability": 2.864146770928974,
+     "difficulty": 9.764707049354495,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 4.830775897523198,
+     "difficulty": 9.671311479197106,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 21,
+     "rating": 2,
+     "retrievability_before": 0.7741096239040595,
+     "stability": 8.634185294002938,
+     "difficulty": 9.767029612302807,
+     "scheduled_days": 9
+    },
+    {
+     "gap_days": 144,
+     "rating": 3,
+     "retrievability_before": 0.6440203471240843,
+     "stability": 24.468770028948036,
+     "difficulty": 9.752490951987342,
+     "scheduled_days": 24
+    },
+    {
+     "gap_days": 21,
+     "rating": 1,
+     "retrievability_before": 0.910154806357346,
+     "stability": 2.007777749773737,
+     "difficulty": 9.903873828276604,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9405291910494349,
+     "stability": 0.47726055701045483,
+     "difficulty": 9.953632350309324,
+     "scheduled_days": 1
+    }
+   ]
+  },
+  {
+   "name": "random_08",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 8
+    },
+    {
+     "gap_days": 13,
+     "rating": 3,
+     "retrievability_before": 0.86630804282743,
+     "stability": 50.873643161718135,
+     "difficulty": 1.0,
+     "scheduled_days": 51
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 50.873643161718135,
+     "difficulty": 1.0,
+     "scheduled_days": 51
+    },
+    {
+     "gap_days": 89,
+     "rating": 2,
+     "retrievability_before": 0.8572578291342688,
+     "stability": 175.27138946138433,
+     "difficulty": 4.010608969296839,
+     "scheduled_days": 175
+    },
+    {
+     "gap_days": 13,
+     "rating": 3,
+     "retrievability_before": 0.9892349210379241,
+     "stability": 204.25994602182485,
+     "difficulty": 4.00182672962438,
+     "scheduled_days": 204
+    },
+    {
+     "gap_days": 5,
+     "rating": 3,
+     "retrievability_before": 0.9963499624453936,
+     "stability": 215.4085109926758,
+     "difficulty": 3.993053272191594,
+     "scheduled_days": 215
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 215.4085109926758,
+     "difficulty": 3.984288588216241,
+     "scheduled_days": 215
+    },
+    {
+     "gap_days": 21,
+     "rating": 4,
+     "retrievability_before": 0.9860235719750556,
+     "stability": 299.53659838242925,
+     "difficulty": 1.9593465358467363,
+     "scheduled_days": 300
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 299.53659838242925,
+     "difficulty": 1.9526155586077278,
+     "scheduled_days": 300
+    },
+    {
+     "gap_days": 8,
+     "rating": 1,
+     "retrievability_before": 0.9960224612326061,
+     "stability": 4.989738127432344,
+     "difficulty": 7.3401078256254,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 8,
+     "rating": 1,
+     "retrievability_before": 0.8644541004671705,
+     "stability": 0.9863005978299946,
+     "difficulty": 9.110939898846693,
+     "scheduled_days": 1
+    }
+   ]
+  },
+  {
+   "name": "random_09",
+   "desired_retention": 0.92,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 144,
+     "rating": 2,
+     "retrievability_before": 0.6402832157100491,
+     "stability": 83.90058685053636,
+     "difficulty": 4.010608969296839,
+     "scheduled_days": 61
+    },
+    {
+     "gap_days": 8,
+     "rating": 3,
+     "retrievability_before": 0.9863148090681186,
+     "stability": 103.86804429502374,
+     "difficulty": 4.00182672962438,
+     "scheduled_days": 76
+    },
+    {
+     "gap_days": 13,
+     "rating": 2,
+     "retrievability_before": 0.9823118746650384,
+     "stability": 122.46432722550819,
+     "difficulty": 6.0033614375471025,
+     "scheduled_days": 90
+    },
+    {
+     "gap_days": 55,
+     "rating": 3,
+     "retrievability_before": 0.9452948841168158,
+     "stability": 201.9597866991995,
+     "difficulty": 5.992586445406394,
+     "scheduled_days": 148
+    },
+    {
+     "gap_days": 8,
+     "rating": 4,
+     "retrievability_before": 0.9941424663606899,
+     "stability": 225.73161978862996,
+     "difficulty": 4.638723950229693,
+     "scheduled_days": 165
+    },
+    {
+     "gap_days": 5,
+     "rating": 1,
+     "retrievability_before": 0.9966928853577699,
+     "stability": 4.2919038860789325,
+     "difficulty": 8.223013388414476,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 1.3845200820496233,
+     "difficulty": 9.401144953577635,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 55,
+     "rating": 2,
+     "retrievability_before": 0.566312044747972,
+     "stability": 4.765362108664859,
+     "difficulty": 9.587680482836507,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 2,
+     "rating": 1,
+     "retrievability_before": 0.9482475560256294,
+     "stability": 0.8226053132847524,
+     "difficulty": 9.849701747777916,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 3,
+     "rating": 3,
+     "retrievability_before": 0.7909766812938465,
+     "stability": 1.9732873737762684,
+     "difficulty": 9.835080415326976,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 144,
+     "rating": 4,
+     "retrievability_before": 0.5165335234418765,
+     "stability": 13.70688533911275,
+     "difficulty": 9.765200344678735,
+     "scheduled_days": 10
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 4.09643293370277,
+     "difficulty": 9.908051319230394,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 21,
+     "rating": 4,
+     "retrievability_before": 0.7580944106378996,
+     "stability": 13.242299999695259,
+     "difficulty": 9.862554724222552,
+     "scheduled_days": 10
+    },
+    {
+     "gap_days": 13,
+     "rating": 3,
+     "retrievability_before": 0.9012636720225778,
+     "stability": 18.449799813384708,
+     "difficulty": 9.847920538795167,
+     "scheduled_days": 13
+    }
+   ]
+  },
+  {
+   "name": "random_10",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 89,
+     "rating": 4,
+     "retrievability_before": 0.39508614137224496,
+     "stability": 9.69667140815233,
+     "difficulty": 5.200020369516838,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 89,
+     "rating": 3,
+     "retrievability_before": 0.7011537556926922,
+     "stability": 76.96391760118902,
+     "difficulty": 5.190048718444159,
+     "scheduled_days": 39
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.9460257304704726,
+     "stability": 192.91307198509097,
+     "difficulty": 3.5680155131747564,
+     "scheduled_days": 97
+    },
+    {
+     "gap_days": 34,
+     "rating": 1,
+     "retrievability_before": 0.9757234232169991,
+     "stability": 4.275666274676607,
+     "difficulty": 7.871078805971891,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 21,
+     "rating": 1,
+     "retrievability_before": 0.7622660651639325,
+     "stability": 1.060619881269191,
+     "difficulty": 9.285466449483918,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.5848153985026749,
+     "stability": 9.64959772440572,
+     "difficulty": 9.031931003461736,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 89,
+     "rating": 1,
+     "retrievability_before": 0.7006802760966881,
+     "stability": 1.83065543418596,
+     "difficulty": 9.667030673003888,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 4,
+     "retrievability_before": 0.9360079787641532,
+     "stability": 3.2348394947120584,
+     "difficulty": 9.540996209589263,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 3.2348394947120584,
+     "difficulty": 9.680520263645557,
+     "scheduled_days": 2
+    }
+   ]
+  },
+  {
+   "name": "random_11",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 8,
+     "rating": 2,
+     "retrievability_before": 0.7957472810181505,
+     "stability": 14.612154496441839,
+     "difficulty": 4.752858488532557,
+     "scheduled_days": 15
+    },
+    {
+     "gap_days": 55,
+     "rating": 1,
+     "retrievability_before": 0.7879614038519352,
+     "stability": 2.025862628753367,
+     "difficulty": 8.260528635039767,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 34,
+     "rating": 3,
+     "retrievability_before": 0.643432708526863,
+     "stability": 12.555789971222545,
+     "difficulty": 8.247496475701565,
+     "scheduled_days": 13
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 19.214629493875076,
+     "difficulty": 7.647119833842099,
+     "scheduled_days": 19
+    },
+    {
+     "gap_days": 13,
+     "rating": 2,
+     "retrievability_before": 0.9245438358551096,
+     "stability": 28.746148414338798,
+     "difficulty": 8.42327687078548,
+     "scheduled_days": 29
+    },
+    {
+     "gap_days": 21,
+     "rating": 2,
+     "retrievability_before": 0.9200906150605673,
+     "stability": 39.61776033043058,
+     "difficulty": 8.938526080826419,
+     "scheduled_days": 40
+    }
+   ]
+  },
+  {
+   "name": "random_12",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 8,
+     "rating": 1,
+     "retrievability_before": 0.7397177176392226,
+     "stability": 0.502526612444174,
+     "difficulty": 8.378632117467106,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 5,
+     "rating": 4,
+     "retrievability_before": 0.6933153440730904,
+     "stability": 5.477237495544179,
+     "difficulty": 7.822074896164778,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 5.477237495544179,
+     "difficulty": 8.539420194061178,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 8,
+     "rating": 4,
+     "retrievability_before": 0.8719419961640426,
+     "stability": 18.745006924175232,
+     "difficulty": 8.036590855232218,
+     "scheduled_days": 9
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9921701050099329,
+     "stability": 19.578471473548785,
+     "difficulty": 8.681825884133838,
+     "scheduled_days": 10
+    },
+    {
+     "gap_days": 3,
+     "rating": 2,
+     "retrievability_before": 0.9786506692452379,
+     "stability": 21.431818803295716,
+     "difficulty": 9.11016296427108,
+     "scheduled_days": 11
+    }
+   ]
+  },
+  {
+   "name": "random_13",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 55,
+     "rating": 4,
+     "retrievability_before": 0.7329394111870878,
+     "stability": 176.51264386149066,
+     "difficulty": 1.0,
+     "scheduled_days": 89
+    },
+    {
+     "gap_days": 144,
+     "rating": 4,
+     "retrievability_before": 0.9133672968565248,
+     "stability": 824.7276237972045,
+     "difficulty": 1.0,
+     "scheduled_days": 365
+    },
+    {
+     "gap_days": 3,
+     "rating": 4,
+     "retrievability_before": 0.9994512402071084,
+     "stability": 839.064156548059,
+     "difficulty": 1.0,
+     "scheduled_days": 365
+    },
+    {
+     "gap_days": 89,
+     "rating": 1,
+     "retrievability_before": 0.9848611916076631,
+     "stability": 7.410556609653172,
+     "difficulty": 7.0269895692968385,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 13,
+     "rating": 3,
+     "retrievability_before": 0.8570279129900734,
+     "stability": 23.93971707373177,
+     "difficulty": 7.0151909490243805,
+     "scheduled_days": 12
+    },
+    {
+     "gap_days": 3,
+     "rating": 2,
+     "retrievability_before": 0.9822912477168663,
+     "stability": 27.059902642038267,
+     "difficulty": 8.003773029157445,
+     "scheduled_days": 14
+    },
+    {
+     "gap_days": 21,
+     "rating": 1,
+     "retrievability_before": 0.9164554736588075,
+     "stability": 2.101837528896396,
+     "difficulty": 9.329082138324292,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 89,
+     "rating": 1,
+     "retrievability_before": 0.5608981424916721,
+     "stability": 0.9245475086892073,
+     "difficulty": 9.764702230405492,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 21,
+     "rating": 2,
+     "retrievability_before": 0.6155274964432108,
+     "stability": 2.5446939657150303,
+     "difficulty": 9.82902674496394,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 4.325503326356584,
+     "difficulty": 9.75712381978141,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 34,
+     "rating": 1,
+     "retrievability_before": 0.7162768852670958,
+     "stability": 1.1370441984221369,
+     "difficulty": 9.905396620417013,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 1.1370441984221369,
+     "difficulty": 9.922426237412163,
+     "scheduled_days": 1
+    }
+   ]
+  },
+  {
+   "name": "random_14",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 2,
+     "rating": 4,
+     "retrievability_before": 0.6984830026911623,
+     "stability": 4.371614399402597,
+     "difficulty": 5.200020369516838,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 2,
+     "rating": 1,
+     "retrievability_before": 0.9444655345969253,
+     "stability": 0.8165293924333761,
+     "difficulty": 8.40750770461851,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.8854812449484505,
+     "stability": 2.1753916565205706,
+     "difficulty": 8.39432856621073,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 55,
+     "rating": 3,
+     "retrievability_before": 0.6058496060037867,
+     "stability": 14.109580267458533,
+     "difficulty": 8.381162606941356,
+     "scheduled_days": 14
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9896953223236912,
+     "stability": 15.382876814092768,
+     "difficulty": 8.368009813631252,
+     "scheduled_days": 15
+    },
+    {
+     "gap_days": 5,
+     "rating": 3,
+     "retrievability_before": 0.9582439702591302,
+     "stability": 21.025970396298018,
+     "difficulty": 8.354870173114458,
+     "scheduled_days": 21
+    },
+    {
+     "gap_days": 21,
+     "rating": 2,
+     "retrievability_before": 0.9000848869865237,
+     "stability": 31.865498902847012,
+     "difficulty": 8.893114527160282,
+     "scheduled_days": 32
+    },
+    {
+     "gap_days": 5,
+     "rating": 4,
+     "retrievability_before": 0.9781782011664718,
+     "stability": 39.913538293870566,
+     "difficulty": 8.50847335229712,
+     "scheduled_days": 40
+    },
+    {
+     "gap_days": 2,
+     "rating": 3,
+     "retrievability_before": 0.992632602964171,
+     "stability": 41.971448771478826,
+     "difficulty": 8.49519324824166,
+     "scheduled_days": 42
+    },
+    {
+     "gap_days": 13,
+     "rating": 2,
+     "retrievability_before": 0.9599361050154379,
+     "stability": 49.11975684432276,
+     "difficulty": 8.98626752348502,
+     "scheduled_days": 49
+    },
+    {
+     "gap_days": 34,
+     "rating": 3,
+     "retrievability_before": 0.9232383977750928,
+     "stability": 70.30208370982636,
+     "difficulty": 8.972509625258374,
+     "scheduled_days": 70
+    }
+   ]
+  },
+  {
+   "name": "random_15",
+   "desired_retention": 0.92,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": null,
+     "stability": 8.2956,
+     "difficulty": 1.0,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": 1.0,
+     "stability": 2.5625081682260777,
+     "difficulty": 7.0269895692968385,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 1,
+     "rating": 4,
+     "retrievability_before": 0.951274594567786,
+     "stability": 6.754495369914189,
+     "difficulty": 6.018776394938751,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9793186259174056,
+     "stability": 0.9807882266429889,
+     "difficulty": 8.676627242633721,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.8986617500421524,
+     "stability": 0.3022350816980784,
+     "difficulty": 9.550244742885292,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 13,
+     "rating": 2,
+     "retrievability_before": 0.5595756043142008,
+     "stability": 1.1804420254868686,
+     "difficulty": 9.686659871029113,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 3,
+     "rating": 3,
+     "retrievability_before": 0.8246469546991783,
+     "stability": 2.6493475919679694,
+     "difficulty": 9.67220158045492,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 5,
+     "rating": 4,
+     "retrievability_before": 0.8508617983792979,
+     "stability": 7.240399892633374,
+     "difficulty": 9.547894993346144,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 13,
+     "rating": 1,
+     "retrievability_before": 0.8550807431240635,
+     "stability": 1.2153154210312842,
+     "difficulty": 9.83662452792376,
+     "scheduled_days": 1
+    }
+   ]
+  },
+  {
+   "name": "random_16",
+   "desired_retention": 0.92,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 2.3065,
+     "difficulty": 2.111214235785395,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 2.3065,
+     "difficulty": 2.1043313908464483,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9468474993825461,
+     "stability": 7.323067566249242,
+     "difficulty": 2.0974554287524403,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.7677335915929874,
+     "stability": 123.04480931312419,
+     "difficulty": 1.0,
+     "scheduled_days": 90
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.9637102504359677,
+     "stability": 320.0348471488105,
+     "difficulty": 1.0,
+     "scheduled_days": 234
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9995284801648952,
+     "stability": 321.8319606036561,
+     "difficulty": 4.010608969296839,
+     "scheduled_days": 235
+    }
+   ]
+  },
+  {
+   "name": "random_17",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 0.212,
+     "difficulty": 7.604209769076838,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.7661957302284143,
+     "stability": 1.4519388312378145,
+     "difficulty": 7.5918339286046,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 3,
+     "rating": 3,
+     "retrievability_before": 0.8430609703597961,
+     "stability": 5.475659148447258,
+     "difficulty": 7.579470463972833,
+     "scheduled_days": 3
+    },
+    {
+     "gap_days": 1,
+     "rating": 4,
+     "retrievability_before": 0.9749233233176583,
+     "stability": 8.94008847564515,
+     "difficulty": 6.7558706590057716,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 55,
+     "rating": 2,
+     "retrievability_before": 0.7402671701604171,
+     "stability": 32.59896800738051,
+     "difficulty": 7.831624136317579,
+     "scheduled_days": 16
+    },
+    {
+     "gap_days": 144,
+     "rating": 2,
+     "retrievability_before": 0.7725602478209149,
+     "stability": 77.46064498180651,
+     "difficulty": 8.5457594246692,
+     "scheduled_days": 39
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.9463087460641589,
+     "stability": 126.43945213013025,
+     "difficulty": 8.045048361301294,
+     "scheduled_days": 64
+    },
+    {
+     "gap_days": 89,
+     "rating": 3,
+     "retrievability_before": 0.9222687287612825,
+     "stability": 195.67982075396523,
+     "difficulty": 8.03223168223683,
+     "scheduled_days": 99
+    }
+   ]
+  },
+  {
+   "name": "random_18",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 55,
+     "rating": 3,
+     "retrievability_before": 0.4254255196953667,
+     "stability": 4.95996559243521,
+     "difficulty": 6.402115069296838,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9725712374741237,
+     "stability": 6.467573883916203,
+     "difficulty": 7.596784690858309,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": 1.0,
+     "stability": 6.467573883916203,
+     "difficulty": 7.584416275464289,
+     "scheduled_days": 6
+    },
+    {
+     "gap_days": 21,
+     "rating": 2,
+     "retrievability_before": 0.8019810822055894,
+     "stability": 17.274023310655018,
+     "difficulty": 8.38165132674847,
+     "scheduled_days": 17
+    },
+    {
+     "gap_days": 89,
+     "rating": 1,
+     "retrievability_before": 0.7576042731729513,
+     "stability": 2.2258583107008647,
+     "difficulty": 9.453288165170038,
+     "scheduled_days": 2
+    }
+   ]
+  },
+  {
+   "name": "random_19",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9166697187203525,
+     "stability": 3.2494117658571677,
+     "difficulty": 6.7404595108297,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 8,
+     "rating": 4,
+     "retrievability_before": 0.827520311765836,
+     "stability": 23.634218170386383,
+     "difficulty": 5.636501343232619,
+     "scheduled_days": 12
+    },
+    {
+     "gap_days": 5,
+     "rating": 2,
+     "retrievability_before": 0.9713562963426743,
+     "stability": 30.384310087674624,
+     "difficulty": 7.088534621897246,
+     "scheduled_days": 15
+    },
+    {
+     "gap_days": 8,
+     "rating": 4,
+     "retrievability_before": 0.965212423561403,
+     "stability": 53.39577801865512,
+     "difficulty": 6.100886936118763,
+     "scheduled_days": 27
+    }
+   ]
+  },
+  {
+   "name": "random_20",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 1,
+     "retrievability_before": null,
+     "stability": 0.212,
+     "difficulty": 6.4133,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 144,
+     "rating": 1,
+     "retrievability_before": 0.3668852617572781,
+     "stability": 0.1948387957761307,
+     "difficulty": 8.806304468856837,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 34,
+     "rating": 4,
+     "retrievability_before": 0.45211909569346104,
+     "stability": 3.931888185717905,
+     "difficulty": 8.39265541785738,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": 1.0,
+     "stability": 3.931888185717905,
+     "difficulty": 8.918198133413037,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 2,
+     "rating": 4,
+     "retrievability_before": 0.9395207563904667,
+     "stability": 7.845663264802583,
+     "difficulty": 8.541938730863494,
+     "scheduled_days": 8
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9820079941908904,
+     "stability": 8.617513222475141,
+     "difficulty": 9.017299353188884,
+     "scheduled_days": 9
+    },
+    {
+     "gap_days": 55,
+     "rating": 1,
+     "retrievability_before": 0.7366683746600032,
+     "stability": 1.6268663418715459,
+     "difficulty": 9.662221349054422,
+     "scheduled_days": 2
+    }
+   ]
+  },
+  {
+   "name": "random_21",
+   "desired_retention": 0.9,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 3,
+     "retrievability_before": null,
+     "stability": 2.3065,
+     "difficulty": 2.118103970459016,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 1,
+     "rating": 2,
+     "retrievability_before": 0.9468474993825461,
+     "stability": 5.318792767488077,
+     "difficulty": 4.752858488532557,
+     "scheduled_days": 5
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9742517908092718,
+     "stability": 8.705505343115384,
+     "difficulty": 4.743333999340863,
+     "scheduled_days": 9
+    },
+    {
+     "gap_days": 89,
+     "rating": 2,
+     "retrievability_before": 0.6906857084390815,
+     "stability": 50.17140034416608,
+     "difficulty": 6.4956085174236735,
+     "scheduled_days": 50
+    },
+    {
+     "gap_days": 89,
+     "rating": 3,
+     "retrievability_before": 0.8560949937022925,
+     "stability": 143.06434340813266,
+     "difficulty": 6.484341278203089,
+     "scheduled_days": 143
+    },
+    {
+     "gap_days": 34,
+     "rating": 3,
+     "retrievability_before": 0.9682206324275066,
+     "stability": 190.13931326289318,
+     "difficulty": 6.473085306221724,
+     "scheduled_days": 190
+    },
+    {
+     "gap_days": 5,
+     "rating": 4,
+     "retrievability_before": 0.9960828401535134,
+     "stability": 203.79593196594348,
+     "difficulty": 5.279783139082593,
+     "scheduled_days": 204
+    },
+    {
+     "gap_days": 3,
+     "rating": 2,
+     "retrievability_before": 0.9977930372335724,
+     "stability": 207.10141693582642,
+     "difficulty": 6.851728454914145,
+     "scheduled_days": 207
+    }
+   ]
+  },
+  {
+   "name": "random_22",
+   "desired_retention": 0.92,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 8,
+     "rating": 1,
+     "retrievability_before": 0.7397177176392226,
+     "stability": 0.502526612444174,
+     "difficulty": 8.378632117467106,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 55,
+     "rating": 1,
+     "retrievability_before": 0.4855822604662705,
+     "stability": 0.3434337750088401,
+     "difficulty": 9.452295771609876,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 0.6660033968263223,
+     "difficulty": 9.254506910795776,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 89,
+     "rating": 3,
+     "retrievability_before": 0.4709818307071647,
+     "stability": 4.90162945623379,
+     "difficulty": 9.240480773181817,
+     "scheduled_days": 4
+    },
+    {
+     "gap_days": 89,
+     "rating": 3,
+     "retrievability_before": 0.6360972632574786,
+     "stability": 19.360217035624036,
+     "difficulty": 9.226468661705473,
+     "scheduled_days": 14
+    },
+    {
+     "gap_days": 0,
+     "rating": 4,
+     "retrievability_before": 1.0,
+     "stability": 28.795421449905234,
+     "difficulty": 8.953218904304645,
+     "scheduled_days": 21
+    }
+   ]
+  },
+  {
+   "name": "random_23",
+   "desired_retention": 0.94,
+   "steps": [
+    {
+     "gap_days": 0,
+     "rating": 2,
+     "retrievability_before": null,
+     "stability": 1.2931,
+     "difficulty": 5.112170705601056,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 3,
+     "retrievability_before": 0.9166697187203525,
+     "stability": 4.546029441066125,
+     "difficulty": 5.102286904192293,
+     "scheduled_days": 2
+    },
+    {
+     "gap_days": 34,
+     "rating": 2,
+     "retrievability_before": 0.7211405984664723,
+     "stability": 24.794588567267134,
+     "difficulty": 6.733898182869418,
+     "scheduled_days": 12
+    },
+    {
+     "gap_days": 8,
+     "rating": 1,
+     "retrievability_before": 0.9585063127067406,
+     "stability": 1.907695080184396,
+     "difficulty": 8.91168291149837,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 1,
+     "rating": 1,
+     "retrievability_before": 0.9380574371891199,
+     "stability": 0.4653296120506509,
+     "difficulty": 9.627505942862555,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 13,
+     "rating": 1,
+     "retrievability_before": 0.5969340128119398,
+     "stability": 0.26507789703951895,
+     "difficulty": 9.862792105675348,
+     "scheduled_days": 1
+    },
+    {
+     "gap_days": 8,
+     "rating": 2,
+     "retrievability_before": 0.5901072327754258,
+     "stability": 0.8324742402379628,
+     "difficulty": 9.89414337515626,
+     "scheduled_days": 1
+    }
+   ]
+  }
+ ]
+}

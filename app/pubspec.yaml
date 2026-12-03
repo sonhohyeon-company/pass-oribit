@@ -1,0 +1,59 @@
+name: pass_orbit
+description: "합격궤도 PASS ORBIT - 공무원 시험 합격 특화 학습 플랫폼"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.12.0
+  flutter_riverpod: ^3.5.0
+  drift: ^2.35.4
+  drift_flutter: ^0.3.1
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  supabase_flutter: ^2.18.3
+  uuid: ^4.6.0
+  intl: ^0.20.2
+  collection: ^1.19.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.35.3
+  build_runner: ^2.17.1
+
+# SQLite 네이티브 라이브러리 설정 (package:sqlite3 빌드 훅).
+# - Android(및 기타): 패키지가 제공하는 해시 검증된 사전 빌드 바이너리를 사용한다.
+# - Linux: `flutter test`를 돌리는 호스트이므로 시스템 libsqlite3 를 사용한다
+#   (CI/클라우드 환경에서 네트워크 없이 테스트 가능. `libsqlite3-dev` 필요).
+hooks:
+  user_defines:
+    sqlite3:
+      source:
+        linux: system
+        default: sqlite3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/content/
+
+  fonts:
+    - family: Pretendard
+      fonts:
+        - asset: assets/fonts/Pretendard-Regular.otf
+          weight: 400
+        - asset: assets/fonts/Pretendard-Medium.otf
+          weight: 500
+        - asset: assets/fonts/Pretendard-SemiBold.otf
+          weight: 600
+        - asset: assets/fonts/Pretendard-Bold.otf
+          weight: 700
