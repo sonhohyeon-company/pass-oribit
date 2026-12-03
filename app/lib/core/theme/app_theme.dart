@@ -2,7 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 /// 합격궤도 색상 토큰.
 ///
-/// 장시간 학습에 맞춰 순백·순흑을 피하고, 채도를 낮춘 남색 한 가지를 중심색으로 쓴다.
+/// 차가운 회백색 바탕에 흰 카드를 올리고, 선명한 파랑 한 가지를 중심색으로 쓴다.
+/// 카드는 테두리 없이 바탕과의 명도 차이로만 구분한다.
 @immutable
 class AppColors extends ThemeExtension<AppColors> {
   const AppColors({
@@ -44,43 +45,65 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color warningSoft;
 
   static const light = AppColors(
-    background: Color(0xFFF5F4F0),
+    background: Color(0xFFF4F6FA),
     surface: Color(0xFFFFFFFF),
-    surfaceMuted: Color(0xFFEEECE6),
-    outline: Color(0xFFE2DFD8),
-    textPrimary: Color(0xFF1A2230),
-    textSecondary: Color(0xFF566070),
-    textTertiary: Color(0xFF7D8694),
-    brand: Color(0xFF24406E),
+    surfaceMuted: Color(0xFFEEF1F6),
+    outline: Color(0xFFE4E8EF),
+    textPrimary: Color(0xFF141A26),
+    textSecondary: Color(0xFF566072),
+    textTertiary: Color(0xFF7A8494),
+    brand: Color(0xFF3355FF),
     onBrand: Color(0xFFFFFFFF),
-    brandSoft: Color(0xFFE4EAF5),
-    onBrandSoft: Color(0xFF1B3157),
-    success: Color(0xFF2A7F5F),
-    successSoft: Color(0xFFE2F1EA),
-    danger: Color(0xFFBF4A3A),
-    dangerSoft: Color(0xFFF8E6E2),
-    warning: Color(0xFF9A6A14),
-    warningSoft: Color(0xFFF7EDD6),
+    brandSoft: Color(0xFFE9EEFF),
+    onBrandSoft: Color(0xFF1E3FC4),
+    success: Color(0xFF0B8457),
+    successSoft: Color(0xFFE1F5EC),
+    danger: Color(0xFFD63A42),
+    dangerSoft: Color(0xFFFDEBEC),
+    warning: Color(0xFFA35F00),
+    warningSoft: Color(0xFFFFF2D9),
   );
 
   static const dark = AppColors(
-    background: Color(0xFF10151C),
-    surface: Color(0xFF171D26),
-    surfaceMuted: Color(0xFF1F2732),
-    outline: Color(0xFF2B3442),
-    textPrimary: Color(0xFFE7EBF1),
-    textSecondary: Color(0xFFA7B1BF),
-    textTertiary: Color(0xFF7C8796),
-    brand: Color(0xFF93B4EA),
-    onBrand: Color(0xFF0E1B30),
-    brandSoft: Color(0xFF1E3050),
-    onBrandSoft: Color(0xFFD6E3FA),
-    success: Color(0xFF62BE98),
-    successSoft: Color(0xFF17332A),
-    danger: Color(0xFFE58877),
-    dangerSoft: Color(0xFF3A211E),
-    warning: Color(0xFFDFB45F),
-    warningSoft: Color(0xFF35290F),
+    background: Color(0xFF0D1016),
+    surface: Color(0xFF171B24),
+    surfaceMuted: Color(0xFF212733),
+    outline: Color(0xFF2B3340),
+    textPrimary: Color(0xFFEDF0F5),
+    textSecondary: Color(0xFFA8B1C0),
+    textTertiary: Color(0xFF7B8595),
+    brand: Color(0xFF8AA2FF),
+    onBrand: Color(0xFF0B1436),
+    brandSoft: Color(0xFF1C2752),
+    onBrandSoft: Color(0xFFD9E1FF),
+    success: Color(0xFF4FCB9D),
+    successSoft: Color(0xFF12312A),
+    danger: Color(0xFFFF858C),
+    dangerSoft: Color(0xFF3C1D22),
+    warning: Color(0xFFF3B95A),
+    warningSoft: Color(0xFF372A0F),
+  );
+
+  /// 홈의 "오늘의 학습" 카드 전용: 밤하늘 남색 바탕 위에 밝은 글자.
+  /// 라이트·다크 어느 쪽에서도 같은 모습으로 쓴다.
+  static const night = AppColors(
+    background: Color(0xFF151B33),
+    surface: Color(0xFF151B33),
+    surfaceMuted: Color(0xFF2A3359),
+    outline: Color(0xFF323B60),
+    textPrimary: Color(0xFFF3F5FA),
+    textSecondary: Color(0xFFB4BDD6),
+    textTertiary: Color(0xFF8590AE),
+    brand: Color(0xFF8AA2FF),
+    onBrand: Color(0xFF0B1436),
+    brandSoft: Color(0xFF28346A),
+    onBrandSoft: Color(0xFFD9E1FF),
+    success: Color(0xFF5AD6A8),
+    successSoft: Color(0xFF17382F),
+    danger: Color(0xFFFF858C),
+    dangerSoft: Color(0xFF3C1D22),
+    warning: Color(0xFFF3B95A),
+    warningSoft: Color(0xFF3A2D12),
   );
 
   @override
@@ -132,8 +155,8 @@ abstract final class AppSpace {
   /// 태블릿에서 본문이 지나치게 넓어지지 않게 하는 최대 폭.
   static const double maxContentWidth = 640;
 
-  static const double radius = 16;
-  static const double radiusSmall = 12;
+  static const double radius = 20;
+  static const double radiusSmall = 14;
 }
 
 abstract final class AppTheme {
@@ -142,6 +165,9 @@ abstract final class AppTheme {
   static ThemeData light() => _build(AppColors.light, Brightness.light);
 
   static ThemeData dark() => _build(AppColors.dark, Brightness.dark);
+
+  /// 밤하늘 카드 안쪽에 적용하는 테마([AppColors.night]).
+  static final ThemeData night = _build(AppColors.night, Brightness.dark);
 
   static ThemeData _build(AppColors c, Brightness brightness) {
     final scheme = ColorScheme(
@@ -185,7 +211,9 @@ abstract final class AppTheme {
       textTheme: text,
       scaffoldBackgroundColor: c.background,
       extensions: [c],
-      splashFactory: InkSparkle.splashFactory,
+      splashFactory: InkRipple.splashFactory,
+      splashColor: c.textPrimary.withValues(alpha: 0.05),
+      highlightColor: c.textPrimary.withValues(alpha: 0.04),
       dividerTheme: DividerThemeData(color: c.outline, thickness: 1, space: 1),
       appBarTheme: AppBarTheme(
         backgroundColor: c.background,
@@ -201,20 +229,21 @@ abstract final class AppTheme {
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppSpace.radius),
-          side: BorderSide(color: c.outline),
         ),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
-          minimumSize: const Size(64, 52),
+          minimumSize: const Size(64, 54),
           shape: shape,
+          elevation: 0,
           textStyle: text.labelLarge,
         ),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
-          minimumSize: const Size(64, 52),
+          minimumSize: const Size(64, 54),
           shape: shape,
+          backgroundColor: c.surface,
           side: BorderSide(color: c.outline),
           foregroundColor: c.textPrimary,
           textStyle: text.labelLarge,
@@ -250,24 +279,26 @@ abstract final class AppTheme {
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: c.surface,
         elevation: 0,
-        height: 68,
-        indicatorColor: c.brandSoft,
+        height: 64,
+        // 선택 표시는 색과 굵기로만 한다(알약 모양 배경 없음).
+        indicatorColor: const Color(0x00000000),
+        overlayColor: const WidgetStatePropertyAll(Color(0x00000000)),
         labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
         labelTextStyle: WidgetStateProperty.resolveWith(
           (states) => text.labelSmall!.copyWith(
             color: states.contains(WidgetState.selected)
-                ? c.brand
+                ? c.textPrimary
                 : c.textTertiary,
             fontWeight: states.contains(WidgetState.selected)
-                ? FontWeight.w600
+                ? FontWeight.w700
                 : FontWeight.w500,
           ),
         ),
         iconTheme: WidgetStateProperty.resolveWith(
           (states) => IconThemeData(
-            size: 24,
+            size: 25,
             color: states.contains(WidgetState.selected)
-                ? c.brand
+                ? c.textPrimary
                 : c.textTertiary,
           ),
         ),
@@ -277,13 +308,13 @@ abstract final class AppTheme {
         elevation: 0,
         showDragHandle: true,
         shape: const RoundedRectangleBorder(
-          borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+          borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
         ),
       ),
       dialogTheme: DialogThemeData(
         backgroundColor: c.surface,
         elevation: 0,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
         titleTextStyle: text.titleLarge,
         contentTextStyle: text.bodyMedium,
       ),
@@ -332,25 +363,25 @@ abstract final class AppTheme {
     );
 
     return TextTheme(
-      displaySmall: style(32, FontWeight.w700, height: 1.2, spacing: -0.6),
-      headlineMedium: style(26, FontWeight.w700, height: 1.25, spacing: -0.5),
-      headlineSmall: style(22, FontWeight.w700, height: 1.3, spacing: -0.4),
-      titleLarge: style(19, FontWeight.w700, height: 1.35, spacing: -0.3),
-      titleMedium: style(16, FontWeight.w600),
-      titleSmall: style(14, FontWeight.w600),
+      displaySmall: style(36, FontWeight.w700, height: 1.15, spacing: -0.9),
+      headlineMedium: style(28, FontWeight.w700, height: 1.25, spacing: -0.6),
+      headlineSmall: style(24, FontWeight.w700, height: 1.3, spacing: -0.5),
+      titleLarge: style(20, FontWeight.w700, height: 1.35, spacing: -0.4),
+      titleMedium: style(17, FontWeight.w600, height: 1.4, spacing: -0.3),
+      titleSmall: style(15, FontWeight.w600, spacing: -0.2),
       bodyLarge: style(16, FontWeight.w400, height: 1.6, spacing: -0.1),
-      bodyMedium: style(14.5, FontWeight.w400, height: 1.55, spacing: -0.1),
+      bodyMedium: style(15, FontWeight.w400, height: 1.55, spacing: -0.1),
       bodySmall: style(
-        13,
+        13.5,
         FontWeight.w400,
         height: 1.5,
         spacing: 0,
         color: c.textSecondary,
       ),
-      labelLarge: style(15.5, FontWeight.w600, height: 1.2),
-      labelMedium: style(13.5, FontWeight.w500, height: 1.2, spacing: 0),
+      labelLarge: style(16, FontWeight.w600, height: 1.2),
+      labelMedium: style(14, FontWeight.w500, height: 1.2, spacing: 0),
       labelSmall: style(
-        12,
+        12.5,
         FontWeight.w500,
         height: 1.2,
         spacing: 0,

@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/format.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/prose.dart';
 import '../../data/models.dart';
 import '../../domain/models.dart';
 import '../../providers.dart';
@@ -167,7 +168,7 @@ class _SubjectCard extends StatelessWidget {
             label: '추정 기억 유지도',
             value: Fmt.percent(stats.averageRetention),
             ratio: stats.averageRetention,
-            color: c.warning,
+            color: c.onBrandSoft,
             detail: stats.averageRetention == null
                 ? '풀어 본 문제가 없어요'
                 : '풀어 본 문제를 지금 다시 떠올릴 수 있을 것으로 추정한 비율',
@@ -220,7 +221,10 @@ class _MetricRow extends StatelessWidget {
             const SizedBox(height: 6),
             Meter(value: ratio, color: color),
             const SizedBox(height: 6),
-            Text(detail, style: context.text.labelSmall),
+            Prose(
+              detail,
+              style: context.text.labelSmall!.copyWith(height: 1.4),
+            ),
           ],
         ),
       ),

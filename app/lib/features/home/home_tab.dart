@@ -34,10 +34,22 @@ class HomeTab extends ConsumerWidget {
       ),
       trailing: Text(
         Fmt.fullDate(StudyCalendar.epochDay(now)),
-        style: context.text.labelMedium,
+        style: context.text.labelMedium!.copyWith(
+          color: context.colors.textSecondary,
+        ),
       ),
       children: [
+        if (goal != null) _DDayCard(goal: goal, now: now),
+        const SizedBox(height: AppSpace.lg),
+        AsyncView<TodayPlan>(
+          value: plan,
+          onRetry: () => ref.invalidate(todayPlanProvider),
+          loadingHeight: 220,
+          builder: (p) => _TodayCard(plan: p),
+        ),
+        // 첫 화면은 D-day 와 오늘 할 일에 집중하고, 샘플 안내는 그 바로 아래에 둔다.
         if (content?.containsSample ?? false) ...[
+          const SizedBox(height: AppSpace.md),
           const NoticeBox(
             key: Key('sample-banner'),
             tone: PillTone.warning,
@@ -46,16 +58,7 @@ class HomeTab extends ConsumerWidget {
                 '지금은 기능 확인용 샘플 문항만 들어 있어요. 실제 기출문제가 아니며, '
                 '해설도 전문가 검수를 거치지 않았어요.',
           ),
-          const SizedBox(height: AppSpace.md),
         ],
-        if (goal != null) _DDayCard(goal: goal, now: now),
-        const SizedBox(height: AppSpace.md),
-        AsyncView<TodayPlan>(
-          value: plan,
-          onRetry: () => ref.invalidate(todayPlanProvider),
-          loadingHeight: 220,
-          builder: (p) => _TodayCard(plan: p),
-        ),
         const SectionTitle('최근 학습 현황'),
         AsyncView<HomeSummary>(
           value: summary,
@@ -91,29 +94,36 @@ class _DDayCard extends ConsumerWidget {
       context,
     ).push(MaterialPageRoute<void>(builder: (_) => GoalEditScreen(goal: goal)));
 
+    // 카드로 감싸지 않고 바탕 위에 바로 둔다. 화면에서 가장 큰 글자가 D-day 다.
     return AppCard(
       key: const Key('dday-card'),
       onTap: edit,
+      color: c.background,
+      padding: const EdgeInsets.symmetric(vertical: AppSpace.sm),
       child: Row(
         children: [
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(examName ?? '목표 시험', style: context.text.labelMedium),
-                const SizedBox(height: 6),
+                Text(
+                  examName ?? '목표 시험',
+                  style: context.text.labelMedium!.copyWith(
+                    color: c.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: 4),
                 if (daysLeft == null)
                   Text('시험일을 정해 주세요', style: context.text.titleLarge)
                 else
                   Text(
                     Fmt.dDay(daysLeft),
                     key: const Key('dday-value'),
-                    style: context.text.headlineMedium!.copyWith(
-                      color: c.brand,
+                    style: context.text.displaySmall!.copyWith(
                       fontFeatures: const [FontFeature.tabularFigures()],
                     ),
                   ),
-                const SizedBox(height: 4),
+                const SizedBox(height: 2),
                 Text(
                   examDay == null
                       ? '시험일에 맞춰 복습 간격을 조정해요'
@@ -156,6 +166,14 @@ class _TodayCard extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // 이 화면의 주인공. 안쪽은 밤하늘 테마로 그려서 라이트·다크 모두에서 같은 모습이다.
+    return Theme(
+      data: AppTheme.night,
+      child: Builder(builder: (context) => _content(context, ref)),
+    );
+  }
+
+  Widget _content(BuildContext context, WidgetRef ref) {
     final c = context.colors;
     final started = plan.reviewDone + plan.newDone > 0;
     final nothingToStudy = plan.totalTarget == 0;
@@ -163,6 +181,7 @@ class _TodayCard extends ConsumerWidget {
 
     return AppCard(
       key: const Key('today-card'),
+      padding: const EdgeInsets.fromLTRB(22, 22, 22, 12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -175,14 +194,18 @@ class _TodayCard extends ConsumerWidget {
               if (!plan.isComplete)
                 Text(
                   '약 ${Fmt.minutes(plan.estimatedRemainingMinutes)} 남음',
-                  style: context.text.labelMedium,
+                  style: context.text.labelMedium!.copyWith(
+                    color: c.textSecondary,
+                  ),
                 ),
             ],
           ),
-          const SizedBox(height: AppSpace.lg),
+          const SizedBox(height: AppSpace.xl),
           Row(
             children: [
               ProgressRing(
+                size: 104,
+                strokeWidth: 10,
                 progress: nothingToStudy ? 0 : plan.progress,
                 color: plan.isComplete && !nothingToStudy ? c.success : null,
                 child: Column(
@@ -191,7 +214,8 @@ class _TodayCard extends ConsumerWidget {
                     Text(
                       '${plan.totalDone}',
                       key: const Key('today-done'),
-                      style: context.text.titleLarge!.copyWith(
+                      style: context.text.headlineSmall!.copyWith(
+                        height: 1.1,
                         fontFeatures: const [FontFeature.tabularFigures()],
                       ),
                     ),
@@ -213,7 +237,7 @@ class _TodayCard extends ConsumerWidget {
                       target: plan.reviewTarget,
                       color: c.brand,
                     ),
-                    const SizedBox(height: AppSpace.md),
+                    const SizedBox(height: AppSpace.lg),
                     _CountRow(
                       label: '새 문제',
                       done: plan.newDone,
@@ -225,7 +249,7 @@ class _TodayCard extends ConsumerWidget {
               ),
             ],
           ),
-          const SizedBox(height: AppSpace.lg),
+          const SizedBox(height: AppSpace.xl),
           if (nothingToStudy)
             const NoticeBox(
               message: '오늘 배정할 문제가 없어요. 문제풀이 탭에서 원하는 범위를 골라 풀 수 있어요.',
@@ -310,16 +334,23 @@ class _CountRow extends StatelessWidget {
       children: [
         Row(
           children: [
-            Expanded(child: Text(label, style: context.text.bodyMedium)),
+            Expanded(
+              child: Text(
+                label,
+                style: context.text.labelMedium!.copyWith(
+                  color: context.colors.textSecondary,
+                ),
+              ),
+            ),
             Text(
               '$shown / $target',
-              style: context.text.labelMedium!.copyWith(
+              style: context.text.titleSmall!.copyWith(
                 fontFeatures: const [FontFeature.tabularFigures()],
               ),
             ),
           ],
         ),
-        const SizedBox(height: 6),
+        const SizedBox(height: 8),
         Meter(value: target == 0 ? 0 : shown / target, color: color, height: 6),
       ],
     );
@@ -340,6 +371,7 @@ class _RecentCard extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Expanded(
                 child: StatTile(

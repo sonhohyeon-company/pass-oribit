@@ -1,0 +1,502 @@
+[
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 1,
+  "stem": "케인즈(Keynes)의 유동성선호설을 따를 때, 이자율을 상승시키는 요인을 바르게 연결한 것은?\n통화량 소득",
+  "choices": [
+   "증가 증가",
+   "증가 감소",
+   "감소 증가",
+   "감소 감소"
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 2,
+  "stem": "어느 재화에 대한 시장의 수요곡선과 공급곡선이 다음과 같다. 정부가 생산자에게 종량세를 부과할 때의 경제적 효과에 대한 설명으로 옳지 않은 것은? (단, 세금부과 후 균형거래량은 0보다 크고, ⟦수식⟧는 수요량, ⟦수식⟧는 공급량, ⟦수식⟧는 가격이다)\n○ 수요곡선: ⟦수식⟧\n○ 공급곡선: ⟦수식⟧",
+  "choices": [
+   "단위당 2의 조세를 부과할 때, 생산자가격은 8이다.",
+   "단위당 2의 조세를 부과할 때, 소비자와 생산자에게 귀착되는 조세부담의 크기는 동일하다.",
+   "단위당 세금액이 커질수록 조세수입은 증가한다.",
+   "단위당 세금액이 커질수록 경제적 순손실(deadweight loss)은 증가한다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 3,
+  "stem": "어느 경제에서 취업자(⟦수식⟧) 수가 900만 명, 구직률(⟦수식⟧)이 10 %, 실직률(⟦수식⟧)이 2 %라고 가정하자. 이 경제의 노동시장이 안정상태(steady state)에 있을 때, 실업자(⟦수식⟧) 수는? (단, 경제활동인구(⟦수식⟧)는 외생적으로 고정되어 있다고 가정한다)",
+  "choices": [
+   "160만 명",
+   "180만 명",
+   "220만 명",
+   "450만 명"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 4,
+  "stem": "외부효과에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "부정적인 외부효과뿐만 아니라 긍정적인 외부효과도 시장실패의 원인이 된다.",
+   "한 소비자가 특정 재화를 소비함으로써 얻는 혜택이 그 재화를 소비하는 다른 소비자들의 수요에 의해 영향을 받을 때, 네트워크 외부효과가 존재한다고 한다.",
+   "생산 측면의 부정적 외부효과가 존재할 때, 시장 균형거래량이 사회적으로 최적인 수준보다 많다.",
+   "소비 측면의 긍정적 외부효과가 존재할 때, 사회적 한계편익이 사적 한계편익보다 작다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 5,
+  "stem": "다음은 어느 경제의 국민소득결정 모형이다. 투자지출이 110, 정부지출이 200, 조세수입이 200으로 증가할 때, 국민소득(⟦수식⟧)의 변화는?\n○ 소비함수: ⟦수식⟧\n○ 투자지출: ⟦수식⟧\n○ 정부지출: ⟦수식⟧\n○ 조세수입: ⟦수식⟧\n○ 수출: ⟦수식⟧\n○ 수입: ⟦수식⟧",
+  "choices": [
+   "50",
+   "100",
+   "150",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 6,
+  "stem": "소비자 A는 자신의 소득을 모두 사용하여 ⟦수식⟧재와 ⟦수식⟧재만 소비하고 이를 통해 효용을 얻는다. ⟦수식⟧재와 ⟦수식⟧재의 가격이 같을 때, A의 효용극대화 균형점에 대한 설명으로 옳은 것은? (단, A의 무차별곡선은 원점에 대하여 강볼록하고, 효용극대화를 달성하는 ⟦수식⟧재와 ⟦수식⟧재의 소비량은 0보다 크다)",
+  "choices": [
+   "⟦수식⟧재 소비를 통해 얻는 효용과 ⟦수식⟧재 소비를 통해 얻는 효용의 크기는 같다.",
+   "A의 ⟦수식⟧재와 ⟦수식⟧재에 대한 주관적인 교환비율과 시장에서 결정된 두 재화의 객관적인 교환비율은 다르다.",
+   "두 재화의 한계대체율은 1이다.",
+   "⟦수식⟧재와 ⟦수식⟧재에 대한 소비량은 같다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 7,
+  "stem": "미술품의 가치 ⟦수식⟧에 대한 A의 효용함수는 ⟦수식⟧이다. A가 소장한 미술품이 진품일 확률이 10 %이고, 모조품일 확률은 90 %이다. 이 미술품에 대한 A의 확실성등가는 361이다. 이 미술품이 모조품일 때의 가치가 100이면, 진품일 때의 가치는?",
+  "choices": [
+   "361",
+   "400",
+   "9,000",
+   "10,000"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 8,
+  "stem": "화폐수량설에 대한 설명으로 옳은 것만을 모두 고르면?\nㄱ. 화폐유통속도가 일정할 경우 실질화폐잔고는 실질국민소득에 비례한다.\nㄴ. 화폐유통속도와 실질국민소득이 일정할 때, 화폐공급의 변화는 인플레이션에 영향을 미친다.\nㄷ. 실질국민소득이 완전고용 수준에 있을 때, 화폐공급이 감소하지 않더라도 화폐유통속도가 증가한다면 디플레이션이 발생할 수 있다.\nㄹ. 화폐유통속도가 일정할 경우 화폐공급의 변화는 명목국민소득에 영향을 주지 않는다.",
+  "choices": [
+   "ㄱ, ㄴ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄹ",
+   "ㄷ, ㄹ"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 9,
+  "stem": "정부가 양(＋)의 이윤을 얻고 있는 독점기업에 대해 이윤의 일정 비율을 세금으로 거두는 형태의 이윤세를 부과할 때, 이에 대한 설명으로 옳은 것은? (단, 시장수요곡선은 우하향하고, 납세 후에도 이윤은 양(＋)이다)",
+  "choices": [
+   "조세부담은 모두 독점기업에게 귀착된다.",
+   "기업의 이윤극대화 생산량이 감소한다.",
+   "기업의 한계비용이 상승한다.",
+   "조세부과에 따른 경제적 순손실이 발생한다."
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 10,
+  "stem": "A국과 B국 통화 간의 환율 결정에 관한 구매력평가, 이자율 평형조건, 피셔방정식이 모두 성립할 때, 다음 조건에서 1년 후 예상되는 A국의 물가 변화는?\n○ 현재 A국의 명목이자율이 3 %이고, B국의 실질이자율은 1 %이다.\n○ B국의 통화 단위당 A국의 통화로 표기한 환율이 1년 후에 2 % 상승할 것으로 예상된다.",
+  "choices": [
+   "1 % 하락",
+   "1 % 상승",
+   "2 % 하락",
+   "2 % 상승"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 11,
+  "stem": "소득 20으로 ⟦수식⟧재와 ⟦수식⟧재만을 소비하여 효용을 극대화하는 소비자의 효용함수는 ⟦수식⟧이다. ⟦수식⟧재와 ⟦수식⟧재의 가격이 각각 1과 2라고 할 때, 이 소비자의 ⟦수식⟧재와 ⟦수식⟧재에 대한 최적의 소비량을 바르게 연결한 것은? (단, ⟦수식⟧와 ⟦수식⟧는 각각 ⟦수식⟧재와 ⟦수식⟧재에 대한 소비량이다) ⟦수식⟧ ⟦수식⟧",
+  "choices": [
+   "4 8",
+   "6 7",
+   "9 6",
+   "10 5"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 12,
+  "stem": "재정정책의 특징으로 옳지 않은 것은?",
+  "choices": [
+   "정부가 재정적자를 보전할 재원이 부족할 경우 국채를 발행할 수 있다.",
+   "통화정책에 비해서 집행시차(implementation lag)가 짧다.",
+   "확장적 재정정책으로 구축효과가 발생할 수 있다.",
+   "통화정책에 비해서 외부시차(outside lag)가 짧다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 13,
+  "stem": "사회의 전체소득 100을 A와 B에게 각각 ⟦수식⟧와 ⟦수식⟧로 배분하려고 한다. A의 효용함수는 ⟦수식⟧이고, B의 효용함수는 ⟦수식⟧이다. A와 B로 구성된 이 경제의 사회후생함수가 공리주의 사회후생함수일 때, 사회후생이 극대화되는 소득 배분은? (단, 공리주의 사회후생함수에 의하면 사회후생은 각 개인의 효용의 단순 합으로 정의된다) ⟦수식⟧ ⟦수식⟧",
+  "choices": [
+   "18 82",
+   "27 73",
+   "36 64",
+   "50 50"
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 14,
+  "stem": "경제성장 모형에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "솔로우(Solow) 성장 모형에서 저축은 지속적인 경제성장으로 연결된다.",
+   "솔로우 성장 모형에 따르면 외생적 기술진보만이 지속적인 경제성장을 설명할 수 있다.",
+   "AK 내생적 성장 모형에서 자본에 대한 한계생산은 체감한다.",
+   "AK 내생적 성장 모형에서 자본 증가율이 음(-)인 경우에는 외생적 기술진보 없이도 지속적인 경제성장이 가능하다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 15,
+  "stem": "어느 재화에 대한 소규모 폐쇄경제국인 A국의 국내 수요곡선과 국내 공급곡선은 다음과 같다. 자유무역 이후 A국에서 이 재화가 세계시장 가격인 4로 거래될 때, A국에 나타날 경제적 효과에 대한 설명으로 옳지 않은 것은? (단, 자유무역 이후 A국의 국내 수요곡선과 국내 공급곡선은 변하지 않으며, ⟦수식⟧는 수요량, ⟦수식⟧는 공급량, ⟦수식⟧는 가격이다)\n○ 국내 수요곡선: ⟦수식⟧\n○ 국내 공급곡선: ⟦수식⟧",
+  "choices": [
+   "국내 수요량은 2가 된다.",
+   "수출량은 4가 된다.",
+   "사회후생은 자유무역 이전보다 3만큼 증가한다.",
+   "국내 소비자 잉여는 1이 된다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 16,
+  "stem": "효용함수가 ⟦수식⟧인 A는 하루 24시간을 노동과 여가에 배분하여 효용을 극대화한다. A의 노동공급곡선에 대한 설명으로 옳은 것은? (단, 근로소득(⟦수식⟧)과 여가(⟦수식⟧)는 정상재이고, ⟦수식⟧이며 ⟦수식⟧와 ⟦수식⟧은 각각 시간당 임금률과 노동시간이다)",
+  "choices": [
+   "우상향하는 노동공급곡선이 도출된다.",
+   "우하향하는 노동공급곡선이 도출된다.",
+   "대체효과가 소득효과보다 커서 후방굴절형 노동공급곡선이 도출된다.",
+   "소득효과가 대체효과보다 커서 후방굴절형 노동공급곡선이 도출된다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 17,
+  "stem": "두 생산요소 노동(⟦수식⟧)과 자본(⟦수식⟧)을 이용하여 재화를 생산하는 기업의 생산함수가 ⟦수식⟧이다. 노동의 단위당 임금이 1이고 자본의 단위당 임대료가 4일 때, 이 기업의 한계비용함수는?",
+  "choices": [
+   "⟦수식⟧",
+   "⟦수식⟧",
+   "⟦수식⟧",
+   "⟦수식⟧"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 18,
+  "stem": "이자율의 기간구조에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "수익률곡선은 이자율의 기간구조를 나타낸다.",
+   "기대이론(expectations theory)에 따르면 장기이자율은 현재 단기이자율과 장기채권의 해당 기간 동안 예상되는 단기이자율들의 평균과 같다.",
+   "분할시장이론(segmented markets theory)은 서로 다른 만기를 가진 채권들은 완전대체재가 아님을 가정한다.",
+   "유동성 프리미엄이론(liquidity premium theory)에 따르면 수익률곡선이 우하향하는 경우 미래의 단기이자율은 상승할 것이다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 19,
+  "stem": "소국개방경제인 A국의 순수출과 순자본 유출의 항등식이 ⟦수식⟧ ⟦수식⟧일 때, 경제정책 변화가 실질환율(⟦수식⟧)과 A국의 순수출(⟦수식⟧)에 미치는 영향에 대한 설명으로 옳지 않은 것은? (단, ⟦수식⟧는 총저축, ⟦수식⟧는 투자, ⟦수식⟧는 세계이자율을 의미하고, 실질환율은 A국 물가수준의 해외통화 가격을 해외 물가수준으로 나눈 것을 의미한다)",
+  "choices": [
+   "A국의 관세 부과를 통한 보호주의 무역정책은 실질환율을 상승시켜 순수출을 감소시킨다.",
+   "세계경제에서 차지하는 비중이 큰 해외 국가의 확장적 재정정책은 실질환율을 하락시켜 순수출을 증가시킨다.",
+   "A국의 투자세액공제 정책으로 인한 투자 증가는 실질환율을 상승시켜 순수출을 감소시킨다.",
+   "A국의 확장적 재정정책은 실질환율을 상승시켜 순수출을 감소시킨다."
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 20,
+  "stem": "비용불변 완전경쟁산업의 장기균형상태에서 시장수요가 증가할 때 나타나는 현상으로 옳은 것은? (단, 모든 기업의 비용함수 및 비용조건은 동일하고, 시장수요곡선은 우하향하는 직선이며, 단기 시장공급곡선은 우상향하는 직선이다)",
+  "choices": [
+   "단기 시장가격의 상승으로 인해 새로운 장기균형가격은 이전의 장기균형가격보다 높아진다.",
+   "시장 거래량은 단기에 증가하지만, 새로운 장기균형점에서는 이전의 장기균형점에서의 시장 거래량과 같아진다.",
+   "단기 시장가격은 상승하지만, 새로운 장기균형가격은 이전의 장기균형가격과 같아진다.",
+   "시장수요 증가 이전의 장기균형점과 이후의 장기균형점은 동일하다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 21,
+  "stem": "어느 이표채의 이표율이 10 %이고 초기가격이 1,000원이다. 잔여만기에 따른 경상수익률과 1년 후 채권가격이 다음과 같을 때, 구입 시 잔여만기가 30년인 채권의 1년 보유수익률은? (단, 이표채는 1년에 한 번 이표를 지급하는 것으로 가정한다) ⟦표⟧ 채권 구입 시 잔여만기(년) 경상수익률 (%) 초기가격\n(원) 1년 후 가격\n(원) 30 10 1,000 500 10 10 1,000 590 5 10 1,000 740 1 10 1,000 1,000",
+  "choices": [
+   "-50 %",
+   "-40 %",
+   "40 %",
+   "50 %"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 22,
+  "stem": "동일한 상품 바스켓(basket)의 구매비용이 미국에서 ⟦수식⟧달러이고 유럽에서 ⟦수식⟧유로이다. 환율을 유로당 달러(⟦수식⟧)로 정의할 때, 구매력평가에 대한 설명으로 옳은 것만을 모두 고르면?\nㄱ. 절대적 구매력평가에 따르면, ⟦수식⟧가 된다.\nㄴ. 구매력평가는 장기 환율보다 단기 환율의 움직임을 설명하는 데 적합한 이론이다.\nㄷ. 상대적 구매력평가에 따르면, 물가상승으로 ⟦수식⟧가 3 % 오르고 ⟦수식⟧가 2 % 오른 경우 환율은 대략 1 % 오른다.\nㄹ. 절대적 구매력평가가 타당하지 않아도 상대적 구매력평가는 유효할 수 있다.",
+  "choices": [
+   "ㄱ, ㄴ",
+   "ㄱ, ㄹ",
+   "ㄴ, ㄷ",
+   "ㄷ, ㄹ"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 23,
+  "stem": "어느 재화의 수요곡선과 공급곡선이 다음과 같을 때, 이에 대한 설명으로 옳은 것은? (단, 암시장은 존재하지 않으며, ⟦수식⟧는 수요량, ⟦수식⟧는 공급량, ⟦수식⟧는 가격이다)\n○ 수요곡선: ⟦수식⟧\n○ 공급곡선: ⟦수식⟧",
+  "choices": [
+   "균형가격과 균형수량은 각각 45와 20이다.",
+   "정부가 최저가격을 20으로 설정할 때, 초과수요량은 35이다.",
+   "정부가 최고가격을 25로 설정할 때, 경제적 순손실의 크기는 100이다.",
+   "균형점에서 공급의 가격탄력성은 2이다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 24,
+  "stem": "물가가 고정된 단기 폐쇄경제 하의 IS-LM 모형에서 재화시장과 화폐시장이 균형을 이루고 있을 때, 이자율은 하락하지만 국민소득을 일정하게 유지하는 것이 가능한 정책조합은? (단, IS곡선은 우하향하고 LM곡선은 우상향한다)",
+  "choices": [
+   "재정정책과 통화정책을 확장적으로 운용한다.",
+   "재정정책과 통화정책을 긴축적으로 운용한다.",
+   "재정정책은 확장적으로 운용하고 통화정책은 긴축적으로 운용한다.",
+   "재정정책은 긴축적으로 운용하고 통화정책은 확장적으로 운용한다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national7-2025",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2025,
+  "number": 25,
+  "stem": "기업 A와 B의 ⟦수식⟧ 혹은 ⟦수식⟧ 전략에 따른 보수를 나타내는 보수행렬(payoff matrix)은 다음과 같다. 혼합전략 내쉬균형에서 기업 A가 ⟦수식⟧를 선택할 확률은? (단, 앞의 숫자는 기업 A의 보수, 뒤의 숫자는 기업 B의 보수이다) ⟦표⟧ 기업 B ⟦수식⟧ ⟦수식⟧ 기업 A ⟦수식⟧ (1, 6) (4, 0) ⟦수식⟧ (5, 2) (0, 4)",
+  "choices": [
+   "⟦수식⟧",
+   "⟦수식⟧",
+   "⟦수식⟧",
+   "⟦수식⟧"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ }
+]

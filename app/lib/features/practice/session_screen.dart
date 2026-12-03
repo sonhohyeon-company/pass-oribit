@@ -7,6 +7,7 @@ import '../../core/clock.dart';
 import '../../core/format.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/prose.dart';
 import '../../data/repositories/study_repository.dart';
 import '../../domain/models.dart';
 import '../../providers.dart';
@@ -508,7 +509,7 @@ class _ResultView extends ConsumerWidget {
                                     crossAxisAlignment:
                                         CrossAxisAlignment.start,
                                     children: [
-                                      Text(
+                                      Prose(
                                         '${i + 1}. ${Fmt.oneLine(item.question.question.stem)}',
                                         maxLines: 2,
                                         overflow: TextOverflow.ellipsis,

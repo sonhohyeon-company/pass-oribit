@@ -1,6 +1,7 @@
 """The text parser is tested on SYNTHETIC strings only - it is not validated on real exam PDFs."""
 
 import json
+import struct
 import sys
 
 import pytest
@@ -209,3 +210,86 @@ def test_import_pdf_reports_unreadable_files(tmp_path, capsys):
     assert code == 1
     assert "cannot extract text" in capsys.readouterr().err
     assert not (tmp_path / "drafts.json").exists()
+
+
+def test_text_after_the_question_sentence_starts_a_new_line():
+    (q,) = parse_exam_text("1. 다음 사례에 대한 설명으로 옳은 것은?\nA행정청은 甲에게 처분을 하였다.\n① 가 ② 나 ③ 다 ④ 라")
+    assert q.stem == "다음 사례에 대한 설명으로 옳은 것은?\nA행정청은 甲에게 처분을 하였다."
+
+
+def _write_hwpx(path, section_xml):
+    import zipfile
+
+    with zipfile.ZipFile(path, "w") as archive:
+        archive.writestr("mimetype", "application/hwp+zip")
+        archive.writestr("Contents/section0.xml", section_xml)
+
+
+HP = 'xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph"'
+
+
+def test_hwpx_paragraphs_tabs_and_boxed_text(tmp_path):
+    # Shapes taken from a real 2026 exam paper: tabs/full-width spaces separate words, and the
+    # <보기> box is a table whose cell paragraphs follow the paragraph holding the table.
+    xml = f"""<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" {HP}>
+<hp:p><hp:run><hp:t>1.</hp:t></hp:run><hp:run><hp:t><hp:tab/>옳은 것만을 모두 고르면?</hp:t></hp:run></hp:p>
+<hp:p><hp:run><hp:tbl><hp:tr><hp:tc><hp:subList>
+  <hp:p><hp:run><hp:t>ㄱ.</hp:t></hp:run><hp:run><hp:t><hp:fwSpace/><hp:fwSpace/></hp:t></hp:run><hp:run><hp:t>가나다</hp:t></hp:run></hp:p>
+  <hp:p><hp:run><hp:t>ㄴ.<hp:fwSpace/>라마바</hp:t></hp:run></hp:p>
+</hp:subList></hp:tc></hp:tr></hp:tbl></hp:run></hp:p>
+<hp:p><hp:run><hp:t><hp:tab/>①<hp:tab/>ㄱ<hp:tab/>②<hp:tab/>ㄴ</hp:t></hp:run></hp:p>
+<hp:p><hp:run><hp:t><hp:tab/>③<hp:tab/>ㄱ, ㄴ<hp:tab/>④<hp:tab/>없음</hp:t></hp:run></hp:p>
+</hs:sec>"""
+    path = tmp_path / "exam.hwpx"
+    _write_hwpx(path, xml)
+
+    (q,) = parse_exam_text(pdf_text.extract_hwpx_text(path))
+    assert q.number == 1
+    assert q.stem == "옳은 것만을 모두 고르면?\nㄱ. 가나다\nㄴ. 라마바"
+    assert q.choices == ["ㄱ", "ㄴ", "ㄱ, ㄴ", "없음"]
+
+
+def test_hwpx_that_is_not_a_zip_is_a_pipeline_error(tmp_path):
+    path = tmp_path / "broken.hwpx"
+    path.write_text("not a zip")
+    with pytest.raises(PipelineError, match="cannot read HWPX"):
+        pdf_text.extract_hwpx_text(path)
+
+
+def _hwp_record(tag, body):
+    return struct.pack("<I", tag | len(body) << 20) + body
+
+
+def _hwp_units(*parts):
+    """Text and 8-unit controls as one PARA_TEXT body; a control is (code, 4-char id)."""
+    units = []
+    for part in parts:
+        if isinstance(part, str):
+            units += [ord(ch) for ch in part]
+        else:
+            code, ctrl = part
+            units += [code, *struct.unpack("<2H", ctrl[::-1].encode("latin-1")), 0, 0, 0, 0, code]
+    return struct.pack(f"<{len(units)}H", *units)
+
+
+def test_hwp_paragraph_controls_become_marks_or_spaces():
+    para, table = pdf_text._HWP_PARA_TEXT, pdf_text._HWP_TABLE
+    section = b"".join([
+        _hwp_record(para, _hwp_units("1.", (9, "\0\0\0\0"), "그림", (11, "gso "), "과 수식", (11, "eqed"))),
+        _hwp_record(para, _hwp_units("표", (11, "tbl "))),
+        _hwp_record(table, struct.pack("<IHH", 0, 2, 3)),
+        _hwp_record(para, _hwp_units("상자", (11, "tbl "))),
+        _hwp_record(table, struct.pack("<IHH", 0, 1, 1)),
+    ])  # fmt: skip
+    assert pdf_text._hwp_section_lines(section) == [
+        f"1. 그림{pdf_text.PICTURE_MARK}과 수식{pdf_text.EQUATION_MARK}",
+        f"표{pdf_text.TABLE_MARK}",
+        "상자",  # a one-cell table is a box around text, not a table
+    ]
+
+
+def test_hwp_that_is_not_ole_is_a_pipeline_error(tmp_path):
+    path = tmp_path / "broken.hwp"
+    path.write_bytes(b"not an ole file" * 40)
+    with pytest.raises(PipelineError, match="cannot read HWP"):
+        pdf_text.extract_hwp_text(path)

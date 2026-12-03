@@ -87,19 +87,29 @@ def test_reference_catalog_in_the_repo_is_valid_and_has_the_agreed_subjects():
     expected to change after official verification, so only their shape is checked."""
     catalog = load_catalog(CATALOG_PATH)
 
-    assert [t["code"] for t in catalog.exam_types] == ["national-9-general-admin", "local-9-general-admin"]
+    assert [t["code"] for t in catalog.exam_types] == [
+        "national-9-general-admin", "local-9-general-admin", "national-7-general-admin", "local-7-general-admin",
+    ]  # fmt: skip
     assert [(s["code"], s["is_active"]) for s in sorted(catalog.subjects, key=lambda s: s["sort_order"])] == [
         ("admin-law", True),
         ("public-admin", True),
+        ("constitution", True),
+        ("economics", True),
         ("korean", False),
         ("english", False),
         ("korean-history", False),
     ]
     assert catalog.chapter_codes("admin-law") == [
         "general", "legislation", "admin-act", "other-actions", "procedure-info", "enforcement",
-        "compensation", "litigation",
+        "compensation", "litigation", "special",
     ]  # fmt: skip
     assert catalog.chapter_codes("public-admin") == [
         "foundations", "policy", "organization", "personnel", "finance", "reform-control", "local",
+    ]  # fmt: skip
+    assert catalog.chapter_codes("constitution") == [
+        "general", "rights-general", "rights", "assembly", "executive", "judiciary",
+    ]  # fmt: skip
+    assert catalog.chapter_codes("economics") == [
+        "consumer-producer", "markets", "welfare", "macro", "money", "growth-cycle", "international",
     ]  # fmt: skip
     assert {v["exam_type_code"] for v in catalog.exam_versions} <= {t["code"] for t in catalog.exam_types}

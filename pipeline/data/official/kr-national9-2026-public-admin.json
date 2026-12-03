@@ -1,0 +1,402 @@
+[
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 1,
+  "stem": "행정학의 발전과정에 대한 설명으로 옳은 것만을 모두 고르면?\nㄱ. 귤릭(Gulick)은 POSDCoRB를 제시하였다.\nㄴ. 관방학은 관료에게 국가 통치에 필요한 행정기술과 지식을 제공하기 위해 프랑스에서 시작되었다.\nㄷ. 윌슨(W. Wilson)은 「행정연구」를 통해 정당정치의 개입으로부터 자유로운 행정영역을 확립하려는 정치·행정이원론을 주장했다.",
+  "choices": [
+   "ㄱ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 2,
+  "stem": "엽관주의와 실적주의에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "엽관주의는 행정의 민주화에 공헌하였다.",
+   "엽관주의는 정치적 중립성을 확보하기 어렵고 행정의 안정성과 지속성을 저해한다.",
+   "실적주의는 사회적 형평성을 실현하고 소외 계층의 공직 진출 기회를 확대하는 데 효과적이다.",
+   "실적주의는 공개경쟁채용시험, 공무원의 정치적 중립을 규정한 「펜들턴법」에 의해 확립되었다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 3,
+  "stem": "정책참여자에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "의회는 공식적 참여자로서 입법권을 행사하여 정책결정에 영향을 미친다.",
+   "대통령은 공식적 참여자로서 행정부 수반의 지위를 갖고 정책과정 전반에 강력한 영향력을 행사한다.",
+   "행정기관은 공식적 참여자로서 대통령과 의회가 결정한 정책을 전문성과 정치적 중립성을 바탕으로 집행하기 때문에 재량권을 행사할 수 없다.",
+   "언론은 비공식적 참여자로서 입법부·사법부·행정부를 견제하고 감시하며 제4부로 지칭되기도 한다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 4,
+  "stem": "무의사결정론에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "무의사결정은 의제설정과정뿐만 아니라 정책결정, 집행을 포함한 정책과정 전반에 걸쳐 나타난다.",
+   "엘리트들에게 안전한 이슈만을 논의하고 불리한 문제는 거론조차 못하게 봉쇄한다.",
+   "바흐라흐(Bachrach)와 바라츠(Baratz)는 권력의 두 가지 모습을 제시하면서 무의사결정론을 주장하였다.",
+   "무의사결정의 행사는 주로 기존의 규칙과 절차를 동원하기 때문에 강압적·폭력적 방법을 사용하지 않는다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 5,
+  "stem": "민츠버그(Mintzberg)의 조직유형 중 다음 설명에 해당하는 것은?\n○ 주된 조정방법은 기술의 표준화이다.\n○ 핵심운영부문(operating core)의 규모가 크다.\n○ 대표적인 예로 병원, 대학 등이 있다.",
+  "choices": [
+   "사업부제",
+   "애드호크라시",
+   "기계적 관료제",
+   "전문적 관료제"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 6,
+  "stem": "정부의 예산안 편성과정을 순서대로 바르게 나열한 것은?\n(가) 각 중앙관서 장의 예산요구서 작성 및 제출\n(나) 국회 본회의 심의·의결\n(다) 국회 예산결산특별위원회의 종합심사\n(라) 정부의 예산안 국회 제출",
+  "choices": [
+   "(가) → (라) → (나) → (다)",
+   "(가) → (라) → (다) → (나)",
+   "(다) → (가) → (라) → (나)",
+   "(다) → (가) → (나) → (라)"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 7,
+  "stem": "지방자치단체의 세외수입 중 경상적 수입에 해당하지 않는 것은?",
+  "choices": [
+   "사업수입",
+   "이자수입",
+   "사용료수입",
+   "재산매각수입"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 8,
+  "stem": "대표관료제에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "대표관료제는 할당제를 강요하기 때문에 실적주의를 효율적으로 구현하는 제도이다.",
+   "대표관료제를 반영한 인사제도로는 양성평등채용목표제, 지역인재추천채용제 등이 있다.",
+   "대표관료제는 국민의 다양한 요구에 대한 대응성을 높일 수 있지만 행정의 전문성과 생산성을 저해할 우려도 있다.",
+   "대표관료제라는 용어를 처음 사용한 사람은 킹슬리(Kingsley)이고, 이후 모셔(Mosher)는 소극적 대표와 적극적 대표로 구분하였다."
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 9,
+  "stem": "다음 설명에 해당하는 정책분석기법은?\n○ 메타문제(meta-problem)를 추정하기 위해 이해당사자의 포화표본을 다단계 과정으로 추출한다.\n○ 이해관계자의 수를 수평축으로, 이들이 제시한 문제요소의 수를 수직축으로 하는 누적도수 분포표를 작성한다.",
+  "choices": [
+   "경계분석",
+   "분류분석",
+   "유추분석",
+   "인과분석"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 10,
+  "stem": "페로(Perrow)의 기술유형 중 다음 설명에 해당하는 것은?\n이 기술유형은 과업의 다양성과 문제의 분석가능성이 높은 특성을 가진다. 이 때문에 조직구조는 신축적이지만 의사결정은 집권적으로 이루어진다.",
+  "choices": [
+   "기능(craft)",
+   "공학(engineering)",
+   "정형화된(routine) 기술",
+   "비정형화된(non-routine) 기술"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 11,
+  "stem": "주인-대리인 문제의 해결 방안에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "선별(screening): 다수의 대리인을 고용하여 상호경쟁과 통제를 유도한다.",
+   "평판(reputation): 조직 내 정보체계나 공동지식을 구축하여 정보의 비대칭성을 완화한다.",
+   "신호발송(signaling): 대리인 스스로가 학력과 경력 등을 통해 자신의 능력과 지식에 관한 정보를 주인에게 드러낸다.",
+   "다수 대리인(multiple agents): 주인이 차별화된 복수의 계약을 제시하여 대리인의 정보를 파악한다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 12,
+  "stem": "정책오류에 대한 설명으로 옳은 것만을 모두 고르면?\nㄱ. 실제로 정책효과가 없는데, 효과가 있다고 잘못 판단하여 정책을 펼치면 제1종 오류에 해당한다.\nㄴ. 실제로 정책효과가 있는데, 효과가 없다고 잘못 판단하여 정책을 폐기하는 경우 제2종 오류에 해당한다.\nㄷ. 정책문제 자체를 잘못 정의하여 엉뚱한 대안을 제시하는 경우 제3종 오류에 해당한다.",
+  "choices": [
+   "ㄱ",
+   "ㄱ, ㄴ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 13,
+  "stem": "롬젝(Romzek)과 듀브닉(Dubnick)의 행정책임성 유형에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "법률적(legal) 책임성은 통제의 원천이 내부에 있으며 통제의 강도가 높다.",
+   "정치적(political) 책임성은 통제의 원천이 외부에 있으며 통제의 강도가 낮다.",
+   "전문적(professional) 책임성은 관료가 전문지식을 가지고 문제를 해결하는 것으로 통제 강도가 낮다.",
+   "계층적(bureaucratic) 책임성은 표준운영절차나 상급자의 명령·지시를 준수하는 것을 의미한다."
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 14,
+  "stem": "성과평가에서 발생하는 오류에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "초두효과(primacy effect): 초기의 실적이 평정에 더 많이 영향을 미치는 현상",
+   "상동오차(stereotyping): 피평정자가 속한 범주와 집단에 대한 고정관념에 의한 착오",
+   "뿔효과(horn effect): 하나의 평정요소가 긍정적인 경우 다른 평정요소에도 모두 긍정적인 영향을 미치는 현상",
+   "체계적 오류(systematic error): 평정자의 특정 성향이 일정하게 영향을 주어 평정결과가 모두 높아지거나, 모두 낮아지는 편향적 경향"
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 15,
+  "stem": "「공직자윤리법」에 규정된 내용만을 모두 고르면?\nㄱ. 공직자 재산등록\nㄴ. 영리업무 및 겸직 금지\nㄷ. 퇴직자 사적 접촉 신고\nㄹ. 주식의 매각 또는 신탁",
+  "choices": [
+   "ㄱ, ㄴ",
+   "ㄱ, ㄹ",
+   "ㄴ, ㄷ",
+   "ㄴ, ㄹ"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 16,
+  "stem": "임기제공무원 제도에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "일정한 근무기간을 정해 임용된 별정직공무원이다.",
+   "일반임기제공무원은 직제 등 법령에 규정된 경력직공무원의 정원에 해당하는 직위에 임용된다.",
+   "전문임기제공무원은 특정 분야에 대한 전문적 지식이나 기술 등이 요구되는 업무를 수행하기 위해 임용된다.",
+   "시간선택제임기제공무원은 주당 15시간에서 35시간 이하의 범위에서 임용권자 또는 임용제청권자가 정한 시간을 근무한다."
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 17,
+  "stem": "지방재정조정제도에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "중앙정부는 지방재정조정제도로 지방교부세, 국고보조금 등을 운영한다.",
+   "지방교부세는 보통교부세, 특별교부세, 부동산교부세, 소방안전교부세로 구분된다.",
+   "중앙정부와 지방정부의 불균형을 조정하는 기능뿐만 아니라 지방정부 간 불균형을 조정하는 기능도 있다.",
+   "「지방교부세법」에 따르면 소방안전교부세는 담배에 부과하는 개별소비세 총액의 50 %를 재원으로 한다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 18,
+  "stem": "예비타당성조사에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "대규모 재정사업의 타당성을 객관적·중립적인 조사를 통해 결정하므로 예산낭비를 방지할 수 있다.",
+   "지방자치단체보조사업, 민간투자사업 등 정부 재정지원이 포함되는 사업은 대상이 될 수 있다.",
+   "분석 방법으로 경제성 분석, 정책성 분석, 지역균형발전 분석 중 한 가지를 선택하여 실시한다.",
+   "도로 유지보수, 노후 상수도 개량 등 기존 시설의 효용성 증진을 위한 단순개량 및 유지보수사업은 면제사업이다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 19,
+  "stem": "루빈(Rubin)의 실시간 예산운영(real-time budgeting) 모형에 대한 설명으로 옳은 것만을 모두 고르면?\nㄱ. 의사결정 흐름으로 세입, 세출, 균형, 집행, 과정을 제시하였다.\nㄴ. 의사결정 흐름은 서로 느슨하게 연계되어 있다.\nㄷ. 세입 의사결정 흐름의 특징은 '제약조건의 정치'이다.",
+  "choices": [
+   "ㄱ",
+   "ㄱ, ㄴ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-national9-2026",
+  "subject_code": "public-admin",
+  "chapter_code": null,
+  "year": 2026,
+  "number": 20,
+  "stem": "전자정부 유형에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "G4C는 국민을 위한 행정서비스 제고를 목적으로 하며 '국세청 홈택스'가 대표적이다.",
+   "C2G는 정부와 국민의 공동생산을 목적으로 하며 '정부24'가 대표적이다.",
+   "G2G는 행정업무 효율화를 목적으로 하며 '온-나라 업무관리시스템'이 대표적이다.",
+   "G2B는 기업에 대한 행정서비스 제고를 목적으로 하며 '국가종합전자조달 나라장터'가 대표적이다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ }
+]

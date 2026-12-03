@@ -1,0 +1,4400 @@
+{
+ "kr-local7-2023/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/2": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/3": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/4": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/5": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/6": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/7": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/8": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/9": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/10": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/11": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/12": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/13": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/14": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/15": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/16": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/17": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/18": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/19": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/constitution/20": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/1": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/2": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/3": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/4": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/economics/5": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/economics/6": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/economics/7": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/8": {
+  "status": "approved",
+  "chapter_code": "markets",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/9": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/economics/10": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/11": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/12": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/13": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/14": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/economics/15": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/16": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/17": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/18": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/19": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/economics/20": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/5": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-local7-2023/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2023/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/1": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/2": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/3": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/4": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/5": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/6": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/7": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/8": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/9": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/10": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/11": {
+  "status": "approved",
+  "chapter_code": "rights-general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/12": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/13": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/14": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/15": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/16": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/17": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/18": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/19": {
+  "status": "approved",
+  "chapter_code": "rights-general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/constitution/20": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/1": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/2": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/3": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/4": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/economics/5": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/6": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/7": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/8": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/9": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/economics/10": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/economics/11": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/12": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/economics/13": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/14": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/15": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/16": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/economics/17": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/economics/18": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/19": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/economics/20": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2024/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2024/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/2": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/3": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/4": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/5": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/6": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/7": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/8": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/9": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/10": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/11": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/12": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/13": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/14": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/15": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/16": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/17": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/18": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/19": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/constitution/20": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/1": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/2": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/3": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/economics/4": {
+  "status": "approved",
+  "chapter_code": "markets",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/5": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/6": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/economics/7": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/economics/8": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/9": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/10": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/11": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/12": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/13": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/14": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/15": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/16": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/economics/17": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/economics/18": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/economics/19": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/economics/20": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local7-2025/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local7-2025/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2023/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/12": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local9-2024/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2024/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2025/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/15": {
+  "status": "rejected",
+  "note": "선지가 표의 열로 나뉘어 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-local9-2026/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-local9-2026/public-admin/20": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/21": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/22": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/23": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/24": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/admin-law/25": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/1": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/2": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/3": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/4": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/5": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/6": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/7": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/8": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/9": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/10": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/11": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/12": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/13": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/14": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/15": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/16": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/17": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/18": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/19": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/20": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/21": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/22": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/23": {
+  "status": "approved",
+  "chapter_code": "rights-general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/24": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/constitution/25": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/1": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/2": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/3": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/4": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/5": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/6": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/7": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/8": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/9": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/10": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/11": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/12": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/13": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/14": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/15": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/16": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/17": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/18": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/19": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/20": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/21": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/22": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/23": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2023/economics/24": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/economics/25": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/21": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/22": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/23": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/24": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2023/public-admin/25": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/21": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/22": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/23": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/24": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/admin-law/25": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/3": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/4": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/5": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/6": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/7": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/8": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/9": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/10": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/11": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/12": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/13": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/14": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/15": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/16": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/17": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/18": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/19": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/20": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/21": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/22": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/23": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/24": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/constitution/25": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/1": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/2": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/3": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/4": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/5": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/6": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/7": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/8": {
+  "status": "rejected",
+  "note": "선지가 표의 열로 나뉘어 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/9": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/10": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/11": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/12": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/13": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/14": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/15": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/16": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/17": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/18": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/19": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/20": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/21": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/economics/22": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/23": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/24": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/economics/25": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2024/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/21": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/22": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/23": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/24": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2024/public-admin/25": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/21": {
+  "status": "rejected",
+  "note": "공식 정답이 하나로 정해지지 않음(정답 없음 처리)"
+ },
+ "kr-national7-2025/admin-law/22": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/23": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/24": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/admin-law/25": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/3": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/4": {
+  "status": "approved",
+  "chapter_code": "rights-general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/5": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/6": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/7": {
+  "status": "approved",
+  "chapter_code": "rights-general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/8": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/9": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/10": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/11": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/12": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/13": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/14": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/15": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/16": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/17": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/18": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/19": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/20": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/21": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/22": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/23": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/24": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/constitution/25": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/1": {
+  "status": "rejected",
+  "note": "선지가 표의 열로 나뉘어 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/2": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/3": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/4": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/5": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/6": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/7": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/8": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/9": {
+  "status": "approved",
+  "chapter_code": "markets",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/10": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/11": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/12": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/13": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/14": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/15": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/16": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/17": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/18": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/19": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/20": {
+  "status": "approved",
+  "chapter_code": "markets",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/21": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/22": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/23": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/economics/24": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/economics/25": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/16": {
+  "status": "rejected",
+  "note": "빈칸·기호 상자의 위치가 사라져 문장을 그대로 보여 줄 수 없음"
+ },
+ "kr-national7-2025/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/21": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/22": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/23": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/24": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2025/public-admin/25": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/21": {
+  "status": "approved",
+  "chapter_code": "special",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/22": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/23": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/24": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/admin-law/25": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/3": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/4": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/5": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/6": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/7": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/8": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/9": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/10": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/11": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/12": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/13": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/14": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/15": {
+  "status": "approved",
+  "chapter_code": "rights",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/16": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/17": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/18": {
+  "status": "approved",
+  "chapter_code": "assembly",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/19": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/20": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/21": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/22": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/23": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/24": {
+  "status": "approved",
+  "chapter_code": "executive",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/constitution/25": {
+  "status": "approved",
+  "chapter_code": "judiciary",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/1": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/2": {
+  "status": "approved",
+  "chapter_code": "growth-cycle",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/3": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/4": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/5": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/6": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/7": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/8": {
+  "status": "approved",
+  "chapter_code": "welfare",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/9": {
+  "status": "approved",
+  "chapter_code": "markets",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/10": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/11": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/12": {
+  "status": "approved",
+  "chapter_code": "macro",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/13": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/14": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/15": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/16": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/17": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/18": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national7-2026/economics/19": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/20": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/21": {
+  "status": "approved",
+  "chapter_code": "money",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/22": {
+  "status": "approved",
+  "chapter_code": "markets",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/23": {
+  "status": "approved",
+  "chapter_code": "international",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/24": {
+  "status": "approved",
+  "chapter_code": "consumer-producer",
+  "note": "문항 수·선지 4개 구조 확인. 한글 파일 사본 본문을 공식 PDF와 대조함. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national7-2026/economics/25": {
+  "status": "rejected",
+  "note": "그림·수식·표가 있어 글자만으로 보여 줄 수 없음"
+ },
+ "kr-national9-2024/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2024/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "other-actions",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2025/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "문항 수·선지 4개 구조 확인. 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 직접 지정."
+ },
+ "kr-national9-2026/admin-law/1": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/2": {
+  "status": "approved",
+  "chapter_code": "legislation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/3": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/4": {
+  "status": "approved",
+  "chapter_code": "procedure-info",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/5": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/6": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/7": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/8": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/9": {
+  "status": "approved",
+  "chapter_code": "enforcement",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/10": {
+  "status": "approved",
+  "chapter_code": "litigation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/11": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/12": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/13": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/14": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/15": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/16": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/17": {
+  "status": "approved",
+  "chapter_code": "compensation",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/18": {
+  "status": "approved",
+  "chapter_code": "general",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/19": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/admin-law/20": {
+  "status": "approved",
+  "chapter_code": "admin-act",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/1": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/2": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/3": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/4": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/5": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/6": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/7": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/8": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/9": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/10": {
+  "status": "approved",
+  "chapter_code": "organization",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/11": {
+  "status": "approved",
+  "chapter_code": "foundations",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/12": {
+  "status": "approved",
+  "chapter_code": "policy",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/13": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/14": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/15": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/16": {
+  "status": "approved",
+  "chapter_code": "personnel",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/17": {
+  "status": "approved",
+  "chapter_code": "local",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/18": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/19": {
+  "status": "approved",
+  "chapter_code": "finance",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ },
+ "kr-national9-2026/public-admin/20": {
+  "status": "approved",
+  "chapter_code": "reform-control",
+  "note": "원문 HWPX와 문항·선지 글자 대조(공백 제외) 일치, 정답은 인사혁신처 최종정답표와 일치. 단원은 문항 주제로 지정."
+ }
+}

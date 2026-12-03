@@ -5,6 +5,7 @@ import '../../core/clock.dart';
 import '../../core/format.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/prose.dart';
 import '../../data/models.dart';
 import '../../domain/models.dart';
 import '../../providers.dart';
@@ -115,7 +116,7 @@ class _DueCard extends ConsumerWidget {
             ],
           ),
           const SizedBox(height: AppSpace.sm),
-          Text(
+          Prose(
             overview.trackedItems == 0
                 ? '문제를 풀면 결과와 확신도에 따라 다음 복습일이 정해져요.'
                 : due == 0

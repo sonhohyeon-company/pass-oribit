@@ -9,6 +9,16 @@
       "code": "local-9-general-admin",
       "name": "지방직 9급 · 일반행정",
       "sort_order": 2
+    },
+    {
+      "code": "national-7-general-admin",
+      "name": "국가직 7급 · 일반행정",
+      "sort_order": 3
+    },
+    {
+      "code": "local-7-general-admin",
+      "name": "지방직 7급 · 일반행정",
+      "sort_order": 4
     }
   ],
   "exam_versions": [
@@ -171,6 +181,86 @@
       "source_url": "https://www.law.go.kr/법령/공무원임용시험령",
       "source_note": "2027년부터 한국사는 한국사능력검정시험(3급 이상)으로 대체되고, 나머지 4과목이 각 25문항으로 늘어요. 공무원임용시험령 개정(2025년 6월 공포, 2027년 1월 시행) 내용을 정리한 것으로, 공식 공고문과 직접 대조하기 전이에요.",
       "verified": false
+    },
+    {
+      "code": "national-7-general-admin-2023",
+      "exam_type_code": "national-7-general-admin",
+      "valid_from_year": 2023,
+      "valid_to_year": null,
+      "total_minutes": 120,
+      "choices_per_question": 4,
+      "structure": [
+        {
+          "subject_code": "constitution",
+          "subject_name": "헌법",
+          "question_count": 25,
+          "kind": "major"
+        },
+        {
+          "subject_code": "admin-law",
+          "subject_name": "행정법",
+          "question_count": 25,
+          "kind": "major"
+        },
+        {
+          "subject_code": "public-admin",
+          "subject_name": "행정학",
+          "question_count": 25,
+          "kind": "major"
+        },
+        {
+          "subject_code": "economics",
+          "subject_name": "경제학",
+          "question_count": 25,
+          "kind": "major"
+        }
+      ],
+      "source_url": "https://www.law.go.kr/법령/공무원임용시험령",
+      "source_note": "국가직 7급 일반행정 제2차 필기시험(헌법·행정법·행정학·경제학, 과목당 25문항) 기준이에요. 제1차는 PSAT(언어논리·자료해석·상황판단)이고 영어·한국사는 검정시험으로 대체돼요. 시험시간은 공식 공고문과 직접 대조하기 전의 정보예요.",
+      "verified": false
+    },
+    {
+      "code": "local-7-general-admin-2023",
+      "exam_type_code": "local-7-general-admin",
+      "valid_from_year": 2023,
+      "valid_to_year": null,
+      "total_minutes": 100,
+      "choices_per_question": 4,
+      "structure": [
+        {
+          "subject_code": "korean",
+          "subject_name": "국어",
+          "question_count": 20,
+          "kind": "common"
+        },
+        {
+          "subject_code": "constitution",
+          "subject_name": "헌법",
+          "question_count": 20,
+          "kind": "major"
+        },
+        {
+          "subject_code": "admin-law",
+          "subject_name": "행정법",
+          "question_count": 20,
+          "kind": "major"
+        },
+        {
+          "subject_code": "public-admin",
+          "subject_name": "행정학",
+          "question_count": 20,
+          "kind": "major"
+        },
+        {
+          "subject_code": "economics",
+          "subject_name": "경제학",
+          "question_count": 20,
+          "kind": "major"
+        }
+      ],
+      "source_url": "https://www.law.go.kr/법령/지방공무원임용령",
+      "source_note": "지방직 7급 일반행정 필기시험(국어·헌법·행정법·행정학·경제학, 과목당 20문항) 기준이에요. 영어·한국사는 검정시험으로 대체돼요. 공식 공고문과 직접 대조하기 전의 정보예요.",
+      "verified": false
     }
   ],
   "exam_sessions": [
@@ -186,6 +276,22 @@
       "exam_type_code": "local-9-general-admin",
       "year": 2027,
       "name": "2027년 지방직 9급 필기시험",
+      "written_exam_date": null,
+      "date_status": "unknown",
+      "source_url": null
+    },
+    {
+      "exam_type_code": "national-7-general-admin",
+      "year": 2027,
+      "name": "2027년 국가직 7급 필기시험",
+      "written_exam_date": null,
+      "date_status": "unknown",
+      "source_url": null
+    },
+    {
+      "exam_type_code": "local-7-general-admin",
+      "year": 2027,
+      "name": "2027년 지방직 7급 필기시험",
       "written_exam_date": null,
       "date_status": "unknown",
       "source_url": null
@@ -205,21 +311,33 @@
       "is_active": true
     },
     {
+      "code": "constitution",
+      "name": "헌법",
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "code": "economics",
+      "name": "경제학",
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
       "code": "korean",
       "name": "국어",
-      "sort_order": 3,
+      "sort_order": 5,
       "is_active": false
     },
     {
       "code": "english",
       "name": "영어",
-      "sort_order": 4,
+      "sort_order": 6,
       "is_active": false
     },
     {
       "code": "korean-history",
       "name": "한국사",
-      "sort_order": 5,
+      "sort_order": 7,
       "is_active": false
     }
   ],
@@ -273,6 +391,12 @@
       "sort_order": 8
     },
     {
+      "subject_code": "admin-law",
+      "code": "special",
+      "name": "행정조직·행정법각론",
+      "sort_order": 9
+    },
+    {
       "subject_code": "public-admin",
       "code": "foundations",
       "name": "행정학 총론",
@@ -312,6 +436,84 @@
       "subject_code": "public-admin",
       "code": "local",
       "name": "지방행정론",
+      "sort_order": 7
+    },
+    {
+      "subject_code": "constitution",
+      "code": "general",
+      "name": "헌법총론",
+      "sort_order": 1
+    },
+    {
+      "subject_code": "constitution",
+      "code": "rights-general",
+      "name": "기본권 총론",
+      "sort_order": 2
+    },
+    {
+      "subject_code": "constitution",
+      "code": "rights",
+      "name": "개별 기본권",
+      "sort_order": 3
+    },
+    {
+      "subject_code": "constitution",
+      "code": "assembly",
+      "name": "국회",
+      "sort_order": 4
+    },
+    {
+      "subject_code": "constitution",
+      "code": "executive",
+      "name": "정부",
+      "sort_order": 5
+    },
+    {
+      "subject_code": "constitution",
+      "code": "judiciary",
+      "name": "법원·헌법재판소",
+      "sort_order": 6
+    },
+    {
+      "subject_code": "economics",
+      "code": "consumer-producer",
+      "name": "소비자·생산자 이론",
+      "sort_order": 1
+    },
+    {
+      "subject_code": "economics",
+      "code": "markets",
+      "name": "시장구조·요소시장",
+      "sort_order": 2
+    },
+    {
+      "subject_code": "economics",
+      "code": "welfare",
+      "name": "후생·시장실패·정보",
+      "sort_order": 3
+    },
+    {
+      "subject_code": "economics",
+      "code": "macro",
+      "name": "국민소득·총수요·총공급",
+      "sort_order": 4
+    },
+    {
+      "subject_code": "economics",
+      "code": "money",
+      "name": "화폐·금융·통화정책",
+      "sort_order": 5
+    },
+    {
+      "subject_code": "economics",
+      "code": "growth-cycle",
+      "name": "성장·경기변동·물가·실업",
+      "sort_order": 6
+    },
+    {
+      "subject_code": "economics",
+      "code": "international",
+      "name": "국제경제",
       "sort_order": 7
     }
   ]

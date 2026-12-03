@@ -52,7 +52,7 @@ class TabScaffold extends StatelessWidget {
     return SafeArea(
       bottom: false,
       child: ListView(
-        padding: const EdgeInsets.only(top: AppSpace.lg, bottom: AppSpace.xxl),
+        padding: const EdgeInsets.only(top: AppSpace.xl, bottom: 40),
         children: [
           PageBody(
             child: Row(
@@ -62,11 +62,17 @@ class TabScaffold extends StatelessWidget {
                       titleWidget ??
                       Text(title, style: context.text.headlineSmall),
                 ),
-                if (trailing != null) Flexible(child: trailing!),
+                if (trailing != null)
+                  Flexible(
+                    child: Align(
+                      alignment: Alignment.centerRight,
+                      child: trailing!,
+                    ),
+                  ),
               ],
             ),
           ),
-          const SizedBox(height: AppSpace.lg),
+          const SizedBox(height: AppSpace.xl),
           for (final child in children) PageBody(child: child),
         ],
       ),
@@ -74,7 +80,7 @@ class TabScaffold extends StatelessWidget {
   }
 }
 
-/// 얇은 테두리의 카드.
+/// 테두리 없는 카드. 바탕과의 명도 차이로 구분하고, [borderColor] 를 줄 때만 테두리를 그린다.
 class AppCard extends StatelessWidget {
   const AppCard({
     super.key,
@@ -99,7 +105,9 @@ class AppCard extends StatelessWidget {
       color: color ?? c.surface,
       shape: RoundedRectangleBorder(
         borderRadius: radius,
-        side: BorderSide(color: borderColor ?? c.outline),
+        side: borderColor == null
+            ? BorderSide.none
+            : BorderSide(color: borderColor!, width: 1.5),
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
@@ -129,7 +137,12 @@ class SectionTitle extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: context.text.titleMedium),
+                Text(
+                  title,
+                  style: context.text.titleMedium!.copyWith(
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
                 if (subtitle != null) ...[
                   const SizedBox(height: 2),
                   Text(subtitle!, style: context.text.bodySmall),
@@ -165,7 +178,7 @@ class Pill extends StatelessWidget {
       PillTone.warning => (c.warningSoft, c.warning),
     };
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
         color: bg,
         borderRadius: BorderRadius.circular(999),
@@ -214,7 +227,7 @@ class NoticeBox extends StatelessWidget {
       PillTone.warning => (c.warningSoft, c.warning),
     };
     return Container(
-      padding: const EdgeInsets.all(AppSpace.md),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: AppSpace.md),
       decoration: BoxDecoration(
         color: bg,
         borderRadius: BorderRadius.circular(AppSpace.radiusSmall),
@@ -410,7 +423,7 @@ class MiniBarChart extends StatelessWidget {
                                     ? c.surfaceMuted
                                     : (d.highlight
                                           ? c.brand
-                                          : c.brand.withValues(alpha: 0.35)),
+                                          : c.brand.withValues(alpha: 0.28)),
                                 borderRadius: BorderRadius.circular(6),
                               ),
                             ),
@@ -625,7 +638,7 @@ class ChoiceCard extends StatelessWidget {
       child: AppCard(
         onTap: enabled ? onTap : null,
         color: selected ? c.brandSoft : c.surface,
-        borderColor: selected ? c.brand : c.outline,
+        borderColor: selected ? c.brand : c.surface,
         padding: const EdgeInsets.symmetric(
           horizontal: AppSpace.lg,
           vertical: AppSpace.lg,

@@ -22,6 +22,7 @@ for _first in (0x24F5, 0x2776, 0x2780, 0x278A):  # ⓵.. ❶.. ➀.. ➊.. -> �
 _CHAR_MAP.update({ord(ch): '"' for ch in "“”„‟＂〝〞"})
 _CHAR_MAP.update({ord(ch): "'" for ch in "‘’‚‛＇"})
 _CHAR_MAP.update({ord(ch): "·" for ch in "ㆍ‧・･∙"})  # middle-dot look-alikes -> U+00B7
+_CHAR_MAP.update({0xFF62: "「", 0xFF63: "」", 0xFF0D: "-"})  # half-width corner brackets, full-width hyphen
 
 _INVISIBLE = re.compile("[​‌‍⁠﻿­]")
 _CONTROL = re.compile("[\x00-\x08\x0e-\x1f\x7f]")

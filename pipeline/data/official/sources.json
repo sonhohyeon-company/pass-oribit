@@ -1,0 +1,142 @@
+[
+ {
+  "code": "kr-national9-2024",
+  "source_type": "official_exam",
+  "title": "2024년도 국가공무원 9급 공채 필기시험 (가책형, 3월 23일 시행)",
+  "organization": "인사혁신처",
+  "year": 2024,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 9급 공채 기출문제'(데이터 15060915), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060915/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-national9-2025",
+  "source_type": "official_exam",
+  "title": "2025년도 국가공무원 9급 공채 필기시험 (나책형, 4월 5일 시행)",
+  "organization": "인사혁신처",
+  "year": 2025,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 9급 공채 기출문제'(데이터 15060915), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060915/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-national9-2026",
+  "source_type": "official_exam",
+  "title": "2026년도 국가공무원 9급 공채 필기시험 (가책형, 4월 4일 시행)",
+  "organization": "인사혁신처",
+  "year": 2026,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 9급 공채 기출문제'(데이터 15060915), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060915/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local9-2023",
+  "source_type": "official_exam",
+  "title": "2023년도 지방공무원 9급 공채 필기시험 (B책형, 6월 10일 시행)",
+  "organization": "인사혁신처",
+  "year": 2023,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 9급 공채 기출문제'(데이터 15060917), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060917/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local9-2024",
+  "source_type": "official_exam",
+  "title": "2024년도 지방공무원 9급 공채 필기시험 (C책형, 6월 22일 시행)",
+  "organization": "인사혁신처",
+  "year": 2024,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 9급 공채 기출문제'(데이터 15060917), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060917/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local9-2025",
+  "source_type": "official_exam",
+  "title": "2025년도 지방공무원 9급 공채 필기시험 (B책형, 6월 21일 시행)",
+  "organization": "인사혁신처",
+  "year": 2025,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 9급 공채 기출문제'(데이터 15060917), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060917/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local9-2026",
+  "source_type": "official_exam",
+  "title": "2026년도 지방공무원 9급 공채 필기시험 (D책형, 6월 20일 시행)",
+  "organization": "인사혁신처",
+  "year": 2026,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 9급 공채 기출문제'(데이터 15060917, PDF), 이용허락범위 제한 없음. 텍스트는 같은 시험지의 한글 파일 사본에서 읽고 공식 PDF와 대조함. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060917/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-national7-2023",
+  "source_type": "official_exam",
+  "title": "2023년도 국가공무원 7급 공채 제2차 필기시험 (가책형, 9월 23일 시행)",
+  "organization": "인사혁신처",
+  "year": 2023,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 7급 공채 필기 2차 기출문제'(데이터 15127702), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15127702/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-national7-2024",
+  "source_type": "official_exam",
+  "title": "2024년도 국가공무원 7급 공채 제2차 필기시험 (나책형, 10월 12일 시행)",
+  "organization": "인사혁신처",
+  "year": 2024,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 7급 공채 필기 2차 기출문제'(데이터 15127702), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15127702/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-national7-2025",
+  "source_type": "official_exam",
+  "title": "2025년도 국가공무원 7급 공채 제2차 필기시험 (가책형, 9월 20일 시행)",
+  "organization": "인사혁신처",
+  "year": 2025,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 7급 공채 필기 2차 기출문제'(데이터 15127702), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15127702/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-national7-2026",
+  "source_type": "official_exam",
+  "title": "2026년도 국가공무원 7급 공채 제2차 필기시험 (나책형, 9월 19일 시행)",
+  "organization": "인사혁신처",
+  "year": 2026,
+  "license": "문제: 공공데이터포털 '인사혁신처_국가직 7급 공채 필기 2차 기출문제'(데이터 15127702, PDF), 이용허락범위 제한 없음. 텍스트는 같은 시험지의 한글 파일 사본에서 읽고 공식 PDF와 대조함. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15127702/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local7-2023",
+  "source_type": "official_exam",
+  "title": "2023년도 지방공무원 7급 공채 필기시험 (B책형, 10월 28일 시행)",
+  "organization": "인사혁신처",
+  "year": 2023,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 7급 공채 기출문제'(데이터 15060916), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060916/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local7-2024",
+  "source_type": "official_exam",
+  "title": "2024년도 지방공무원 7급 공채 필기시험 (A책형, 11월 2일 시행)",
+  "organization": "인사혁신처",
+  "year": 2024,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 7급 공채 기출문제'(데이터 15060916), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060916/fileData.do",
+  "is_sample": false
+ },
+ {
+  "code": "kr-local7-2025",
+  "source_type": "official_exam",
+  "title": "2025년도 지방공무원 7급 공채 필기시험 (B책형, 11월 1일 시행)",
+  "organization": "인사혁신처",
+  "year": 2025,
+  "license": "문제: 공공데이터포털 '인사혁신처_지방직 7급 공채 기출문제'(데이터 15060916), 이용허락범위 제한 없음. 정답: 인사혁신처 최종정답표.",
+  "source_url": "https://www.data.go.kr/data/15060916/fileData.do",
+  "is_sample": false
+ }
+]

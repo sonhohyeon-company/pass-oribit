@@ -42,6 +42,21 @@ class GoalFormData {
     for (final s in subjects)
       if (s.isActive && (questionCounts[s.id] ?? 0) > 0) s,
   ];
+
+  /// [examTypeId] 시험(어느 연도 구성이든)에 나오는 과목. 시험을 고르기 전이면 전체.
+  List<Subject> subjectsFor(String? examTypeId) {
+    final codes = {
+      for (final v in versions)
+        if (v.examTypeId == examTypeId)
+          for (final s in v.structure) s.subjectCode,
+    };
+    return codes.isEmpty
+        ? subjects
+        : [
+            for (final s in subjects)
+              if (codes.contains(s.code)) s,
+          ];
+  }
 }
 
 final goalFormDataProvider = FutureProvider<GoalFormData>((ref) async {
@@ -155,13 +170,18 @@ class ExamTypeField extends StatelessWidget {
               title: t.name,
               selected: draft.examTypeId == t.id,
               onTap: () => onChanged(
-                // 시험이 바뀌면 고른 시험 일정이 맞지 않을 수 있어 다시 고르게 한다.
+                // 시험이 바뀌면 고른 시험 일정이 맞지 않을 수 있어 다시 고르게 하고,
+                // 새 시험에 없는 과목은 뺀다.
                 draft.examTypeId == t.id
                     ? draft
                     : draft.copyWith(
                         examTypeId: t.id,
                         clearExamDay: true,
                         examDayDecided: false,
+                        subjectIds: {
+                          for (final s in data.subjectsFor(t.id))
+                            if (draft.subjectIds.contains(s.id)) s.id,
+                        },
                       ),
               ),
             ),
@@ -284,7 +304,7 @@ class SubjectsField extends StatelessWidget {
     final available = {for (final s in data.availableSubjects) s.id};
     return Column(
       children: [
-        for (final s in data.subjects)
+        for (final s in data.subjectsFor(draft.examTypeId))
           Padding(
             padding: const EdgeInsets.only(bottom: AppSpace.sm),
             child: ChoiceCard(

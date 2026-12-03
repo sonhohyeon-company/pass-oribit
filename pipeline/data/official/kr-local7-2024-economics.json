@@ -1,0 +1,402 @@
+[
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 1,
+  "stem": "국내총생산(GDP)에 포함되는 것은?",
+  "choices": [
+   "빵의 재료로 사용된 밀가루의 가치",
+   "가정주부의 가사 노동에 대한 가치",
+   "주택 소유주에게 지급되는 임대료",
+   "지하경제에서 거래되는 재화의 판매액"
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 2,
+  "stem": "실업을 줄이기 위한 정책이 아닌 것은?",
+  "choices": [
+   "고용 정보를 고시하는 홈페이지를 운영한다.",
+   "직업훈련학원에 보조금을 지급한다.",
+   "실업자에게 실업급여를 지급한다.",
+   "대규모 고용박람회를 개최한다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 3,
+  "stem": "경기침체 상황에서 정부 또는 중앙은행이 경기를 회복시키기 위해 시행하는 정책이 아닌 것은?",
+  "choices": [
+   "정부지출 증가",
+   "조세 감면",
+   "공개시장에서 국채 매각",
+   "지급준비율 인하"
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 4,
+  "stem": "다음과 같은 상황에서 옳은 진술은?\n유일한 생산요소인 노동을 투입할 때, 甲국은 하루에 1인당 ⟦수식⟧재 3개 또는 ⟦수식⟧재 6개를 만들 수 있으며, 乙국은 하루에 1인당 ⟦수식⟧재 3개 또는 ⟦수식⟧재 8개를 만들 수 있다. (단, 양국의 노동 규모와 비용은 동일하다)",
+  "choices": [
+   "甲국은 ⟦수식⟧재 생산에 절대우위를 가지고 있다.",
+   "甲국은 ⟦수식⟧재 생산에 비교우위를 가지고 있다.",
+   "乙국은 ⟦수식⟧재 생산에 절대우위를 가지고 있다.",
+   "乙국은 ⟦수식⟧재 생산에 비교우위를 가지고 있다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 5,
+  "stem": "시장실패에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "순수공공재는 소비에 있어서 경합성과 배제불가능성이 존재하여 시장실패의 원인이 될 수 있다.",
+   "시장실패가 발생하면 정부가 개입할 수 있다.",
+   "시장실패의 원인 중 하나인 외부효과의 사례로 환경오염 문제를 들 수 있다.",
+   "긍정적인 외부효과는 시장실패의 원인이 될 수 있다."
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 6,
+  "stem": "공공사업의 비용편익분석에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "편익-비용비율이 1보다 클 때, 해당 공공사업은 경제적 타당성을 확보한다.",
+   "내부수익률이 0보다 클 때, 해당 공공사업은 경제적 타당성을 확보한다.",
+   "순편익의 현재가치가 0보다 클 때, 해당 공공사업은 경제적 타당성을 확보한다.",
+   "공공사업의 편익은 직접 편익과 간접 편익으로 구분될 수 있다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 7,
+  "stem": "거시경제변수를 유량변수와 저량변수로 구분할 때, 저량변수에 해당하는 것은?",
+  "choices": [
+   "소득",
+   "실업자 수",
+   "경상수지",
+   "순수출"
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 8,
+  "stem": "재정의 자동안정화장치에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "재정당국이 의도적으로 정책에 개입하지 않더라도 경기안정화에 기여한다.",
+   "자동안정화장치의 예로 소득세와 실업보험이 있다.",
+   "정부의 재량지출은 자동안정화장치에 포함된다.",
+   "소득증가에 따라 세율이 높아질수록 자동안정화장치는 더욱 강력하게 나타난다."
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 9,
+  "stem": "⟦수식⟧재에 대한 수요함수는 ⟦수식⟧이고, ⟦수식⟧재의 평균비용과 한계비용은 각각 40으로 동일하다. ⟦수식⟧재 시장이 독점일 경우, 독점 생산자의 가격(⟦수식⟧)과 생산량(⟦수식⟧)을 바르게 연결한 것은?\n생산자 가격(⟦수식⟧) 생산량(⟦수식⟧)",
+  "choices": [
+   "30 70",
+   "40 60",
+   "60 40",
+   "70 30"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 10,
+  "stem": "어느 독점기업은 ⟦수식⟧재를 생산하기 위해 공장 두 곳을 운영하고 있고, 제1공장과 제2공장의 한계비용함수는 각각 ⟦수식⟧, ⟦수식⟧이다. 이 기업이 두 공장에서 ⟦수식⟧재를 140단위 생산하고자 할 때, 제1공장과 제2공장의 생산량을 바르게 연결한 것은? (단, ⟦수식⟧과 ⟦수식⟧는 각각 제1공장과 제2공장의 ⟦수식⟧재 생산량이다) 제1공장 생산량(⟦수식⟧) 제2공장 생산량(⟦수식⟧)",
+  "choices": [
+   "60 80",
+   "70 70",
+   "80 60",
+   "90 50"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 11,
+  "stem": "모든 생산요소의 투입량이 두 배가 되었을 때, 생산량이 두 배보다 더 많아지는 경우를 설명하는 것은?",
+  "choices": [
+   "규모에 대한 수익 증가",
+   "한계대체율(marginal rate of substitution)체감",
+   "한계변환율(marginal rate of transformation)체증",
+   "범위의 경제"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 12,
+  "stem": "완전경쟁시장에서 어느 기업의 비용함수는 ⟦수식⟧이다. 이 기업의 장기균형에서의 가격과 생산량을 바르게 연결한 것은? (단, ⟦수식⟧는 생산량을 의미한다) 장기균형에서의 가격 장기균형에서의 생산량",
+  "choices": [
+   "10 10",
+   "10 20",
+   "20 10",
+   "20 20"
+  ],
+  "answer": 3,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 13,
+  "stem": "환율상승으로 나타나는 J-커브 효과에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "경상수지가 단기에는 악화되며 시간이 지나면 호전되는 변화 양상을 의미한다.",
+   "마샬-러너(Marshall-Lerner) 조건과 무관하다.",
+   "수출입 수량 변동 조정에 시간이 소요되는 것이 원인이 될 수 있다.",
+   "환율변화 크기만큼 수입 및 수출 가격이 당장 변하지 않는 불완전한 환율전가가 원인이 될 수 있다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 14,
+  "stem": "솔로우(Solow) 성장모형의 황금률에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "1인당 생산을 가장 크게 만드는 균제상태를 말한다.",
+   "1인당 소비를 가장 크게 만드는 균제상태를 말한다.",
+   "1인당 자본량을 가장 크게 만드는 균제상태를 말한다.",
+   "1인당 자본량이 증가하는 균제상태를 말한다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 15,
+  "stem": "IS곡선 상의 점에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "계획된 지출과 실제 지출이 일치한다.",
+   "계획된 지출과 총소득이 일치한다.",
+   "의도하지 않은 재고의 변화가 발생하지 않는다.",
+   "실질화폐잔고에 대한 수요와 공급이 일치한다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 16,
+  "stem": "동질적 재화를 생산하는 두 기업만 존재하는 복점시장의 역수요함수는 ⟦수식⟧이다. 두 기업의 한계비용이 ⟦수식⟧의 조건을 만족할 때, 꾸르노 균형에서의 시장생산량과 완전 담합에서의 시장생산량을 바르게 연결한 것은? (단, ⟦수식⟧는 두 기업의 생산량의 합이고, ⟦수식⟧는 시장가격이다) 꾸르노 균형(⟦수식⟧) 완전 담합(⟦수식⟧)",
+  "choices": [
+   "10 10",
+   "10 15",
+   "20 10",
+   "20 15"
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 17,
+  "stem": "정상재인 ⟦수식⟧에 대한 수요함수는 ⟦수식⟧이다. ⟦수식⟧의 수요에 대한 가격탄력성이 ⟦수식⟧일 때의 가격은? (단, ⟦수식⟧는 수요량이고, ⟦수식⟧는 가격이다)",
+  "choices": [
+   "100",
+   "200",
+   "400",
+   "600"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 18,
+  "stem": "화폐금융정책 운용체계에서 물가안정목표제에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "중앙은행이 일정 기간 동안 달성해야 할 물가상승률 목표치를 명목기준지표로 제시한다.",
+   "민간의 기대인플레이션 형성을 어렵게 한다.",
+   "목표 달성 여부를 직접 확인할 수 있다.",
+   "정책의 동태적 비일관성을 완화할 수 있다."
+  ],
+  "answer": 2,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 19,
+  "stem": "甲국이 다음과 같은 정책을 실시하였을 때 예상되는 상황이 아닌 것은?\n甲국(대국)과 교역 상대국 乙국(소국)이 모두 변동환율제와 자유로운 자본이동을 허용하는 상태에서, 최근 몇 년간 甲국이 경기회복을 목적으로 양적완화정책을 실시하였다.",
+  "choices": [
+   "甲국은 통화가치 하락을 통해 자국의 무역수지를 개선할 수 있다.",
+   "甲국은 대내적으로 통화량 증가를 통해 경기를 활성화할 수 있다.",
+   "甲국은 자국의 총수요를 확대시킬 수 있다.",
+   "甲국의 양적완화정책은 乙국의 무역수지 흑자를 가져온다."
+  ],
+  "answer": 4,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ },
+ {
+  "source_code": "kr-local7-2024",
+  "subject_code": "economics",
+  "chapter_code": null,
+  "year": 2024,
+  "number": 20,
+  "stem": "어느 소비자의 ⟦수식⟧재와 ⟦수식⟧재에 대한 효용함수는 ⟦수식⟧이다. 이 소비자의 소득은 48이고, ⟦수식⟧재와 ⟦수식⟧재의 가격은 각각 8과 2라고 할 때, 이 소비자의 ⟦수식⟧재와 ⟦수식⟧재에 대한 최적의 소비량을 바르게 연결한 것은? (단, ⟦수식⟧와 ⟦수식⟧는 각각 ⟦수식⟧재와 ⟦수식⟧재에 대한 소비량이고, 소득은 ⟦수식⟧재와 ⟦수식⟧재에 모두 소비된다) ⟦수식⟧재 소비량 ⟦수식⟧재 소비량",
+  "choices": [
+   "3 12",
+   "4 8",
+   "5 4",
+   "6 0"
+  ],
+  "answer": 1,
+  "explanation": null,
+  "explanation_origin": null,
+  "explanation_review_status": null,
+  "law_basis_date": null,
+  "status": "needs_review"
+ }
+]

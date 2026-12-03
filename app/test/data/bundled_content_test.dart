@@ -7,6 +7,7 @@ import 'package:pass_orbit/data/content/content_importer.dart';
 import 'package:pass_orbit/data/db/database.dart';
 import 'package:pass_orbit/data/repositories/content_repository.dart';
 import 'package:pass_orbit/domain/exam_config.dart';
+import 'package:pass_orbit/features/onboarding/goal_fields.dart';
 
 /// 앱에 실제로 포함되는 `assets/content/bundle.json`(파이프라인 산출물) 검증.
 void main() {
@@ -67,9 +68,13 @@ void main() {
   test('시험 구성은 응시 연도에 따라 달라진다 (2027년 개편 반영)', () async {
     final versions = await content.examVersions();
     final types = await content.examTypes();
-    expect(types, isNotEmpty);
+    final nine = [
+      for (final t in types)
+        if (t.code.contains('-9-')) t,
+    ];
+    expect(nine, hasLength(2));
 
-    for (final type in types) {
+    for (final type in nine) {
       final v2026 = resolveExamVersion(
         versions,
         examTypeId: type.id,
@@ -94,6 +99,43 @@ void main() {
       // 공식 공고문과 직접 대조하지 못한 값은 확인 전으로 표시한다.
       expect(v2027.verified, isFalse);
     }
+  });
+
+  test('7급은 2023년부터 헌법·행정법·행정학·경제학을 본다', () async {
+    final versions = await content.examVersions();
+    for (final type in await content.examTypes()) {
+      if (!type.code.contains('-7-')) continue;
+      final v = resolveExamVersion(versions, examTypeId: type.id, year: 2026)!;
+      expect(
+        v.structure.map((s) => s.subjectCode),
+        containsAll(['constitution', 'admin-law', 'public-admin', 'economics']),
+        reason: type.code,
+      );
+    }
+  });
+
+  test('과목 선택에는 고른 시험에 나오는 과목만 보인다', () async {
+    final types = await content.examTypes();
+    final data = GoalFormData(
+      examTypes: types,
+      sessions: const {},
+      versions: await content.examVersions(),
+      subjects: await content.subjects(activeOnly: false),
+      questionCounts: const {},
+      today: 0,
+    );
+    List<String> codesFor(String type) => [
+      for (final s in data.subjectsFor(
+        types.firstWhere((t) => t.code == type).id,
+      ))
+        s.code,
+    ];
+    expect(codesFor('national-9-general-admin'), isNot(contains('economics')));
+    expect(
+      codesFor('national-7-general-admin'),
+      unorderedEquals(['constitution', 'admin-law', 'public-admin', 'economics']),
+    );
+    expect(data.subjectsFor(null), hasLength(data.subjects.length));
   });
 
   test('같은 번들을 다시 가져오면 건너뛴다', () async {

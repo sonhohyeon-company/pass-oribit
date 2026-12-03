@@ -380,6 +380,7 @@ void main() {
       await tester.openTab('마이페이지');
 
       await tester.ensureVisible(find.text('다크'));
+      await tester.pump(); // 스크롤한 위치가 반영된 뒤에 누른다.
       await tester.tap(find.text('다크'));
       await tester.pumpAndSettle();
       expect(await env.db.getSetting(SettingKeys.themeMode), 'dark');
@@ -389,6 +390,7 @@ void main() {
       );
 
       await tester.ensureVisible(find.text('크게'));
+      await tester.pump(); // 스크롤한 위치가 반영된 뒤에 누른다.
       await tester.tap(find.text('크게'));
       await tester.pumpAndSettle();
       expect(await env.db.getSetting(SettingKeys.textScale), '1.15');

@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/format.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/prose.dart';
 import '../../data/models.dart';
 import '../../data/repositories/content_repository.dart';
 import '../../domain/models.dart';
@@ -178,7 +179,7 @@ class PracticeTab extends ConsumerWidget {
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    Text(
+                                    Prose(
                                       s.source.title,
                                       style: context.text.titleSmall,
                                     ),

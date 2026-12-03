@@ -20,6 +20,7 @@ class PassOrbitApp extends ConsumerWidget {
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       themeMode: ui.themeMode,
+      scrollBehavior: const _NoOverscrollBehavior(),
       locale: const Locale('ko', 'KR'),
       supportedLocales: const [Locale('ko', 'KR')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
@@ -38,6 +39,22 @@ class PassOrbitApp extends ConsumerWidget {
       home: const RootGate(),
     );
   }
+}
+
+/// 스크롤 끝에서 화면이 늘어나는 효과(안드로이드 기본)를 끄고, 끝에서 그대로 멈추게 한다.
+class _NoOverscrollBehavior extends MaterialScrollBehavior {
+  const _NoOverscrollBehavior();
+
+  @override
+  Widget buildOverscrollIndicator(
+    BuildContext context,
+    Widget child,
+    ScrollableDetails details,
+  ) => child;
+
+  @override
+  ScrollPhysics getScrollPhysics(BuildContext context) =>
+      const ClampingScrollPhysics();
 }
 
 /// 앱 상태에 따라 시작 화면 / 온보딩 / 메인 화면을 고른다.

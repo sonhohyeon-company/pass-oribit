@@ -86,9 +86,15 @@ Map<String, dynamic> buildTestBundle({
         'total_minutes': 110,
         'choices_per_question': 4,
         'structure': [
-          for (final name in ['국어', '영어', '한국사', '행정법총론', '행정학개론'])
+          for (final (code, name) in [
+            ('korean', '국어'),
+            ('english', '영어'),
+            ('korean-history', '한국사'),
+            ('admin-law', '행정법총론'),
+            ('public-admin', '행정학개론'),
+          ])
             {
-              'subject_code': name,
+              'subject_code': code,
               'subject_name': name,
               'question_count': 20,
               'kind': 'common',

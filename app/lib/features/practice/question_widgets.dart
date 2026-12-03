@@ -52,7 +52,7 @@ class ChoiceTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.colors;
     final (bg, border, fg, IconData? icon) = switch (visual) {
-      ChoiceVisual.idle => (c.surface, c.outline, c.textPrimary, null),
+      ChoiceVisual.idle => (c.surface, c.surface, c.textPrimary, null),
       ChoiceVisual.selected => (c.brandSoft, c.brand, c.textPrimary, null),
       ChoiceVisual.correct => (
         c.successSoft,
@@ -66,7 +66,7 @@ class ChoiceTile extends StatelessWidget {
         c.textPrimary,
         Icons.cancel_rounded,
       ),
-      ChoiceVisual.dimmed => (c.surface, c.outline, c.textTertiary, null),
+      ChoiceVisual.dimmed => (c.surface, c.surface, c.textTertiary, null),
     };
     final emphasized =
         visual == ChoiceVisual.selected ||
@@ -85,16 +85,17 @@ class ChoiceTile extends StatelessWidget {
         duration: const Duration(milliseconds: 160),
         decoration: BoxDecoration(
           color: bg,
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: border, width: emphasized ? 1.5 : 1),
+          borderRadius: BorderRadius.circular(16),
+          // 굵기를 고정해 선택할 때 글줄이 밀리지 않게 한다.
+          border: Border.all(color: border, width: 1.5),
         ),
         child: Material(
           type: MaterialType.transparency,
           child: InkWell(
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(16),
             onTap: onTap,
             child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -104,11 +105,7 @@ class ChoiceTile extends StatelessWidget {
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: emphasized ? border : null,
-                      border: Border.all(
-                        color: emphasized ? border : c.textTertiary,
-                        width: 1.2,
-                      ),
+                      color: emphasized ? border : c.surfaceMuted,
                     ),
                     child: Text(
                       '$idx',
@@ -175,9 +172,10 @@ class QuestionBody extends StatelessWidget {
         Prose(
           question.question.stem,
           style: context.text.bodyLarge!.copyWith(
-            fontSize: 17,
-            fontWeight: FontWeight.w500,
-            height: 1.6,
+            fontSize: 18,
+            fontWeight: FontWeight.w600,
+            height: 1.55,
+            letterSpacing: -0.3,
           ),
         ),
         const SizedBox(height: AppSpace.xl),

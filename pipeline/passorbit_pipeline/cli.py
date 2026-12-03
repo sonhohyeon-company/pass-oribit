@@ -50,7 +50,7 @@ def _parser() -> argparse.ArgumentParser:
     validate = commands.add_parser("validate", parents=[stage_options], help="run through review; write nothing")
     validate.set_defaults(handler=cmd_validate)
 
-    import_pdf = commands.add_parser("import-pdf", help="extract draft questions from a PDF (all needs_review)")
+    import_pdf = commands.add_parser("import-pdf", help="extract draft questions from a PDF, HWP or HWPX file (all needs_review)")
     import_pdf.add_argument("pdf", type=Path)
     import_pdf.add_argument("--source-code", required=True)
     import_pdf.add_argument("--subject-code", required=True)
@@ -121,7 +121,15 @@ def cmd_build(args: argparse.Namespace) -> int:
 
 
 def cmd_import_pdf(args: argparse.Namespace) -> int:
-    text = pdf_text.extract_pdf_text(args.pdf)
+    with open(args.pdf, "rb") as f:
+        magic = f.read(8)  # by content, not extension: published ".hwpx" files are sometimes binary HWP
+    if magic == bytes.fromhex("D0CF11E0A1B11AE1"):
+        extract = pdf_text.extract_hwp_text
+    elif magic.startswith(b"PK"):
+        extract = pdf_text.extract_hwpx_text
+    else:
+        extract = pdf_text.extract_pdf_text
+    text = extract(args.pdf)
     if args.dump_text:
         export.write_text(args.dump_text, text)
     parsed = pdf_text.parse_exam_text(text)

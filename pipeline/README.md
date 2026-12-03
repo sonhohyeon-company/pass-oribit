@@ -9,10 +9,8 @@ ingest → normalize → dedupe → validate → classify → review → export
 - 핵심 코드는 **표준 라이브러리만** 사용합니다(Python 3.11 이상 문법, 테스트는 3.13에서만 실행). `pypdf`는 `import-pdf` 명령에서만 쓰는 선택 의존성입니다.
 - 출력 파일 두 개는 **생성물**입니다. 직접 고치지 말고 입력을 고친 뒤 다시 빌드하세요.
 
-> **지금 들어 있는 문항은 전부 샘플입니다.**
-> `data/sample/`의 40문항은 파이프라인과 앱을 시험하려고 직접 쓴 문항이며 실제 기출문제가 아닙니다.
-> 출처(`is_sample`), 문항(`is_sample`), 해설(`origin: "sample"`, `review_status: "unreviewed"`), 번들(`contains_sample`, `content_version: "sample-…"`), 시드 파일 머리말에 모두 샘플 표시가 들어갑니다.
-> 해설은 사람이 검수하지 않았고, 법령 조문은 이 환경에서 국가법령정보센터에 접속할 수 없어 원문과 대조하지 못했습니다. 아래 [검증된 것과 안 된 것](#검증된-것과-안-된-것)을 꼭 읽어 주세요.
+> **앱에 들어가는 문항은 `data/official/`의 2023~2026년 국가직·지방직 9급·7급 실제 기출 818문항입니다**(895문항 중 77문항 반려)(출처와 확인 방법은 [설계 문서 9장](../docs/ARCHITECTURE.md#9-콘텐츠-파이프라인과-데이터-이용-조건)).
+> `data/sample/`의 40문항은 직접 쓴 테스트용 문항이며 테스트에서만 씁니다. 샘플로 빌드하면 출처·문항·해설·번들·시드에 모두 샘플 표시가 들어갑니다.
 
 ## 실행 방법
 
@@ -21,15 +19,15 @@ ingest → normalize → dedupe → validate → classify → review → export
 ```bash
 cd pipeline
 
-# 번들 + 시드 생성 (샘플 빌드)
-python -m passorbit_pipeline build \
-  --input data/sample \
+# 번들 + 시드 생성 (앱에 들어가는 실제 기출)
+python -m passorbit_pipeline build --release \
+  --input data/official \
   --catalog data/reference/exam_catalog.json \
   --out-bundle ../app/assets/content/bundle.json \
   --out-seed ../supabase/seed.sql
 
 # 출력 없이 검사만 (review 단계까지 실행하고 보고서만 출력)
-python -m passorbit_pipeline validate --input data/sample
+python -m passorbit_pipeline validate --input data/official
 
 # 테스트
 python -m pip install pytest      # 가상환경을 만든다면 .venv/ (gitignore 됨) 또는 저장소 밖에
@@ -41,7 +39,7 @@ python -m pytest
 | `build` | 전 단계를 실행하고 번들과 시드를 씁니다. 오류가 하나라도 있으면 **아무것도 쓰지 않고** 종료 코드 1로 끝납니다. |
 | `build --release` | 위와 같되, 샘플 출처·샘플 문항·미검수 해설이 하나라도 있으면 내보내기를 거부합니다. |
 | `validate` | `review` 단계까지 실행하고 보고서만 출력합니다. |
-| `import-pdf` | PDF에서 텍스트를 뽑아 초안 JSON을 만듭니다(모두 `needs_review`). 아래 참고. |
+| `import-pdf` | PDF·HWP·HWPX에서 텍스트를 뽑아 초안 JSON을 만듭니다(모두 `needs_review`). 아래 참고. |
 
 공통 옵션:
 
@@ -80,6 +78,7 @@ pipeline/
     exam_catalog.json      시험·과목·단원 기준 데이터 (사람이 관리, id 없음)
     chapter_rules.json     단원 분류용 키워드 규칙
   data/sample/             샘플 입력 (sources.json + CSV 2개)
+  data/official/           실제 기출 입력 (sources.json, 시험지별 JSON 41개, answers.csv, review/decisions.json)
   tests/
 ```
 
@@ -231,7 +230,22 @@ source_code,subject_code,number,answer
 - `questions.status`는 모두 `'approved'`, `explanations.is_published`는 검수된(`reviewed`) 해설만 `true`
 - 다시 실행하면 같은 id의 행을 갱신합니다. **번들에서 빠진 행을 지우지는 않습니다**(예: 문항을 반려해도 DB의 기존 행은 남음).
 
-## PDF 가져오기 (import-pdf)
+## PDF·HWP·HWPX 가져오기 (import-pdf)
+
+형식은 확장자가 아니라 파일 앞부분으로 고릅니다(공개된 `.hwpx` 중 실제로는 HWP인 파일이 있음).
+
+- **HWPX**(압축된 XML)와 **HWP 5.0**(OLE 복합 문서)은 표준 라이브러리만으로 문단을 읽습니다. 표 안 문단(<보기>, 사례 상자)은 그 표가 있는 문단 뒤에 이어 붙고, 탭·전각 공백은 공백 하나로 바꿉니다.
+- 그림·수식·두 칸 이상의 표는 `⟦그림⟧` `⟦수식⟧` `⟦표⟧` 표시로 남깁니다. 글자만으로 보여 줄 수 없는 문항이니 검수에서 반려하세요. 한 칸짜리 표(글상자)는 표시 없이 글자만 남깁니다.
+- 암호가 걸린 문서와 배포용 문서는 읽지 않습니다.
+- 공공데이터포털의 2023~2026년 9급·7급 시험지 39개(HWPX 22, HWP 17)로 확인했습니다. 모두 문항 수와 문항별 선지 4개가 맞게 나뉘었습니다.
+
+```bash
+python -m passorbit_pipeline import-pdf 행정법총론_가.hwpx \
+  --source-code kr-national9-2026 --subject-code admin-law --year 2026 \
+  --answers data/official/answers.csv --out data/official/kr-national9-2026-admin-law.json
+```
+
+PDF:
 
 ```bash
 python -m pip install pypdf
@@ -257,6 +271,5 @@ python -m passorbit_pipeline import-pdf 시험지.pdf \
 
 - **샘플 문항의 내용.** 직접 작성했고 사람이 검수하지 않았습니다. 법령 조문 번호와 기간 등은 원문 대조 없이 썼습니다(일부만 검색 결과로 확인). 그래서 모든 해설이 `unreviewed`이고, 조문에 근거한 문항은 `law_review_status: "unreviewed"`입니다.
 - **exam_catalog.json의 시험 버전**(과목 구성, 시험 시간). 공식 자료 확인 전 임시값입니다.
-- **PDF 파서.** 실제 시험지로 시험한 적이 없습니다.
-- **단원 키워드 규칙.** 샘플 40문항에서 단원 코드를 지우고 돌리면 38개가 맞고 2개는 동점으로 검수 대기가 됩니다. 실제 기출로 맞춰 본 적은 없습니다.
-- 실제 기출 데이터는 아직 한 건도 통과시켜 보지 않았습니다(이용 조건 확인 중).
+- **PDF 파서.** 실제 시험지 PDF로 문항을 만든 적이 없습니다(HWP·HWPX 경로는 위처럼 확인). 2026년 PDF는 「」가 빠지고 쪽 머리글이 섞여 한글 파일 사본을 썼습니다.
+- **단원 키워드 규칙.** 샘플 40문항에서 단원 코드를 지우고 돌리면 38개가 맞고 2개는 동점으로 검수 대기가 됩니다. 실제 기출 818문항에서는 규칙이 594문항만 하나로 정했고 그중에도 틀린 것이 있어(예: 예비타당성조사 → 지방행정), 818문항 모두 사람이 단원을 정했습니다.

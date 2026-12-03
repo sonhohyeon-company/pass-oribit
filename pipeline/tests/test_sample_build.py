@@ -1,4 +1,4 @@
-"""End-to-end build of the real sample set in data/sample, plus checks on the sample data itself."""
+"""End-to-end build of the sample set in data/sample, plus the check that the shipped outputs are up to date."""
 
 import json
 import os
@@ -15,6 +15,7 @@ from passorbit_pipeline.cli import main
 REPO_DIR = PIPELINE_DIR.parent
 COMMITTED_BUNDLE = REPO_DIR / "app" / "assets" / "content" / "bundle.json"
 COMMITTED_SEED = REPO_DIR / "supabase" / "seed.sql"
+REAL_DIR = PIPELINE_DIR / "data" / "official"
 
 
 def build_args(out_dir, *extra):
@@ -77,9 +78,10 @@ def test_sample_questions_per_subject_and_chapter(bundle):
         assert len(q["choices"]) == 4
 
     assert numbers == {"admin-law": list(range(1, 21)), "public-admin": list(range(1, 21))}
-    active = {s["id"] for s in bundle["subjects"] if s["is_active"]}
+    sample_subjects = {s["id"] for s in bundle["subjects"] if s["code"] in numbers}
     for chapter in bundle["chapters"]:
-        if chapter["subject_id"] in active:
+        # the sample set predates the 7급 subjects and the admin-law "special" (조직·각론) chapter
+        if chapter["subject_id"] in sample_subjects and chapter["code"] != "special":
             assert per_chapter[chapter["id"]] >= 2, f"chapter {chapter['code']} needs at least 2 questions"
 
 
@@ -144,10 +146,18 @@ def test_module_entry_point_rebuilds_byte_identically(built, tmp_path):
     assert outputs[0] == ((built / "bundle.json").read_bytes(), (built / "seed.sql").read_bytes())
 
 
-def test_committed_outputs_match_the_sample_input(built):
-    """app/assets/content/bundle.json and supabase/seed.sql must be rebuilt after any input change."""
+def test_committed_outputs_match_the_real_exam_input(tmp_path):
+    """The app ships the real 2023-2026 exam set; its bundle.json and seed.sql must be rebuilt after any input change."""
     if not COMMITTED_BUNDLE.exists() or not COMMITTED_SEED.exists():
         pytest.skip("outputs not built yet - run the build command from the README")
+    args = [
+        "build", "--release", "--input", str(REAL_DIR), "--catalog", str(CATALOG_PATH),
+        "--out-bundle", str(tmp_path / "bundle.json"), "--out-seed", str(tmp_path / "seed.sql"),
+    ]  # fmt: skip
+    assert main(args) == 0
     hint = "stale output - rerun the build command from pipeline/README.md"
-    assert COMMITTED_BUNDLE.read_bytes() == (built / "bundle.json").read_bytes(), hint
-    assert COMMITTED_SEED.read_bytes() == (built / "seed.sql").read_bytes(), hint
+    assert COMMITTED_BUNDLE.read_bytes() == (tmp_path / "bundle.json").read_bytes(), hint
+    assert COMMITTED_SEED.read_bytes() == (tmp_path / "seed.sql").read_bytes(), hint
+    bundle = json.loads(COMMITTED_BUNDLE.read_text(encoding="utf-8"))
+    assert bundle["contains_sample"] is False
+    assert len(bundle["questions"]) == 818

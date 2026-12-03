@@ -20,12 +20,12 @@ select id as subject from public.subjects where is_active order by sort_order li
 
 -- ───────────────────────── 1. 시드와 기본 구조 ─────────────────────────
 
-select test.query_is('select count(*) from public.questions', '40', '시드: 문항 40개');
-select test.query_is('select count(*) from public.question_choices', '160', '시드: 선지 160개');
-select test.query_is('select count(*) from public.explanations', '40', '시드: 해설 40개');
+select test.query_is('select count(*) from public.questions', '818', '시드: 문항 818개');
+select test.query_is('select count(*) from public.question_choices', '3272', '시드: 선지 3272개');
+select test.query_is('select count(*) from public.explanations', '0', '시드: 해설 없음 (공식 해설이 없는 실제 기출)');
 select test.query_is(
-  'select count(*) from public.questions where not is_sample', '0',
-  '시드: 모든 문항이 샘플로 표시됨');
+  'select count(*) from public.questions where is_sample', '0',
+  '시드: 샘플 문항 없음 (2023~2026 국가직·지방직 9급·7급 실제 기출)');
 select test.query_is(
   'select count(*) from public.explanations where is_published', '0',
   '시드: 검수 전 샘플 해설은 비공개');
@@ -52,9 +52,9 @@ select test.query_is(
 
 select test.anonymous();
 
-select test.query_is('select count(*) from public.exam_types', '2', '방문자: 시험 종류를 읽을 수 있음');
-select test.query_is('select count(*) from public.questions', '40', '방문자: 승인된 문항을 읽을 수 있음');
-select test.query_is('select count(*) from public.question_choices', '160', '방문자: 승인된 문항의 선지를 읽을 수 있음');
+select test.query_is('select count(*) from public.exam_types', '4', '방문자: 시험 종류를 읽을 수 있음');
+select test.query_is('select count(*) from public.questions', '818', '방문자: 승인된 문항을 읽을 수 있음');
+select test.query_is('select count(*) from public.question_choices', '3272', '방문자: 승인된 문항의 선지를 읽을 수 있음');
 select test.query_is('select count(*) from public.explanations', '0', '방문자: 비공개 해설은 보이지 않음');
 select test.throws('select 1 from public.user_goals', '42501', '방문자: 학습 목표 표에 접근할 수 없음');
 select test.throws('select 1 from public.question_attempts', '42501', '방문자: 풀이 기록 표에 접근할 수 없음');
@@ -77,12 +77,16 @@ select test.throws(
 select test.owner();
 update public.questions set status = 'needs_review' where id = :'q1';
 select test.anonymous();
-select test.query_is('select count(*) from public.questions', '39', '방문자: 검수 중인 문항은 보이지 않음');
-select test.query_is('select count(*) from public.question_choices', '156', '방문자: 검수 중인 문항의 선지도 보이지 않음');
+select test.query_is('select count(*) from public.questions', '817', '방문자: 검수 중인 문항은 보이지 않음');
+select test.query_is('select count(*) from public.question_choices', '3268', '방문자: 검수 중인 문항의 선지도 보이지 않음');
 select test.owner();
 update public.questions set status = 'approved' where id = :'q1';
 
 -- ───────────────────────── 3. 해설 공개 규칙 ─────────────────────────
+
+-- 시드에는 해설이 없으므로 검수 전 해설을 하나 만들어 두고 규칙을 확인한다.
+insert into public.explanations (id, question_id, body, origin)
+values (gen_random_uuid(), :'q2', '검수 전 해설', 'editor');
 
 select test.throws(
   $$update public.explanations set is_published = true where review_status = 'unreviewed'$$,
