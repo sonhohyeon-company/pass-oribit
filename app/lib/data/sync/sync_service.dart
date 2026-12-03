@@ -75,9 +75,23 @@ class _SyncTable {
 /// - 내려받기: 표마다 `synced_at` 커서 이후의 행만 받아 병합한다.
 /// - 충돌: 풀이·복습 로그는 추가 전용, 나머지는 더 나중에 바뀐 쪽을 남긴다.
 class SyncService {
-  SyncService({required this._db, required this._remote, required this._clock});
+  SyncService({
+    required this._db,
+    required this._remote,
+    required this._clock,
+    this.pageSize = 500,
+  });
 
-  static const pageSize = 500;
+  /// 한 번에 주고받는 행 수.
+  final int pageSize;
+
+  /// 내려받을 때 커서보다 이만큼 앞에서부터 다시 읽는다.
+  ///
+  /// `synced_at` 은 서버가 행을 쓴 시각이라, 다른 기기가 거의 동시에 올린 행이
+  /// 커서보다 조금 이른 시각으로 뒤늦게 보일 수 있다. 병합은 여러 번 해도 결과가
+  /// 같으므로 겹쳐 읽어서 그런 행을 놓치지 않게 한다.
+  static const cursorOverlap = Duration(seconds: 5);
+
   static const _singletonId = 'me';
   static const _cursorPrefix = 'sync.cursor.';
 
@@ -130,7 +144,16 @@ class SyncService {
     await _bindUser(userId);
     var pulled = 0;
     for (final t in _tables) {
-      if (t.pull) pulled += await _pull(t, userId);
+      if (!t.pull) continue;
+      final applied = await _pull(t, userId);
+      pulled += applied;
+      if (t.singleton && applied > 0) {
+        // 다른 기기에서 목표가 바뀌었으면 오늘 계획을 새 목표로 다시 세우게 한다.
+        await (_db.delete(_db.dailyPlans)..where(
+              (p) => p.studyDay.equals(StudyCalendar.studyDay(_clock.now())),
+            ))
+            .go();
+      }
     }
     var pushed = 0;
     for (final t in _tables) {
@@ -221,10 +244,11 @@ class SyncService {
 
   Future<int> _pull(_SyncTable t, String userId) async {
     final cursorKey = '$_cursorPrefix${t.name}';
-    final since = await _db.getSetting(cursorKey);
+    final cursor = await _db.getSetting(cursorKey);
+    final since = _withOverlap(cursor);
     var offset = 0;
     var applied = 0;
-    String? newest = since;
+    String? newest = cursor;
 
     while (true) {
       final rows = await _remote.fetchChanged(
@@ -241,15 +265,32 @@ class SyncService {
           if (await _applyRemote(t, row)) applied++;
         }
       });
-      newest = rows.last['synced_at'] as String? ?? newest;
+      newest = _later(newest, rows.last['synced_at'] as String?);
       offset += rows.length;
       if (rows.length < pageSize) break;
     }
 
-    if (newest != null && newest != since) {
+    if (newest != null && newest != cursor) {
       await _db.setSetting(cursorKey, newest);
     }
     return applied;
+  }
+
+  /// 커서에서 [cursorOverlap] 만큼 앞당긴 시각. 커서가 없으면 처음부터 받는다.
+  static String? _withOverlap(String? cursor) {
+    final at = cursor == null ? null : DateTime.tryParse(cursor);
+    if (at == null) return cursor;
+    return at.toUtc().subtract(cursorOverlap).toIso8601String();
+  }
+
+  /// 두 `synced_at` 중 더 나중 것. 커서가 뒤로 가지 않게 한다.
+  static String? _later(String? current, String? candidate) {
+    if (candidate == null) return current;
+    if (current == null) return candidate;
+    final a = DateTime.tryParse(current);
+    final b = DateTime.tryParse(candidate);
+    if (a == null || b == null) return candidate;
+    return b.isAfter(a) ? candidate : current;
   }
 
   /// 서버 행 하나를 기기에 반영한다. 실제로 바뀌었으면 true.
@@ -277,17 +318,20 @@ class SyncService {
       if (remoteVersion <= localVersion) return false;
     }
 
-    await _db
-        .into(t.table)
-        .insert(
-          RawValuesInsertable({
-            for (final c in t.table.$columns)
-              c.$name: c.$name == 'dirty'
-                  ? const Variable<bool>(false)
-                  : _variable(c, values[c.$name]),
-          }),
-          mode: InsertMode.insertOrReplace,
-        );
+    // 표마다 행 타입이 달라 타입 있는 insert 를 쓸 수 없으므로 SQL 로 직접 넣는다.
+    final columns = t.table.$columns;
+    await _db.customInsert(
+      'INSERT OR REPLACE INTO ${t.name} '
+      '(${columns.map((c) => c.$name).join(', ')}) '
+      'VALUES (${List.filled(columns.length, '?').join(', ')})',
+      variables: [
+        for (final c in columns)
+          c.$name == 'dirty'
+              ? const Variable<bool>(false)
+              : _variable(c, values[c.$name]),
+      ],
+      updates: {t.table},
+    );
     return true;
   }
 

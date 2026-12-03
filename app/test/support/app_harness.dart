@@ -73,8 +73,11 @@ extension AppTester on WidgetTester {
         scrollable: find.byType(Scrollable).last,
       );
     }
-    await ensureVisible(finder);
-    await pumpAndSettle();
+    // 이미 보이는 항목까지 스크롤하면 목록이 불필요하게 움직이므로, 가려진 경우에만 맞춘다.
+    if (finder.hitTestable().evaluate().isEmpty) {
+      await ensureVisible(finder);
+      await pumpAndSettle();
+    }
     await tap(finder);
     await pumpAndSettle();
   }

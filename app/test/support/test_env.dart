@@ -15,7 +15,7 @@ import 'test_bundle.dart';
 
 /// 인메모리 DB와 고정 시계로 구성한 테스트 환경.
 class TestEnv {
-  TestEnv._(this.db, this.clock) {
+  TestEnv._(this.db, this.clock, this.idPrefix) {
     content = ContentRepository(db);
     goals = GoalRepository(db, clock);
     study = StudyRepository(
@@ -36,12 +36,14 @@ class TestEnv {
     int dailyMinutes = 30,
     StudyLevel level = StudyLevel.basic,
     Map<String, dynamic>? bundle,
+    String idPrefix = 'id',
   }) async {
     // 테스트마다 별도의 인메모리 DB를 쓰므로 다중 인스턴스 경고는 끈다.
     driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
     final env = TestEnv._(
       AppDatabase(NativeDatabase.memory()),
       FixedClock(DateTime(2026, 12, 3, 10)),
+      idPrefix,
     );
     await ContentImporter(env.db).importBundle(
       bundle ?? buildTestBundle(questionsPerChapter: questionsPerChapter),
@@ -69,8 +71,11 @@ class TestEnv {
   late final PlanRepository plans;
   late final StatsRepository stats;
 
+  /// 기기마다 다른 id 가 나오도록 붙이는 접두어(여러 기기를 흉내 낼 때 쓴다).
+  final String idPrefix;
+
   int _seq = 0;
-  String nextId() => 'id-${(++_seq).toString().padLeft(5, '0')}';
+  String nextId() => '$idPrefix-${(++_seq).toString().padLeft(5, '0')}';
 
   int get today => StudyCalendar.studyDay(clock.now());
 
