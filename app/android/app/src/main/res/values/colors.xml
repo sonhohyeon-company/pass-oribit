@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 앱 테마(lib/core/theme)와 같은 값. -->
+    <color name="ic_launcher_background">#24406E</color>
+    <color name="splash_background">#F5F4F0</color>
+    <color name="splash_logo">#24406E</color>
+</resources>

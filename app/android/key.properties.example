@@ -1,0 +1,6 @@
+# 출시용 서명 설정 예시. 이 파일을 key.properties 로 복사해 값을 채운다.
+# key.properties 와 키스토어 파일은 .gitignore 에 들어 있어 커밋되지 않는다.
+storeFile=upload-keystore.jks
+storePassword=
+keyAlias=upload
+keyPassword=

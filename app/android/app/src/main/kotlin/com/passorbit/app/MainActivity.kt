@@ -1,4 +1,4 @@
-package com.passorbit.pass_orbit
+package com.passorbit.app
 
 import io.flutter.embedding.android.FlutterActivity
 
