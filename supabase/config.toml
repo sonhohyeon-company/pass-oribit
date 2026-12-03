@@ -1,0 +1,29 @@
+# Supabase CLI 로컬 개발 설정 (`supabase start`).
+# 비밀값은 여기에 적지 않는다. 로컬 키는 `supabase status` 가 출력한다.
+project_id = "pass-orbit"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+# 동기화는 한 번에 500행씩 주고받는다(app/lib/data/sync/sync_service.dart 의 pageSize).
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
+enable_signup = true
+minimum_password_length = 8
+
+[auth.email]
+enable_signup = true
+# 로컬에서는 메일 인증 없이 바로 로그인된다. 운영 프로젝트에서는 인증을 켠다.
+enable_confirmations = false
